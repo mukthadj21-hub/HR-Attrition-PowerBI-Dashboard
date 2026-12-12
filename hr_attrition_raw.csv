@@ -1,0 +1,1521 @@
+EmployeeID,FullName,Gender,Age,Department,JobRole,HireDate,MonthlySalary_INR,OverTime,WorkLifeBalance,JobSatisfaction,YearsAtCompany,DistanceFromHome_km,Attrition,AttritionReason
+EMP-2356,Aditya Verma,Female,46,Marketing,Marketing Lead,2017-11-22,"₹110,791",Yes,1,4,8,11,No,
+EMP-1850,Kavya Rao,Female,43,Engineering,QA Engineer,2019-03-13,106302,No,3,3,7,30,No,
+EMP-2092,Aditya Nair,Male,35,R&D,Product Researcher,2018-09-23,132077,No,4,3,8,21,No,
+EMP-1219,Sneha kapoor,Female,24,Engineering,Software Engineer,2023-03-06,104305,No,4,4,3,11,No,
+EMP-2026,Priya Joshi,Male,54,HR,HR Specialist,2022-03-22,88517,No,3,1,4,9,No,
+EMP-1253,Siddharth Bhat,Male,26,Sales,Business Development Rep,2022-03-22,88587,Yes,1,2,4,12,Yes,Work-Life Balance
+EMP-2452,  divya das ,Female,52,Engineering,QA Engineer,2025-02-07,97314,No,2,3,1,24,No,
+EMP-1148,Sneha kapoor,Female,56,Engineering,QA Engineer,2023-09-18,,No,2,,3,34,No,
+EMP-1766,Ishita Desai,F,30,Sales,Account Manager,"Aug 26, 2025",67208,No,2,3,1,29,No,
+EMP-2332,Vikram Singh,Female,58,Marketing,Growth Analyst,2023-02-14,75808,Yes,4,3,3,12,No,
+EMP-1547,Varun kapoor,Female,23,R&D,Product Researcher,06/06/2024,117306,Yes,4,1,2,35,No,
+EMP-1104,Shreya Singh,Male,27,Sales,Sales Executive,2020-03-06,93367,Yes,3,2,6,25,Yes,Work-Life Balance
+EMP-1162,Siddharth Singh,Female,51,Sales,Business Development Rep,2023-02-04,91608,No,2,2,3,23,No,
+EMP-1814,Kavya Gupta,Male,39,Sales,Account Manager,2017-11-29,110195,No,3,3,8,18,No,
+EMP-1848,Siddharth Patel,Female,54,Marketing,Marketing Lead,2015-02-27,131144,No,1,2,11,21,No,
+EMP-1837,  priya joshi ,Female,43,Marketing ,Growth Analyst,2017-03-29,115544,No,3,3,9,9,No,
+EMP-1313,Pooja kapoor,Male,43,Engineering,Data Analyst,2021-08-04,104159,No,3,4,5,28,No,
+EMP-2274,Pooja Das,Female,45,Engineering,Data Analyst,2025-04-15,82245,Yes,,4,1,31,No,
+EMP-1059,Siddharth Reddy,Female,23,R&D,ML Engineer,2024-01-11,87365,No,2,3,2,40,No,
+EMP-2383,Aarav Joshi,Female,-3,Sales,Business Development Rep,18/04/2022,83846,No,1,3,4,42,No,
+EMP-1644,Manish Menon,Male,55,Sales,Business Development Rep,2018-09-02,108478,Yes,2,2,8,30,Yes,Better Compensation
+EMP-1700,Meera Das,female,24,Engineering,Data Analyst,2023-01-03,96346,Yes,3,3,3,14,Yes,Work-Life Balance
+EMP-1469,Neha Nair,Female,31,Human Resources,Talent Acquisition,2016-03-23,110505,Yes,3,2,10,40,No,
+EMP-2025,Ishita Desai,Female,40,Marketing,Content Strategist,2020-07-16,98694,No,4,2,6,32,No,
+EMP-1354,Aditya Gupta,Female,49,Sales,Sales Executive,2021-11-25,88181,No,3,2,4,5,No,
+EMP-2463,Ananya Kulkarni,Female,32,Engineering,Data Analyst,2016-01-08,127283,No,2,2,10,11,No,
+EMP-1820,Neha Rao,Male,55,Engineering,DevOps Engineer,2026-01-04,69880,No,2,3,0,28,No,
+EMP-2028,Ananya Das,Female,50,Engineering,DevOps Engineer,2019-10-20,107495,No,3,2,7,19,No,
+EMP-2408,Karthik Desai,Female,28,Engineering,DevOps Engineer,03/07/2019,108204,No,2,3,7,39,No,
+EMP-1876 ,Kavya Reddy,Male,55,Marketing,Content Strategist,2025-07-25,67119,Yes,3,4,1,41,No,
+EMP-1918,Vikram Singh,Male,24,R&D,ML Engineer,2023-09-21,120540,No,2,3,3,19,No,
+EMP-2314,RIYA MENON,Male,50,Sales,Sales Executive,2025-03-14,53390,No,3,4,1,22,No,
+EMP-2169,Nikhil Nair,Female,46,Engineering,Data Analyst,2014-11-23,159569,No,2,1,11,42,No,
+EMP-2097,Nikhil Patel,Female,29,Sales,Business Development Rep,2017-12-02,107427,No,1,3,8,7,No,
+EMP-1667,Vikram Patel,Female,44,Engineering,QA Engineer,"Oct 24, 2024",95114,N,3,1,2,8,Yes,Manager/Culture
+EMP-2297,Meera Patel,Female,27,Human Resources,HR Business Partner,2020-07-13,87049,No,3,4,6,17,No,
+EMP-1195,Meera Menon,Male,58,Marketing,Content Strategist,2026-03-06,79044,Yes,3,3,0,7,No,
+EMP-2082,SIDDHARTH BHAT,Male,38,R&D,Research Scientist,2021-06-17,114808,No,3,2,5,1,Yes,Career Growth
+EMP-2154,Pooja kapoor,Male,57,Engineering,QA Engineer,2022-03-16,98627,No,3,2,4,13,No,
+EMP-2037,Neha Sharma,Female,57,R&D,Product Researcher,2020-10-01,128480,No,3,4,6,33,No,
+EMP-1718,Rahul Das,Female,53,Marketing,Marketing Lead,2026-01-05,46825,No,2,2,0,35,Yes,Better Compensation
+EMP-1697,Siddharth Kulkarni,Male,22,Engineering,QA Engineer,2025-07-09,,No,3,2,1,30,Yes,Manager/Culture
+EMP-2051,Priya Iyer,Male,50,R&D,ML Engineer,2017-08-03,"₹130,198",Yes,3,2,9,19,No,
+EMP-1941,Riya Nair,Female,50,R&D,Research Scientist,"Oct 04, 2022",115058,No,3,4,4,13,No,
+EMP-1760,  neha singh ,Male,58,Engineering,Software Engineer,30/03/2020,112487,No,3,1,6,9,No,
+EMP-1188,DIVYA BHAT,Non-Binary,43,Engineering,DevOps Engineer,2021-12-06,90577,No,3,2,4,25,No,
+EMP-2407,Aditya Menon,Male,57,Engineering,Data Analyst,2021-07-26,103815,No,2,3,5,28,No,
+EMP-2327,Neha Iyer,Male,47,Human Resources,HR Business Partner,2026-08-26,53956,No,3,3,0,10,No,
+EMP-1694,Rahul Sharma,M,55,Engineering,DevOps Engineer,2021-04-12,100767,no,3,4,5,4,No,
+EMP-1581,Divya Gupta,Female,22,Sales,Account Manager,2025-05-14,62784,Yes,2,1,1,32,Yes,Work-Life Balance
+EMP-2032 ,Riya Patel,Female,49,Sales,Sales Executive,2024-09-02,79480,No,3,3,2,31,No,
+EMP-2286,Meera Gupta,Female,22,Human Resources,HR Business Partner,2025-10-09,71564,No,3,2,1,25,Yes,Manager/Culture
+EMP-1586,Meera Iyer,Male,53,Human Resources,HR Business Partner,2024-02-07,53327,No,4,2,2,39,No,
+EMP-1334,Pooja Kulkarni,Male,28,Engineering,Software Engineer,2019-03-21,112483,Yes,3,2,7,16,No,
+EMP-2165,Sneha Iyer,Female,23,Marketing,Marketing Lead,2024-01-08,89880,No,3,3,2,21,No,
+EMP-2338,Priya Nair,Male,44,Marketing,Content Strategist,2018-03-15,92918,No,3,2,8,35,No,
+EMP-1470,Aarav Patel,Male,36,Sales,Sales Executive,2019-09-06,111620,No,2,3,7,24,No,
+EMP-1543,Karthik Kulkarni,Male,38,Marketing,Content Strategist,2024-09-22,61199,No,4,3,2,31,Yes,Better Compensation
+EMP-2374,Vikram Bhat,Male,46,Engineering,DevOps Engineer,2016-07-23,138235,No,1,2,10,34,Yes,Career Growth
+EMP-1485,Kavya Bhat,Male,37,Engineering,Data Analyst,10/11/2016,116603,No,3,1,9,33,No,
+EMP-1383,Kavya Sharma,Female,34,Marketing,Marketing Lead,2015-07-05,119593,No,2,4,11,14,No,
+EMP-1832,Rohan Reddy,Female,25,Marketing,Content Strategist,2022-02-06,84517,No,3,2,4,40,No,
+EMP-1461,Sneha Patel,Female,29,Engineering,DevOps Engineer,2018-12-26,115873,No,2,1,7,20,No,
+EMP-1298,Karthik Patel,Male,47,Engineering,Data Analyst,2025-12-28,91165,yes,4,3,0,42,No,
+EMP-1296,Riya Joshi,Female,30,Engineering,Software Engineer,2023-07-18,82591,No,3,4,3,21,No,
+EMP-2112,Karthik Desai,Female,29,Engineering,Data Analyst,2019-03-23,108937,Yes,4,3,7,34,No,
+EMP-1139,Rohan Iyer,Female,45,Engineering,Software Engineer,2019-12-24,117774,N,3,4,6,12,No,
+EMP-2284,Divya Patel,Female,33,Engineering,Software Engineer,2022-03-05,107113,No,4,2,4,34,Yes,Work-Life Balance
+EMP-1058,Ananya Bhat,Non-Binary,31,Engineering,DevOps Engineer,2026-10-13,87826,No,3,2,0,33,yes,Manager/Culture
+EMP-1455,Priya Sharma,F,30,Engineering,Data Analyst,2023-07-29,113844,No,1,2,3,41,No,
+EMP-1178,Ishita kapoor,Male,47,Engineering,Software Engineer,2017-04-23,119529,Yes,4,4,9,41,No,
+EMP-1225,Sneha Rao,Female,22,Sales,Business Development Rep,2025-06-28,54680,No,1,3,1,8,no,
+EMP-2023,Karthik Reddy,Male,36,Engineering,Data Analyst,2024-08-30,82583,No,4,3,2,17,No,
+EMP-1558,Nikhil Rao,Male,56,Engineering,DevOps Engineer,2020-03-01,107378,Yes,1,3,6,23,No,
+EMP-1582,Divya Menon,Male,24,R&D,ML Engineer,2026-05-03,,No,2,2,0,8,Yes,Relocation
+EMP-1193,Sneha Sharma,Male,42,Sales,Business Development Rep,2021-07-08,91873,Yes,2,3,5,13,No,
+EMP-1433,Nikhil Kulkarni,Male,33,Sales,Business Development Rep,2026-03-20,43413,Yes,4,2,0,35,No,
+EMP-1945,Manish Singh,Female,43,R&D,Research Scientist,2023-07-17,121334,No,4,3,3,10,No,
+EMP-2200,Ananya Desai,Male,27,Engineering,QA Engineer,06/08/2020,125724,No,2,2,6,41,No,
+EMP-1429,Rahul Singh,M,45,Human Resources,HR Business Partner,"Oct 24, 2019",99033,No,4,4,7,5,No,
+EMP-2021,Ishita kapoor,Male,56,Sales,Sales Executive,2022-01-01,82699,No,3,3,4,41,No,
+EMP-1999,Shreya Rao,Male,47,Sales,Account Manager,2017-02-15,99247,No,3,3,9,37,No,
+EMP-2438,Aditya Desai,Male,47,Sales,Account Manager,2025-04-04,"₹52,860",No,1,1,1,24,No,
+EMP-2456,Arjun Menon,Male,55,Engineering,Data Analyst,2021-02-20,100160,No,4,4,5,30,No,
+EMP-2053,Shreya Singh,Male,45,Human Resources,HR Business Partner,2022-09-11,63239,Yes,2,2,4,36,Yes,Work-Life Balance
+EMP-2435,Rahul Iyer,Non-Binary,23,Sales,Business Development Rep,2024-09-18,80779,No,3,4,2,13,Yes,Manager/Culture
+EMP-2122,Aditya Patel,Female,54,Human Resources,Talent Acquisition,02/05/2025,75599,No,4,3,1,17,No,
+EMP-1504,Aarav Reddy,Male,55,Human Resources,HR Specialist,2021-03-06,98094,Yes,2,4,5,8,No,
+EMP-1641,Varun Nair,Male,56,R&D,Product Researcher,2025-08-23,90790,No,4,3,1,6,No,
+EMP-2390,Siddharth Reddy,Female,55,Engineering,QA Engineer,2022-12-28,85298,No,2,1,3,28,No,
+EMP-1243,Siddharth Rao,Female,37,Sales,Business Development Rep,2025-06-17,78962,No,1,1,1,41,Yes,Relocation
+EMP-1083,Siddharth kapoor,Female,34,Marketing,Growth Analyst,2019-04-08,111738,No,3,2,7,37,Yes,Work-Life Balance
+EMP-2184,Ananya Rao,Male,37,Sales,Sales Executive,2021-03-22,93200,Yes,4,2,5,9,No,
+EMP-1925,Aarav Verma,Male,44,Sales,Business Development Rep,2022-07-09,"₹84,859",No,3,,4,22,No,
+EMP-1240,Pooja Sharma,Male,41,Marketing,Marketing Lead,2015-02-27,129349,Yes,1,3,11,20,No,
+EMP-1011,Rohan Iyer,Female,30,Engineering,QA Engineer,2026-05-02,82353,No,3,3,0,27,No,
+EMP-1223,  ishita nair ,Male,45,Engineering,Software Engineer,2022-08-08,110228,No,2,2,4,34,No,
+EMP-1488,Neha kapoor,Female,55,Engineering,DevOps Engineer,2022-08-22,99603,No,1,4,4,34,Yes,Work-Life Balance
+EMP-1764,Nandini Joshi,Male,46,Sales,Business Development Rep,2025-05-12,58766,No,4,3,1,27,no,
+EMP-1055,Sneha Iyer,Female,58,Engineering,Software Engineer,2016-01-13,134815,No,3,3,10,32,No,
+EMP-1230,  vikram iyer ,M,34,Marketing,Marketing Lead,2023-12-05,69511,Yes,3,2,2,28,yes,Better Compensation
+EMP-1384,  nandini patel ,Male,52,Marketing,Marketing Lead,2022-01-31,69554,No,4,1,4,26,No,
+EMP-1940,Nandini Reddy,Male,32,Sales,Business Development Rep,2025-09-02,69330,No,3,4,1,27,No,
+EMP-1449,Riya Nair,Female,32,R&D,Product Researcher,2021-02-25,124966,No,3,3,,26,No,
+EMP-1227,Shreya Iyer,Male,50,Marketing,Content Strategist,2017-04-01,123191,No,3,3,9,28,No,
+EMP-1780,Meera kapoor,Male,42,Engineering,DevOps Engineer,2023-04-02,87029,Yes,4,1,3,23,Yes,Better Compensation
+EMP-1614,Meera Nair,Female,33,Human Resources,HR Business Partner,2022-02-26,61903,yes,3,4,4,9,Yes,Work-Life Balance
+EMP-1535,  priya kulkarni ,Female,27,Marketing,Growth Analyst,2020-09-29,89682,No,4,3,6,6,Yes,Work-Life Balance
+EMP-1224,Nikhil Menon,Male,31,Sales,Business Development Rep,2019-10-07,85076,Yes,1,2,7,30,Yes,Manager/Culture
+EMP-1849,Ananya Patel,Male,48,Engineering,Software Engineer,31/08/2023,102256,Yes,3,3,3,28,Yes,Work-Life Balance
+EMP-1159,Vikram Menon,female,47,Engineering,DevOps Engineer,2015-08-30,158017,No,3,3,11,13,No,
+EMP-1119,Shreya Menon,Female,37,Sales,Business Development Rep,2020-08-18,79576,Yes,4,3,6,31,No,
+EMP-1891,Kavya Desai,Male,32,Sales,Business Development Rep,2018-05-15,,No,3,3,8,17,No,
+EMP-1754,Aditya Reddy,Male,26,Engineering,QA Engineer,2023-06-13,84601,Yes,4,1,3,15,Yes,Work-Life Balance
+EMP-1474,Varun Gupta,Female,26,Sales,Account Manager,2021-02-12,85166,No,1,4,5,11,No,
+EMP-2370,Nandini Singh,Female,57,Engineering,Data Analyst,2021-10-24,110475,No,2,2,5,34,Yes,Career Growth
+EMP-1419,Siddharth Singh,Male,25,Sales,Sales Executive,28/05/2025,59861,No,3,3,1,4,No,
+EMP-1093,Rohan Das,female,36,Marketing,Marketing Lead,08/03/2025,71861,No,3,1,1,13,No,
+EMP-1204,  pooja joshi ,Female,45,R&D,Product Researcher,2021-12-16,102837,No,3,1,4,17,Yes,Better Compensation
+EMP-2189,Priya Nair,Male,40,Sales,Account Manager,2019-10-28,86109,No,3,4,7,3,No,
+EMP-1562,Deepak Reddy,Female,40,Sales,Sales Executive,2021-08-06,87171,No,4,2,5,28,Yes,Manager/Culture
+EMP-2006,Divya Iyer,Male,58,R&D,Research Scientist,2019-06-05,138673,Yes,3,3,7,39,No,
+EMP-2352,  aarav kapoor ,Male,,Human Resources,Talent Acquisition,2024-03-19,65735,No,4,4,2,13,Yes,Career Growth
+EMP-1133,POOJA DAS,Female,36,Engineering,Data Analyst,2021-04-18,123295,No,1,3,5,7,No,
+EMP-2146,  pooja verma ,Male,37,Engineering,DevOps Engineer,12/04/2021,94400,Yes,1,1,5,38,No,
+EMP-1769,  pooja kulkarni ,Non-Binary,47,Engineering,QA Engineer,2015-01-06,131941,No,1,2,11,11,No,
+EMP-2313,  rohan iyer ,Male,25,Human Resources,HR Business Partner,2021-11-19,76633,Yes,3,4,4,13,No,
+EMP-2046,Riya Menon,female,33,Human Resources,HR Specialist,2021-03-24,87931,Yes,3,4,5,8,No,
+EMP-2089,ADITYA JOSHI,Female,27,R&D,Product Researcher,2023-11-22,,no,2,3,2,4,No,
+EMP-2248,Nikhil Nair,Male,44,R&D,Product Researcher,2018-09-08,137975,No,2,3,8,42,No,
+EMP-1956,Aditya Nair,Male,51,Human Resources,HR Specialist,2024-04-11,,No,4,4,2,5,No,
+EMP-2417,Siddharth Desai,F,57,Engineering,QA Engineer,2020-09-21,110485,No,4,4,6,24,Yes,Relocation
+EMP-2475,  neha menon ,Male,42,Sales,Sales Executive,2026-02-20,47874,Yes,1,2,0,3,Yes,Manager/Culture
+EMP-2450,Aditya Gupta,Female,30,Engineering,Data Analyst,2026-05-24,97243,No,3,2,0,28,No,
+EMP-1670,RIYA DESAI,Female,31,Marketing,Content Strategist,2017-10-08,112432,Yes,3,4,9,41,No,
+EMP-1544,  arjun nair ,Female,57,Engineering,QA Engineer,2021-06-28,97810,No,2,2,5,39,No,
+EMP-1672,Ananya Sharma,M,57,Sales,Account Manager,2018-10-18,103835,No,2,4,8,9,No,
+EMP-2024,Karthik kapoor,Male,41,Engineering,Data Analyst,"Mar 28, 2025",81151,Yes,2,3,1,37,No,
+EMP-1135,Nikhil Nair,Male,55,Human Resources,HR Business Partner,25/10/2016,111576,No,2,3,10,31,No,
+EMP-2086,Sneha Sharma,Male,38,Engineering,DevOps Engineer,2026-03-17,67942,No,2,4,0,13,No,
+EMP-1471,Ishita Joshi,Male,54,Engineering,DevOps Engineer,2017-06-03,132384,Yes,2,2,9,15,No,
+EMP-2048,Rahul Iyer,Male,24,Sales,Sales Executive,2023-06-03,88878,Yes,3,3,3,32,No,
+EMP-2477,Siddharth Rao,Female,43,Marketing,Marketing Lead,2021-12-07,83915,No,3,3,4,26,No,
+EMP-2344,ROHAN SHARMA,Male,42,Engineering,QA Engineer,2023-10-14,113601,No,4,4,3,9,No,
+EMP-1016,Nandini Singh,Female,55,Sales,Sales Executive,2025-06-08,70510,No,3,1,1,15,no,
+EMP-1137,Rahul Das,Female,,Sales,Account Manager,2023-09-21,86281,Yes,1,3,3,1,No,
+EMP-2068,  aditya nair ,Female,38,engineering ,DevOps Engineer,2016-08-20,151305,Yes,4,2,10,4,Yes,Better Compensation
+EMP-2378,Aditya Verma,Female,29,Engineering,DevOps Engineer,2018-03-23,110483,Yes,2,2,8,9,Yes,Work-Life Balance
+EMP-1569,Manish Verma,Male,58,Sales,Sales Executive,2019-05-03,102101,No,2,3,7,19,No,
+EMP-2129,Manish Singh,Female,-3,Engineering,DevOps Engineer,2021-09-04,123487,Yes,3,3,5,39,No,
+EMP-2133,Kavya Singh,Male,40,Sales,Sales Executive,2020-04-08,98255,No,2,2,6,37,No,
+EMP-1404,Aarav Kulkarni,Male,55,Sales,Business Development Rep,"Nov 12, 2022",70428,No,2,2,3,41,No,
+EMP-1596,Kavya Iyer,Female,45,Sales,Business Development Rep,2026-10-14,"₹52,960",No,3,3,0,5,No,
+EMP-1172,Pooja Nair,Male,56,Marketing,Content Strategist,2020-10-05,98617,No,3,3,6,2,No,
+EMP-1574,Nandini Patel,Female,52,Engineering,QA Engineer,15/07/2025,76134,Yes,2,2,1,36,No,
+EMP-2470,Karthik Desai,Male,34,HR,HR Specialist,17/06/2021,80240,Yes,3,1,5,15,Yes,Better Compensation
+EMP-1858,ANANYA VERMA,Male,27,Human Resources,Talent Acquisition,2025-07-24,"₹65,280",No,3,2,1,4,No,
+EMP-1025,Rohan Nair,F,36,Human Resources,HR Business Partner,2025-11-22,40636,No,2,3,0,29,No,
+EMP-2126,Ishita Verma,Female,55,Sales,Business Development Rep,2026-04-21,52154,No,4,3,0,38,Yes,Better Compensation
+EMP-1655,Arjun Gupta,Male,46,R&D,Research Scientist,2019-12-10,126696,Yes,4,3,6,6,No,
+EMP-1831,Meera Bhat,Female,33,R&D,Research Scientist,2015-01-04,144488,No,1,2,11,15,No,
+EMP-1889,Shreya Desai,Male,51,R&D,Product Researcher,2024-12-09,93988,Yes,2,,1,27,No,
+EMP-2334,Rahul Joshi,Female,57,Sales,Account Manager,2022-11-23,67936,Yes,2,4,3,14,yes,Work-Life Balance
+EMP-1066,Neha kapoor,Female,23,Sales,Sales Executive,2024-09-25,76579,No,3,1,2,5,No,
+EMP-1109,Kavya Das,Female,40,Engineering,Software Engineer,17/07/2017,130252,No,2,3,9,2,No,
+EMP-1947,Nandini Rao,Female,55,Sales,Business Development Rep,2017-10-07,120627,No,4,3,9,15,No,
+EMP-1498,Priya Desai,M,38,Marketing,Content Strategist,2021-09-18,107309,Yes,2,2,5,8,Yes,Better Compensation
+EMP-1525,Pooja Singh,Male,37,Engineering,Software Engineer,2021-07-18,99280,No,3,2,5,21,0,
+EMP-2084,Aarav Reddy,Female,54,R&D,Product Researcher,2017-02-19,148124,No,3,3,9,35,No,
+EMP-1152,Ishita Iyer,Male,43,Human Resources,HR Business Partner,2020-12-07,72538,Yes,2,4,5,42,No,
+EMP-1937,Divya Das,Male,50,Marketing,Growth Analyst,2018-03-08,94545,No,3,3,8,28,No,
+EMP-1337,Priya Sharma,Male,52,Sales,Sales Executive,2015-07-06,114903,No,3,4,11,5,Yes,Career Growth
+EMP-1844,Arjun Iyer,Female,40,R&D,Product Researcher,2016-04-24,"₹156,418",No,3,3,10,17,No,
+EMP-1175,Ishita Reddy,Male,40,Sales,Sales Executive,2017-05-14,95824,Yes,3,3,9,7,No,
+EMP-1763,Rahul Verma,Male,48,Sales,Sales Executive,2021-07-13,94805,Yes,4,3,5,18,No,
+EMP-2206,Varun Das,Female,29,Human Resources,HR Specialist,2020-08-09,73981,No,3,3,6,15,No,
+EMP-1418,Pooja Kulkarni,M,52,Marketing,Growth Analyst,2017-09-14,101460,No,2,3,9,37,No,
+EMP-1752,Rahul Singh,Male,58,Sales,Account Manager,2016-02-28,105530,No,3,2,10,11,No,
+EMP-1220,Rahul Kulkarni,Male,55,R&D,Product Researcher,2016-11-17,143432,No,4,1,9,12,No,
+EMP-1118,Manish Verma,female,32,Engineering,DevOps Engineer,2016-03-24,145887,N,3,4,10,9,No,
+EMP-2442,  riya gupta ,Female,42,Engineering,DevOps Engineer,"Mar 17, 2018",,No,2,4,8,21,0,
+EMP-2055,Ishita Joshi,Female,55,Human Resources,HR Business Partner,"Oct 22, 2016",95189,N,3,3,10,39,No,
+EMP-1150,Vikram kapoor,Male,43,Sales,Account Manager,2018-11-12,103143,Yes,3,2,7,18,No,
+EMP-1096,Ishita Nair,Female,44,Sales,Sales Executive,2022-08-05,91502,No,3,3,4,7,No,
+EMP-1385,Nandini Verma,Female,52,Engineering,Software Engineer,2015-09-28,158715,No,3,2,11,29,No,
+EMP-1744,Vikram kapoor,Male,54,Human Resources,HR Specialist,2024-07-08,52710,Yes,4,3,2,28,No,
+EMP-1400,  aarav menon ,Male,48,Engineering,DevOps Engineer,2015-02-09,133061,Yes,4,1,11,5,Yes,Work-Life Balance
+EMP-2123,Ananya Singh,Male,27,R&D,Research Scientist,11/01/2023,99934,Yes,3,1,3,30,No,
+EMP-1295,Priya Nair,Female,56,Marketing,Marketing Lead,2018-04-21,115575,No,2,2,8,11,No,
+EMP-1374,Pooja Bhat,Female,30,Engineering,Data Analyst,2021-06-11,"₹121,326",No,3,2,5,38,Yes,Manager/Culture
+EMP-1286,Shreya Iyer,Female,45,R&D,Research Scientist,2020-03-13,129199,No,3,2,6,28,No,
+EMP-2392,Nandini Das,Male,32,Sales,Sales Executive,2023-08-10,73815,Yes,2,2,3,3,Yes,Relocation
+EMP-2305,Aarav Gupta,Female,47,Engineering,Data Analyst,2022-01-20,120973,No,1,4,4,16,No,
+EMP-1824,Kavya Iyer,Female,40,Sales,Business Development Rep,2015-09-24,116377,Yes,2,1,11,12,Yes,Career Growth
+EMP-1189,Divya Singh,Female,24,Sales,Account Manager,2026-04-08,73039,No,4,,0,38,No,
+EMP-1256,Rahul Verma,Male,27,Engineering,QA Engineer,2026-03-08,88044,No,3,3,0,32,No,
+EMP-2318,Aditya Kulkarni,Male,24,Engineering,Software Engineer,2023-01-17,,Y,3,3,3,11,No,
+EMP-2254,Shreya Sharma,Non-Binary,29,R&D,Research Scientist,2018-02-26,138313,No,3,4,8,10,No,
+EMP-1270,Neha Rao,Female,45,R&D,Product Researcher,2020-06-29,108261,No,3,,6,2,No,
+EMP-2422,Siddharth Das,Male,46,Marketing,Growth Analyst,2019-04-27,107116,No,3,3,7,15,No,
+EMP-1060,Pooja Nair,Male,52,Sales,Account Manager,2019-02-04,104718,No,4,3,7,17,No,
+EMP-1391,Siddharth Verma,Male,32,Sales,Business Development Rep,2016-01-04,115654,Yes,,4,10,20,No,
+EMP-1112,Shreya Menon,Male,48,Marketing,Content Strategist,2017-06-06,103218,No,4,3,9,40,No,
+EMP-2445,Arjun Menon,Male,36,Human Resources,Talent Acquisition,2018-02-18,91732,No,3,2,8,42,No,
+EMP-1790,Varun Gupta,female,48,R&D,ML Engineer,2020-01-11,133446,No,3,2,6,8,Yes,Better Compensation
+EMP-2220,Divya Bhat,Non-Binary,24,R&D,ML Engineer,12/11/2022,110489,No,3,1,3,12,No,
+EMP-1452,Siddharth Gupta,Female,28,Engineering,Data Analyst,"Oct 20, 2019",133626,Yes,2,2,7,37,No,
+EMP-1651,Deepak Gupta,Female,56,Human Resources,HR Specialist,2015-01-23,124044,N,4,3,11,14,No,
+EMP-1441,Nandini Iyer,Female,32,Human Resources,HR Specialist,2021-05-04,92542,No,1,3,5,4,No,
+EMP-1261,Aditya Das,Female,33,Sales,Sales Executive,2015-03-28,115522,No,1,3,11,3,No,
+EMP-2211,Ishita Joshi,Male,44,Engineering,QA Engineer,2015-04-15,149157,Yes,3,3,11,30,No,
+EMP-1942,Rahul Nair,Non-Binary,37,Engineering,QA Engineer,2018-02-17,140860,Yes,3,1,8,20,No,
+EMP-2176,Shreya Kulkarni,Female,54,Sales,Sales Executive,2016-10-08,123641,No,3,2,10,30,Yes,Career Growth
+EMP-2164,Siddharth Sharma,Female,37,Sales,Account Manager,2024-02-04,80857,No,4,3,2,1,No,
+EMP-2388,Arjun Verma,Male,47,R&D,Research Scientist,2018-08-12,144740,No,4,3,8,7,No,
+EMP-1881,Sneha Patel,Female,46,Engineering,Software Engineer,2016-01-29,130617,No,4,4,10,26,No,
+EMP-1522,Nikhil Sharma,Male,25,R&D,Research Scientist,2022-04-17,116749,No,3,1,4,8,Yes,Manager/Culture
+EMP-1228,Divya Iyer,Female,49,Engineering,Software Engineer,2026-02-12,93847,No,3,3,0,17,No,
+EMP-2365,Arjun Nair,Female,36,R&D,Research Scientist,"Sep 17, 2017",127260,No,3,3,9,35,No,
+EMP-1147,Rahul Reddy,Female,47,Sales,Sales Executive,2017-08-16,118048,No,2,2,9,41,Yes,Manager/Culture
+EMP-1252,Meera Nair,Male,26,Sales,Business Development Rep,2021-03-08,92201,N,3,2,5,20,No,
+EMP-2421,Vikram Sharma,M,32,Marketing,Growth Analyst,2025-01-11,54634,No,3,2,1,22,no,
+EMP-2034,Riya Sharma,Female,53,Marketing,Marketing Lead,2017-10-28,"₹127,613",No,2,4,9,3,No,
+EMP-1357,Ishita Desai,Male,48,Engineering,QA Engineer,2021-04-06,122463,No,2,1,5,32,No,
+EMP-1548,Aditya Sharma,M,56,Engineering,DevOps Engineer,2016-09-17,132785,No,3,1,10,39,No,
+EMP-1287,Varun Nair,Male,22,Human Resources,Talent Acquisition,2025-08-24,77251,No,3,3,1,8,No,
+EMP-1015,Manish Kulkarni,Male,22,Marketing,Marketing Lead,2025-08-03,85444,No,3,4,1,8,No,
+EMP-1723,Siddharth Nair,Male,22,Sales,Sales Executive,2025-09-18,76610,Y,1,3,1,8,Yes,Work-Life Balance
+EMP-1615,Kavya Nair,Female,56,Sales,Sales Executive,2018-12-10,113952,No,2,1,7,39,No,
+EMP-1961,Karthik Joshi,Female,50,Marketing,Content Strategist,2015-12-28,108550,No,4,3,10,1,No,
+EMP-1557,Neha Menon,Male,44,engineering ,Software Engineer,2016-03-31,133238,Yes,2,2,10,29,No,
+EMP-1344,Aarav Singh,Male,27,Engineering,DevOps Engineer,2020-04-20,113709,Yes,2,3,6,4,no,
+EMP-1692,Varun Bhat,Male,28,Sales,Account Manager,2018-12-13,101152,No,3,2,7,17,No,
+EMP-1006,Karthik Gupta,Female,50,Engineering,Data Analyst,2026-01-04,80432,Yes,3,1,0,5,No,
+EMP-1657,Varun Reddy,Male,27,Sales,Sales Executive,"Feb 06, 2020",89212,No,4,3,6,13,No,
+EMP-1867,Nandini Rao,Female,36,Sales,Sales Executive,22/05/2019,103110,No,2,3,7,40,No,
+EMP-1045,Vikram Patel,Male,33,Human Resources,Talent Acquisition,2019-07-28,85515,Yes,2,4,7,33,No,
+EMP-1705,Aarav Bhat,Female,-3,Sales,Business Development Rep,2026-09-10,59554,No,3,3,0,10,No,
+EMP-1487,Arjun Reddy,Female,22,Sales,Account Manager,2025-08-18,56576,No,2,3,1,34,No,
+EMP-2033,Riya Das,Male,58,R&D,Research Scientist,26/07/2020,131813,No,3,3,6,30,No,
+EMP-1073,Kavya Rao,Male,37,Human Resources,HR Specialist,"Dec 02, 2024",45576,Yes,3,3,1,4,No,
+EMP-1958,Shreya Rao,female,29,Sales,Business Development Rep,2017-11-18,93735,No,1,3,8,7,No,
+EMP-2098,Divya Kulkarni,Female,42,Engineering,DevOps Engineer,01/04/2021,94052,Yes,1,3,5,41,Yes,Work-Life Balance
+EMP-2035,Varun Sharma,Female,46,Marketing,Content Strategist,2014-12-29,112369,No,4,2,11,2,No,
+EMP-2391,Deepak Patel,Female,53,Marketing,Growth Analyst,"May 06, 2017",114717,No,3,2,9,18,Yes,Relocation
+EMP-1074,Varun Singh,Female,56,Sales,Sales Executive,"Oct 25, 2021",79949,No,3,2,5,5,No,
+EMP-1363 ,Nikhil Kulkarni,Female,52,Sales,Account Manager,2015-08-27,134555,Yes,3,2,11,5,No,
+EMP-1746,Vikram Sharma,Male,28,Engineering,Software Engineer,2021-09-18,100038,Y,3,,5,34,No,
+EMP-1529,Nikhil Bhat,Female,36,Sales,Business Development Rep,2015-06-08,113311,No,2,4,11,11,No,
+EMP-1465,Aditya Das,Male,22,Sales,Sales Executive,2025-10-22,52225,No,2,3,1,9,No,
+EMP-1316,Manish Rao,Male,23,Sales,Business Development Rep,2024-10-18,59162,No,1,3,2,30,No,
+EMP-2354,Siddharth Menon,Female,53,Human Resources,Talent Acquisition,2015-07-13,111920,Yes,3,3,11,15,Yes,Career Growth
+EMP-1351,Aarav Verma,Male,49,Sales,Account Manager,2023-06-05,81562,No,3,4,3,3,Yes,Career Growth
+EMP-1806,NIKHIL JOSHI,Male,41,Marketing,Growth Analyst,2024-02-06,72115,No,4,1,2,35,No,
+EMP-2340,Riya Reddy,Female,32,Human Resources,HR Specialist,2016-05-14,"₹102,012",Yes,3,2,10,17,Yes,Relocation
+EMP-1985,Rohan Rao,Female,41,Engineering,Software Engineer,14/05/2020,131172,Yes,4,3,6,34,No,
+EMP-1238,Riya Joshi,Male,30,R&D,Product Researcher,2025-05-18,91119,No,3,1,1,28,No,
+EMP-1200,MEERA REDDY,Male,33,Engineering,Software Engineer,2021-08-19,104155,No,2,1,5,32,No,
+EMP-1606,Meera Das,Male,46,Human Resources,HR Business Partner,2024-03-09,56203,No,3,2,2,37,No,
+EMP-2380,Varun Patel,Male,39,Sales,Account Manager,2015-07-07,105849,No,3,4,11,11,Yes,Career Growth
+EMP-1196,Varun Sharma,Male,33,Marketing,Content Strategist,2014-12-15,111133,No,3,3,11,19,No,
+EMP-1233,Arjun Das,Male,26,Sales,Sales Executive,2025-01-18,65396,No,3,3,1,36,No,
+EMP-2179,Aarav Reddy,Male,58,Marketing,Content Strategist,2015-12-06,124777,No,2,2,10,27,No,
+EMP-1556,Nandini Desai,Male,32,Engineering,QA Engineer,2021-02-25,115776,No,1,3,5,20,No,
+EMP-2291 ,Pooja Rao,Female,40,Engineering,Software Engineer,"May 19, 2016",129909,No,4,2,10,42,No,
+EMP-1113,Aditya Iyer,Female,33,engineering ,Software Engineer,2022-07-18,"₹99,049",No,2,4,4,6,0,
+EMP-1905,Aarav Nair,Male,25,Sales,Account Manager,2022-05-27,94596,No,2,3,4,21,No,
+EMP-1772,Ishita Patel,Female,53,Engineering,Software Engineer,2020-09-01,117760,Yes,3,1,6,19,No,
+EMP-1366,Neha kapoor,Female,49,R&D,Research Scientist,2021-03-09,123174,N,2,3,5,13,No,
+EMP-1499,Karthik Joshi,Female,23,Marketing,Growth Analyst,2024-07-30,60978,Yes,1,1,2,26,Yes,Work-Life Balance
+EMP-1787,Manish Singh,Male,53,Engineering,QA Engineer,2025-08-23,"₹105,370",N,3,2,1,15,No,
+EMP-1031,Rohan kapoor,Non-Binary,38,Sales,Account Manager,2020-02-29,100993,No,3,4,6,19,Yes,Relocation
+EMP-2215,Riya Menon,Male,39,Engineering,DevOps Engineer,2018-05-23,136447,no,1,4,8,28,No,
+EMP-1265,  manish menon ,Male,39,R&D,ML Engineer,2023-04-06,122240,No,2,3,3,37,No,
+EMP-1153,Sneha Das,Male,57,Engineering,Data Analyst,2022-01-29,88047,No,3,3,4,2,No,
+EMP-1212,Pooja Singh,M,38,Sales,Account Manager,2021-06-10,72344,No,2,2,5,38,Yes,Career Growth
+EMP-1662,Nikhil Das,Male,30,Sales,Account Manager,2023-04-06,74066,No,3,1,3,6,Yes,Better Compensation
+EMP-1996,Manish Menon,Male,52,Human Resources,HR Business Partner,2015-02-24,102203,No,3,1,11,10,No,
+EMP-2178,Rahul Singh,Female,48,R&D,Research Scientist,2023-10-04,121918,No,2,2,3,37,No,
+EMP-1479,Nikhil Gupta,Female,56,R&D,ML Engineer,2023-04-17,111034,Yes,3,1,3,28,Yes,Work-Life Balance
+EMP-2417,Siddharth Desai,F,57,Engineering,QA Engineer,2020-09-21,110485,No,4,4,6,24,Yes,Relocation
+EMP-1507,Sneha Kulkarni,M,49,Sales,Sales Executive,2025-02-26,80302,no,3,4,1,40,No,
+EMP-1176,Rohan kapoor,Male,28,Sales,Business Development Rep,2019-03-08,96166,Y,4,2,7,24,No,
+EMP-1473,Riya Desai,Male,31,Human Resources,HR Specialist,2026-08-25,62036,No,4,3,0,37,Yes,Work-Life Balance
+EMP-1687,Arjun Rao,female,43,R&D,ML Engineer,2016-12-31,,Yes,2,3,9,13,Yes,Work-Life Balance
+EMP-1497,Ananya kapoor,Female,23,R&D,ML Engineer,2024-09-04,117031,No,3,2,2,6,No,
+EMP-1601,Arjun Reddy,Male,57,Human Resources,HR Specialist,2021-08-18,70201,Yes,3,3,5,4,No,
+EMP-1639,Aditya Bhat,Female,41,Engineering,DevOps Engineer,2017-01-13,140146,No,3,4,9,22,Yes,Manager/Culture
+EMP-2176,Shreya Kulkarni,Female,54,Sales,Sales Executive,2016-10-08,123641,No,3,2,10,30,Yes,Career Growth
+EMP-1991,Arjun Rao,Male,51,Engineering,DevOps Engineer,2019-01-15,126479,No,2,4,7,39,No,
+EMP-1503,Priya Kulkarni,Male,30,Sales,Account Manager,07/04/2026,48035,No,4,,0,33,No,
+EMP-2289,Deepak Bhat,Male,23,Sales,Business Development Rep,2023-12-02,86918,No,1,1,2,8,0,
+EMP-2003,Aarav Rao,Male,45,R&D,Product Researcher,2019-04-02,136773,No,4,3,7,25,No,
+EMP-1686,Siddharth Gupta,Female,47,R&D,Product Researcher,2021-11-12,,No,2,4,4,19,No,
+EMP-2124,Shreya Rao,Female,22,Engineering,DevOps Engineer,2025-01-10,77970,No,4,2,1,29,No,
+EMP-1333,Shreya Sharma,Female,27,Engineering,Software Engineer,2025-06-06,93212,No,2,3,1,33,0,
+EMP-1131,Kavya Menon,Male,49,Engineering,QA Engineer,19/05/2015,156833,No,3,3,11,7,No,
+EMP-1950,Priya Desai,Male,38,Human Resources,Talent Acquisition,2019-04-17,86993,Yes,3,4,7,39,Yes,Work-Life Balance
+EMP-1421,Manish Gupta,Female,22,Sales,Account Manager,2025-02-25,49183,No,3,3,1,29,Yes,Career Growth
+EMP-1598,Aditya Joshi,Male,22,Engineering,DevOps Engineer,2025-05-04,86352,No,1,2,1,3,No,
+EMP-1888,Ananya Singh,Male,24,Sales,Business Development Rep,2026-01-12,51491,Yes,4,2,0,22,Yes,Work-Life Balance
+EMP-1703,Sneha Singh,Male,35,Marketing,Marketing Lead,2019-10-31,104682,No,2,3,7,11,Yes,Manager/Culture
+EMP-2160,Sneha Gupta,Male,39,R&D,Research Scientist,2015-01-06,135235,No,4,3,11,16,No,
+EMP-2295,Meera Kulkarni,Female,41,Marketing,Content Strategist,27/02/2019,85499,Yes,4,4,7,21,No,
+EMP-1365,Aarav Joshi,Male,32,Sales,Sales Executive,2026-08-23,71815,No,3,2,0,8,Yes,Relocation
+EMP-1732,Meera Bhat,Male,41,Engineering,QA Engineer,2025-12-09,85497,No,2,3,0,2,No,
+EMP-1974,Neha Singh,Male,26,Human Resources,HR Specialist,2021-05-17,95990,No,3,1,5,28,No,
+EMP-1289,Manish Nair,Female,22,R&D,ML Engineer,2025-10-30,90700,No,1,3,1,13,Yes,Work-Life Balance
+EMP-1521,Riya Bhat,Male,33,Engineering,DevOps Engineer,2024-12-22,101738,No,3,2,1,10,No,
+EMP-1762,Neha Desai,M,44,Engineering,DevOps Engineer,18/12/2018,120392,Yes,3,3,7,24,Yes,Work-Life Balance
+EMP-2000,Nandini Bhat,Female,45,Human Resources,HR Specialist,"Oct 18, 2017",117741,No,4,3,9,3,No,
+EMP-2107,  priya desai ,Female,46,Engineering,DevOps Engineer,2014-11-26,150421,No,3,3,11,36,No,
+EMP-2268,Riya Rao,Female,22,Sales,Account Manager,2024-12-15,57764,N,2,2,1,35,No,
+EMP-2296,Siddharth Nair,Male,52,R&D,Product Researcher,2021-02-12,"₹123,706",Yes,1,2,5,19,Yes,Relocation
+EMP-2430,Aarav Iyer,Female,44,Engineering,DevOps Engineer,"Sep 20, 2015",140316,No,2,1,11,10,No,
+EMP-2458,Nandini Patel,Female,28,Sales,Business Development Rep,2020-02-17,93251,No,3,2,6,24,Yes,Better Compensation
+EMP-1075,Ananya Desai,Male,47,HR,Talent Acquisition,2022-03-17,83318,No,3,2,4,38,0,
+EMP-2312,Meera Verma,Male,39,R&D,Research Scientist,2024-11-10,101598,No,3,1,1,12,No,
+EMP-1778,Neha kapoor,Female,27,R&D,Product Researcher,2020-07-11,120549,No,3,4,6,42,No,
+EMP-2201 ,Manish Gupta,Female,26,Sales,Sales Executive,2021-06-05,77258,No,3,4,5,10,No,
+EMP-1399,Vikram Joshi,Male,52,Marketing,Marketing Lead,2022-11-29,89689,No,3,2,3,34,No,
+EMP-1163,Siddharth Bhat,Male,36,Sales,Business Development Rep,2021-12-28,73635,Yes,2,3,4,13,No,
+EMP-1933,Arjun Rao,Female,49,Marketing,Growth Analyst,07/09/2018,97611,Yes,3,2,8,3,No,
+EMP-2449,Rahul kapoor,Male,45,Marketing,Content Strategist,2024-06-07,"₹88,745",Yes,3,4,2,4,No,
+EMP-1146,Vikram Verma,Female,47,Marketing,Marketing Lead,2021-07-09,92594,No,3,2,5,29,No,
+EMP-1810,Siddharth Reddy,Male,49,Sales,Business Development Rep,2020-06-04,88318,No,3,3,6,2,No,
+EMP-2426,Neha Rao,Non-Binary,44,Engineering,QA Engineer,2023-11-09,93250,Yes,3,4,2,13,Yes,Better Compensation
+EMP-1054,Siddharth Patel,Female,57,R&D,Research Scientist,2024-03-25,87631,No,3,2,2,11,No,
+EMP-1422,Divya Gupta,Male,34,Human Resources,HR Business Partner,2023-08-29,56839,No,2,2,3,25,No,
+EMP-2324,  riya sharma ,Male,54,Engineering,QA Engineer,2020-09-11,127042,No,3,1,6,28,No,
+EMP-2397,  divya menon ,Male,36,Engineering,Software Engineer,2020-06-09,115716,No,3,2,6,27,No,
+EMP-2010,Riya Kulkarni,Female,27,R&D,Product Researcher,2020-06-15,123303,No,3,3,6,21,No,
+EMP-1056,Vikram Menon,Male,47,Engineering,QA Engineer,2025-05-22,79529,Yes,2,1,1,19,No,
+EMP-2203,Ananya Sharma,Female,48,R&D,Product Researcher,31/07/2026,73401,Yes,3,3,0,29,Yes,Career Growth
+EMP-1184,Shreya Bhat,Male,50,Sales,Account Manager,2016-10-13,121188,No,3,4,10,18,No,
+EMP-1393,ISHITA BHAT,Male,50,Human Resources,HR Specialist,2015-09-28,125617,No,4,3,11,37,No,
+EMP-1482,Priya Nair,Male,45,R&D,ML Engineer,24/05/2026,78585,Yes,1,3,0,8,No,
+EMP-2413,Shreya Sharma,Female,22,Marketing,Content Strategist,2025-07-27,65622,No,3,2,1,21,No,
+EMP-2059,Nikhil Patel,Male,30,Sales,Sales Executive,"Dec 16, 2016",101439,Yes,3,1,9,4,Yes,Work-Life Balance
+EMP-1882,Ananya Menon,Male,23,R&D,Research Scientist,2023-12-06,90571,No,2,4,2,28,No,
+EMP-1957,Riya Sharma,Male,46,Engineering,DevOps Engineer,2017-04-29,124959,No,3,4,9,12,No,
+EMP-2371,  nandini kapoor ,Male,45,Marketing,Content Strategist,2020-10-24,103064,No,2,3,6,27,No,
+EMP-1804,Divya Joshi,Male,53,R&D,Product Researcher,2021-08-20,,No,3,2,5,38,No,
+EMP-1125,Meera Das,Female,34,Engineering,Data Analyst,"Jul 29, 2025",105175,Yes,1,2,1,17,Yes,Work-Life Balance
+EMP-2005,Shreya Desai,Female,23,Engineering,Software Engineer,2023-12-05,79413,No,3,4,2,32,No,
+EMP-1284,RIYA KULKARNI,Female,34,R&D,Product Researcher,2017-12-29,127059,No,3,2,8,39,No,
+EMP-2244,Ananya Patel,Female,34,Marketing,Growth Analyst,"Dec 16, 2014",122644,No,3,2,11,41,No,
+EMP-2249,Karthik Bhat,Male,36,Engineering,DevOps Engineer,2015-01-15,141499,Yes,3,4,11,10,Yes,Relocation
+EMP-2472,Aditya Patel,Female,40,Human Resources,Talent Acquisition,2026-04-25,57484,No,2,3,0,31,No,
+EMP-1510,Varun Nair,Female,47,R&D,ML Engineer,2025-12-08,87149,No,4,3,0,34,0,
+EMP-1141,Nikhil Rao,Female,46,Sales,Sales Executive,2018-11-20,"₹83,292",No,2,2,7,15,No,
+EMP-1962,Varun Nair,Male,47,Engineering,Software Engineer,2019-06-26,106256,No,3,3,7,12,No,
+EMP-1589,Neha Bhat,Female,47,Human Resources,HR Specialist,2020-05-01,90870,No,3,,6,20,No,
+EMP-1929,Ishita Nair,Female,22,Engineering,Software Engineer,2024-11-25,75129,Yes,2,1,,5,No,
+EMP-1737,Riya Nair,Male,22,Engineering,QA Engineer,2025-03-16,98130,No,2,,1,34,No,
+EMP-1818,Kavya Sharma,Female,51,Marketing,Marketing Lead,23/04/2016,123540,Yes,1,2,10,15,No,
+EMP-2369,Rahul Rao,Female,35,R&D,ML Engineer,14/08/2023,102920,No,1,3,3,40,No,
+EMP-1412,Aditya Kulkarni,Male,52,Marketing,Content Strategist,2017-07-28,129485,No,3,4,9,25,No,
+EMP-1626 ,Nikhil Bhat,Female,48,Human Resources,HR Specialist,06/09/2016,119377,Yes,3,2,10,36,Yes,Career Growth
+EMP-2221,Neha Bhat,M,36,R&D,Research Scientist,2015-12-06,"₹154,992",No,2,2,10,11,No,
+EMP-1902,Divya Joshi,Female,58,Engineering,Data Analyst,2017-12-07,129452,Yes,3,4,8,4,No,
+EMP-1267,Priya Desai,M,43,Sales,Sales Executive,2016-06-29,112578,No,3,2,10,29,No,
+EMP-2476,  meera desai ,Female,58,Engineering,Software Engineer,"Sep 14, 2017",133121,No,1,3,9,33,Yes,Relocation
+EMP-2401,Riya Kulkarni,Male,43,Sales,Sales Executive,"Dec 07, 2017",114900,No,3,2,8,9,No,
+EMP-1591,Rohan Bhat,Male,30,R&D,ML Engineer,2024-04-28,107899,No,2,2,2,13,No,
+EMP-2306,Ananya kapoor,Male,50,Sales,Account Manager,2015-04-14,108848,No,3,4,11,11,No,
+EMP-1613,Sneha Kulkarni,Female,22,Engineering,Data Analyst,2025-09-07,72152,Yes,2,2,1,30,No,
+EMP-2269,Shreya Verma,Male,37,Engineering,DevOps Engineer,2023-07-01,109332,Yes,3,3,3,29,No,
+EMP-1943,Kavya Desai,Male,27,Engineering,Data Analyst,2020-01-27,"₹119,017",No,3,4,6,29,No,
+EMP-1157,Siddharth Sharma,Female,54,Sales,Business Development Rep,2026-03-11,52070,Yes,4,2,0,17,No,
+EMP-1494,Sneha Desai,Female,28,Sales,Business Development Rep,2022-02-09,86630,No,2,4,4,35,No,
+EMP-1329,Neha Joshi,Male,49,Sales,Business Development Rep,2019-12-11,93951,No,3,4,6,29,No,
+EMP-1600,Manish Reddy,Male,58,Engineering,Data Analyst,2021-04-09,105495,No,3,4,5,14,No,
+EMP-1210,Neha Singh,Female,47,Sales,Business Development Rep,2020-02-28,85658,N,2,2,6,32,No,
+EMP-1285,Meera Bhat,Female,41,R&D,ML Engineer,2020-11-09,118980,No,3,4,5,11,No,
+EMP-1481,Rohan Patel,Male,34,Sales,Business Development Rep,2021-04-17,98837,Yes,3,4,5,14,Yes,Work-Life Balance
+EMP-1189,Divya Singh,Female,24,Sales,Account Manager,2026-04-08,73039,No,4,,0,38,No,
+EMP-2258,Aditya Sharma,Male,43,Engineering,Data Analyst,2015-01-15,"₹132,035",Yes,2,2,11,28,No,
+EMP-1928,Deepak Kulkarni,Male,35,Marketing,Growth Analyst,2019-10-27,103896,No,3,2,7,32,Yes,Work-Life Balance
+EMP-1853,Divya Gupta,Male,48,Sales,Business Development Rep,2015-03-13,130475,No,3,4,11,25,No,
+EMP-1106,Siddharth Patel,Female,55,Sales,Sales Executive,2017-01-07,119998,Yes,2,3,9,38,No,
+EMP-1242,Deepak kapoor,Female,53,Marketing,Marketing Lead,2024-04-03,77799,No,1,4,2,35,Yes,Better Compensation
+EMP-1232,Meera Menon,Female,40,R&D,ML Engineer,2015-12-05,158954,No,4,3,10,19,No,
+EMP-1539,Riya Das,Female,38,Human Resources,HR Business Partner,"Aug 21, 2026",41526,No,3,2,0,15,No,
+EMP-1013,Siddharth Desai,Male,38,engineering ,DevOps Engineer,2017-11-17,122912,No,1,3,8,22,No,
+EMP-1783,Ishita Iyer,Male,33,Human Resources,Talent Acquisition,05/08/2017,112564,No,3,4,9,1,No,
+EMP-1776,Sneha Iyer,Female,55,engineering ,QA Engineer,2022-09-16,105562,No,4,2,4,7,No,
+EMP-1924,Manish Joshi,Male,51,Marketing,Marketing Lead,"Feb 28, 2019",99043,No,2,4,7,39,No,
+EMP-1279,Kavya Bhat,Female,34,R&D,Product Researcher,2024-05-20,87547,No,3,3,2,11,No,
+EMP-2110,Shreya Iyer,Male,39,Human Resources,HR Specialist,15/04/2023,62976,No,2,3,3,18,No,
+EMP-2418,Arjun Desai,Female,26,Engineering,Software Engineer,2021-06-12,120458,No,2,2,5,4,Yes,Manager/Culture
+EMP-1724,Aditya Das,Female,58,R&D,Research Scientist,2026-10-07,101205,Yes,4,3,0,32,No,
+EMP-1405,Neha Singh,Male,38,R&D,Product Researcher,2014-12-26,137878,Yes,3,2,11,11,No,
+EMP-1248,Aarav Desai,female,42,Sales,Account Manager,2016-02-12,121689,No,1,3,10,4,No,
+EMP-1167,Vikram Bhat,Male,34,Marketing,Marketing Lead,07/12/2014,117247,No,2,1,11,29,No,
+EMP-2142,Sneha Singh,Male,35,Marketing,Marketing Lead,2015-08-15,126434,No,4,4,11,39,No,
+EMP-2323,Rahul Patel,Male,38,Engineering,QA Engineer,"Nov 24, 2023",107639,N,3,3,2,21,No,
+EMP-2239,Arjun Verma,Male,47,Sales,Business Development Rep,2017-06-04,105500,No,4,2,9,30,Yes,Relocation
+EMP-1168,Sneha Iyer,Female,50,Engineering,Data Analyst,2024-07-21,93587,yes,3,3,2,1,No,
+EMP-2185,Arjun Gupta,Female,42,Sales,Account Manager,03/07/2025,77134,No,2,3,1,3,No,
+EMP-1301,Manish Iyer,Male,52,Marketing,Marketing Lead,2015-06-15,127671,No,2,2,11,21,No,
+EMP-2347,Pooja Menon,Female,58,Human Resources,HR Specialist,2015-09-30,119677,Y,3,3,11,11,No,
+EMP-1339,Riya Iyer,Male,58,Engineering,QA Engineer,2019-07-08,126187,Yes,4,2,7,17,No,
+EMP-1493,Varun Sharma,Male,24,R&D,Research Scientist,2023-08-27,93515,No,2,1,3,8,No,
+EMP-2275,Nandini Bhat,Female,40,Sales,Business Development Rep,2016-03-19,109258,Yes,2,2,10,8,No,
+EMP-1466,Divya kapoor,Male,47,Marketing,Content Strategist,2018-05-06,116555,No,3,3,8,33,No,
+EMP-2174,AARAV RAO,Male,55,Sales,Business Development Rep,23/02/2022,69530,No,3,3,4,23,No,
+EMP-1303,Deepak Iyer,Male,28,R&D,Research Scientist,2019-08-15,135436,Yes,2,1,7,27,Yes,Better Compensation
+EMP-2468,Vikram Joshi,F,22,Sales,Sales Executive,2025-05-30,68028,No,3,3,1,41,No,
+EMP-1663,Divya Bhat,Male,25,engineering ,DevOps Engineer,2025-08-28,80892,N,1,3,1,12,yes,Manager/Culture
+EMP-1311 ,Karthik Rao,Male,41,Engineering,QA Engineer,2019-03-05,115030,No,3,4,7,37,No,
+EMP-1710,Arjun Bhat,Non-Binary,24,Sales,Account Manager,2023-02-05,64329,Yes,3,3,3,32,No,
+EMP-1862,Priya Menon,Male,31,Human Resources,HR Business Partner,2020-10-11,72879,Yes,4,2,6,1,No,
+EMP-1565,Meera Verma,Male,49,Sales,Sales Executive,2017-12-15,118512,No,2,3,8,19,No,
+EMP-1022,Karthik Kulkarni,Male,40,Human Resources,HR Specialist,2021-08-03,73795,Yes,4,3,5,9,No,
+EMP-2276,Shreya Joshi,Female,45,Engineering,Software Engineer,2020-05-27,116581,No,1,3,6,41,No,
+EMP-1272,Nikhil Desai,Female,30,Engineering,Data Analyst,2025-03-16,85431,Yes,1,2,1,13,Yes,Manager/Culture
+EMP-1789,Rahul Das,Male,36,Marketing,Content Strategist,2024-02-26,75327,No,2,4,2,16,No,
+EMP-2353,Aditya Singh,Male,49,Marketing,Marketing Lead,2025-02-09,69660,Yes,4,4,1,35,No,
+EMP-1886,Rohan Joshi,Male,32,Sales,Sales Executive,2025-03-30,50143,No,3,2,1,18,0,
+EMP-1464,Rohan Rao,Male,33,Engineering,QA Engineer,06/07/2025,,No,3,4,1,12,No,
+EMP-1260,Sneha Reddy,Male,35,Engineering,Data Analyst,2014-11-29,146836,No,3,3,11,18,No,
+EMP-2205,Kavya Sharma,Male,36,Human Resources,HR Business Partner,2025-02-19,"₹60,193",No,3,2,1,5,Yes,Manager/Culture
+EMP-1080,Varun Joshi,Male,54,Engineering,Software Engineer,04/04/2022,93626,Yes,4,2,4,20,No,
+EMP-1834,Rohan Kulkarni,Female,25,Sales,Sales Executive,2025-07-18,49349,No,3,3,1,13,No,
+EMP-2035,Varun Sharma,Female,46,Marketing,Content Strategist,2014-12-29,112369,No,4,2,11,2,No,
+EMP-2454,Nikhil Kulkarni,Male,55,R&D,ML Engineer,2015-05-27,137154,No,2,4,11,27,No,
+EMP-1087,Deepak Iyer,Male,,R&D,ML Engineer,2019-12-06,131974,No,,3,6,28,No,
+EMP-1352,Vikram Sharma,Male,50,Engineering,QA Engineer,2025-07-06,93855,Yes,3,3,1,33,No,
+EMP-1512,Karthik Menon,Non-Binary,-3,Marketing,Content Strategist,2023-01-06,82864,No,2,4,3,2,No,
+EMP-1255,Nikhil Singh,Male,26,Engineering,DevOps Engineer,2021-02-15,123926,Y,3,3,5,31,No,
+EMP-1917,MANISH BHAT,Male,40,Engineering,DevOps Engineer,2019-09-12,109665,No,3,3,7,17,No,
+EMP-2342,Deepak Desai,Male,42,Human Resources,Talent Acquisition,2018-08-12,97295,No,3,3,8,16,No,
+EMP-1893,Neha Verma,Female,32,Engineering,Data Analyst,2016-07-03,130378,Yes,3,2,10,18,No,
+EMP-1749,Riya Kulkarni,Male,25,R&D,Product Researcher,"Jul 08, 2024",105148,No,2,3,2,29,Yes,Relocation
+EMP-1356,Pooja Verma,Female,53,Marketing,Content Strategist,2018-03-02,104347,Yes,4,3,8,19,No,
+EMP-2396,Nikhil Nair,Female,33,Sales,Sales Executive,2019-07-21,106242,Yes,4,3,7,14,No,
+EMP-2242,Nandini Sharma,Female,53,Engineering,Data Analyst,2022-03-11,105565,No,3,3,4,5,No,
+EMP-2073,Ananya Verma,Male,35,Sales,Sales Executive,"Jan 17, 2015",133617,No,3,4,11,40,No,
+EMP-1330 ,Ananya Desai,Female,29,Human Resources,Talent Acquisition,2024-03-08,67991,No,3,,2,19,Yes,Career Growth
+EMP-1263,Sneha Sharma,Male,32,Engineering,Software Engineer,2024-03-21,91199,No,4,,2,29,No,
+EMP-1865,Nandini Nair,Male,44,Marketing,Growth Analyst,2022-12-10,84217,No,2,3,3,32,Yes,Manager/Culture
+EMP-1577,Siddharth Gupta,Male,33,Engineering,Software Engineer,28/04/2017,136152,No,4,3,9,6,No,
+EMP-1743,Divya Kulkarni,Non-Binary,47,Engineering,Data Analyst,2015-11-21,127047,No,3,4,10,6,No,
+EMP-2409,Ishita Sharma,Male,57,Sales,Sales Executive,"Jul 19, 2016",120836,No,3,2,10,5,No,
+EMP-1291,Vikram Iyer,Male,43,Sales,Business Development Rep,2020-03-02,107845,Yes,3,3,6,33,Yes,Work-Life Balance
+EMP-1102,Aditya Sharma,Male,28,R&D,Research Scientist,"Apr 03, 2019",138633,No,3,3,7,7,No,
+EMP-1190,Ananya kapoor,Female,29,Sales,Business Development Rep,2023-03-29,85846,No,4,3,3,9,No,
+EMP-1767,Aditya Iyer,Female,41,Engineering,DevOps Engineer,2022-02-17,"₹93,237",No,2,3,4,25,No,
+EMP-2379,Aarav Desai,Female,51,Engineering,DevOps Engineer,2017-09-12,138052,Yes,4,1,9,5,No,
+EMP-2261,Siddharth Das,Female,23,R&D,ML Engineer,2024-10-09,104439,N,2,4,2,36,No,
+EMP-2074,Pooja Singh,Male,37,Sales,Business Development Rep,"Nov 22, 2015",118112,Yes,2,2,10,38,No,
+EMP-1634,Siddharth Desai,Male,22,Sales,Sales Executive,2024-11-29,50426,Yes,2,4,,20,No,
+EMP-1149,Aarav Das,Female,46,Marketing,Marketing Lead,2019-12-18,96816,Yes,3,4,6,27,Yes,Better Compensation
+EMP-1745,Aditya Desai,Male,56,Sales,Business Development Rep,2019-07-19,85845,No,1,3,7,4,No,
+EMP-1345,Nandini Desai,Female,28,Sales,Business Development Rep,2022-02-02,82045,Yes,3,3,4,16,Yes,Better Compensation
+EMP-1809,Manish Bhat,Female,33,R&D,Research Scientist,2020-03-20,139743,Yes,3,2,6,42,No,
+EMP-2060,NIKHIL JOSHI,Male,42,R&D,ML Engineer,28/11/2015,152368,No,3,2,10,1,Yes,Career Growth
+EMP-1969,SIDDHARTH GUPTA,Female,55,Engineering,Data Analyst,2023-11-28,101984,No,1,4,2,40,No,
+EMP-1638,Kavya Verma,M,57,Sales,Account Manager,2021-08-02,90536,No,4,2,5,21,No,
+EMP-2279,Aditya Reddy,Female,38,Engineering,Software Engineer,2016-01-15,125823,No,3,1,10,22,No,
+EMP-1392,Vikram kapoor,Male,38,engineering ,QA Engineer,2020-04-21,112071,No,3,3,6,18,No,
+EMP-1902,Divya Joshi,Female,58,Engineering,Data Analyst,2017-12-07,129452,Yes,3,4,8,4,No,
+EMP-1171,  divya kulkarni ,Male,,Marketing,Content Strategist,2021-05-07,87415,Yes,2,2,5,5,Yes,Work-Life Balance
+EMP-2191,SNEHA GUPTA,Male,24,R&D,Research Scientist,2024-06-28,113337,No,4,2,2,28,Yes,Relocation
+EMP-1017,Varun Bhat,Female,48,Sales,Business Development Rep,2017-07-14,110387,No,1,2,9,26,No,
+EMP-2183,Neha kapoor,Female,37,Engineering,DevOps Engineer,2018-10-03,114394,Yes,4,2,8,10,Yes,Relocation
+EMP-2348,Deepak Rao,Female,31,R&D,ML Engineer,2019-02-08,144195,No,3,4,7,4,No,
+EMP-1901,Riya Joshi,Male,52,R&D,Research Scientist,2016-03-26,158217,No,4,2,10,13,No,
+EMP-1609,Varun kapoor,Female,24,Sales,Account Manager,2023-05-08,86553,No,3,3,3,9,Yes,Better Compensation
+EMP-1375,Rohan Menon,Male,52,Engineering,DevOps Engineer,2019-11-19,105975,no,1,3,6,7,No,
+EMP-2447,Divya Singh,Male,33,Sales,Business Development Rep,2018-04-14,88449,No,3,2,8,2,No,
+EMP-1208,Riya Sharma,Male,52,Sales,Business Development Rep,2016-09-10,121253,No,3,3,10,27,Yes,Career Growth
+EMP-1989,Meera Singh,Non-Binary,39,R&D,ML Engineer,2021-01-16,127387,No,1,2,5,1,No,
+EMP-1050,Karthik Nair,Male,52,Engineering,Data Analyst,2025-12-01,74157,No,3,3,0,29,No,
+EMP-2427,Rahul Rao,Male,31,Sales,Business Development Rep,2020-02-25,84565,No,2,4,6,17,No,
+EMP-1859,Ishita Gupta,Male,49,Engineering,QA Engineer,2022-09-02,100043,No,1,3,4,40,No,
+EMP-2161,Arjun kapoor,Female,42,Engineering,Data Analyst,01/11/2026,69453,Yes,4,2,0,40,No,
+EMP-1359,Sneha Gupta,Male,39,R&D,ML Engineer,16/06/2024,89015,Yes,3,3,2,27,Yes,Career Growth
+EMP-2434,Priya kapoor,Female,28,R&D,ML Engineer,2019-07-13,115298,No,3,3,7,22,No,
+EMP-1283,Pooja Menon,Non-Binary,35,R&D,Product Researcher,2023-10-15,109141,No,2,1,3,36,No,
+EMP-1994,Riya Kulkarni,Male,44,Marketing,Growth Analyst,2018-09-01,93163,No,3,2,8,18,No,
+EMP-1211,Rohan Singh,Male,38,Sales,Business Development Rep,26/03/2026,50807,No,2,2,0,30,Yes,Better Compensation
+EMP-1661,Siddharth Bhat,Female,39,Marketing,Content Strategist,2015-10-08,115540,Yes,3,1,11,9,No,
+EMP-1023,Varun Nair,Female,37,Engineering,DevOps Engineer,2017-07-11,140428,No,3,4,9,28,no,
+EMP-1254,Karthik Gupta,Male,55,Human Resources,HR Business Partner,2015-10-02,107071,No,2,2,11,24,No,
+EMP-2246,Ishita Patel,Male,44,Marketing,Marketing Lead,2016-05-01,111257,Y,3,2,10,9,No,
+EMP-2120,Aarav Menon,Male,29,Sales,Sales Executive,2024-05-11,78946,Yes,3,4,2,1,No,
+EMP-2457,Priya Iyer,Male,53,Sales,Account Manager,2023-06-12,59634,Yes,4,4,3,25,No,
+EMP-2302,Divya Bhat,Male,34,Sales,Business Development Rep,2021-09-23,103736,Yes,3,1,5,25,Yes,Career Growth
+EMP-1733,Meera Bhat,Male,47,Marketing,Content Strategist,2015-09-29,135848,Yes,3,3,11,14,Yes,Manager/Culture
+EMP-1588,Aarav Verma,Male,26,Sales,Account Manager,2026-08-12,57297,Yes,3,2,0,35,No,
+EMP-1420,Aditya Verma,Female,35,Sales,Business Development Rep,20/07/2020,83623,No,1,2,6,22,No,
+EMP-2197,Siddharth Singh,Female,56,Sales,Business Development Rep,"Jun 17, 2024",63525,No,3,3,2,25,No,
+EMP-2115,Aditya Das,Male,32,Engineering,Software Engineer,2025-12-27,70393,No,1,4,0,18,Yes,Work-Life Balance
+EMP-1911,Ishita Iyer,Male,35,Engineering,DevOps Engineer,2020-07-01,106463,No,3,3,6,23,No,
+EMP-1440,Riya Verma,Female,39,Engineering,DevOps Engineer,2017-08-30,116611,Yes,4,3,9,24,Yes,Relocation
+EMP-2190,Manish Nair,Male,42,Human Resources,Talent Acquisition,2018-07-14,95181,No,3,1,8,35,No,
+EMP-1995,NIKHIL RAO,female,58,Engineering,DevOps Engineer,2022-04-11,113023,No,1,1,4,38,No,
+EMP-1949,Rohan Iyer,Female,51,Engineering,QA Engineer,2021-12-18,105202,No,1,1,4,9,Yes,Work-Life Balance
+EMP-2366,Manish Desai,Male,31,Marketing,Content Strategist,06/04/2026,,Yes,4,2,0,34,No,
+EMP-2218,Aarav Reddy,Female,32,Sales,Sales Executive,22/07/2025,75304,No,4,3,1,10,No,
+EMP-2317,  shreya patel ,Male,47,Sales,Sales Executive,2025-07-12,"₹51,535",No,3,4,1,30,No,
+EMP-1089,Siddharth Iyer,Female,40,Marketing ,Growth Analyst,2016-06-02,134392,Yes,3,3,10,16,No,
+EMP-1382,Rahul Singh,Male,33,Sales,Sales Executive,2021-03-10,76943,No,3,4,5,27,No,
+EMP-1847,Shreya Joshi,Female,33,R&D,ML Engineer,2024-12-14,94842,No,2,2,1,27,No,
+EMP-2412,Kavya Gupta,Female,25,R&D,ML Engineer,2022-08-11,113170,No,3,4,4,40,No,
+EMP-1798,Nikhil Verma,Male,,Sales,Sales Executive,2021-01-30,98373,No,3,4,5,1,No,
+EMP-1878,Deepak Verma,Male,31,Engineering,QA Engineer,2022-11-27,110301,No,3,2,3,13,No,
+EMP-1851,Pooja Kulkarni,Male,24,R&D,Research Scientist,2023-10-16,113918,No,3,2,3,19,No,
+EMP-1642,Rahul Reddy,Female,54,Sales,Account Manager,2025-09-21,80723,No,1,4,1,22,No,
+EMP-1226,Priya kapoor,Female,58,Engineering,Software Engineer,2022-05-21,92634,No,3,1,4,17,Yes,Relocation
+EMP-2469,Aditya Sharma,Male,38,Marketing,Marketing Lead,2014-11-28,130614,No,3,3,11,5,No,
+EMP-2197,Siddharth Singh,Female,56,Sales,Business Development Rep,"Jun 17, 2024",63525,No,3,3,2,25,No,
+EMP-1207,Shreya Nair,female,41,R&D,Research Scientist,2017-07-21,135608,Yes,3,,9,18,No,
+EMP-1343,Meera kapoor,Female,37,Sales,Account Manager,2018-02-19,109717,No,3,3,8,18,Yes,Work-Life Balance
+EMP-2162,Kavya Nair,Female,50,Sales,Account Manager,2025-12-05,48555,Yes,2,2,0,1,No,
+EMP-1381,Meera Bhat,Male,28,Sales,Sales Executive,2019-06-08,91927,No,4,4,7,36,No,
+EMP-1972,Aditya Singh,female,43,Engineering,QA Engineer,2019-07-15,112746,No,2,3,7,9,No,
+EMP-2213,Divya Reddy,Male,39,Marketing,Marketing Lead,2015-08-14,139455,No,3,3,11,5,No,
+EMP-1424,Ishita Verma,M,28,R&D,Research Scientist,2019-10-05,119340,No,3,1,7,35,Yes,Relocation
+EMP-1004,Pooja Patel,Female,49,R&D,ML Engineer,2019-02-06,,No,2,4,7,18,No,
+EMP-2104,Kavya Iyer,Female,49,Marketing,Content Strategist,2023-04-29,79900,No,2,3,3,8,No,
+EMP-2335,Aarav Sharma,Male,46,Sales,Account Manager,2018-12-05,84306,No,3,3,7,33,No,
+EMP-2414,Rohan Bhat,Male,55,Sales,Account Manager,2023-01-19,67323,Yes,4,2,3,27,Yes,Career Growth
+EMP-1505,Manish Gupta,Male,43,Marketing,Growth Analyst,2020-07-26,"₹89,333",No,3,3,6,5,No,
+EMP-1274,Vikram Sharma,Female,37,Sales,Business Development Rep,2019-02-13,93816,Yes,3,4,7,21,Yes,Work-Life Balance
+EMP-1599,Ananya Sharma,Male,57,Engineering,Data Analyst,2018-11-27,132991,No,3,3,7,17,No,
+EMP-1373,Vikram Iyer,female,27,Engineering,Data Analyst,2020-04-14,99055,no,2,2,6,20,Yes,Work-Life Balance
+EMP-2255,  rahul desai ,Male,42,Human Resources,HR Specialist,2025-11-15,56182,N,3,3,0,9,No,
+EMP-2454,Nikhil Kulkarni,Male,55,R&D,ML Engineer,2015-05-27,137154,No,2,4,11,27,No,
+EMP-1873,Shreya Reddy,Male,37,Sales,Business Development Rep,2017-03-05,121659,No,3,2,9,3,No,
+EMP-1932,Arjun Sharma,Male,58,R&D,Product Researcher,2021-08-23,110276,No,3,3,5,30,No,
+EMP-1897,Shreya Patel,Male,22,Engineering,DevOps Engineer,2025-06-15,"₹89,550",No,3,3,1,5,Yes,Career Growth
+EMP-1960,Ishita Singh,Male,43,R&D,Product Researcher,2017-03-17,139172,No,2,2,9,40,No,
+EMP-1688,Ananya Iyer,Male,45,Engineering,DevOps Engineer,2020-06-15,108905,No,,4,6,17,No,
+EMP-1349,Varun Desai,Male,52,R&D,Product Researcher,2022-07-26,114206,No,2,4,4,24,No,
+EMP-1085,Divya Gupta,Female,28,Engineering,DevOps Engineer,2021-12-02,96696,Yes,3,4,4,26,No,
+EMP-1110,Rahul Das,Male,47,R&D,Research Scientist,2016-04-26,146525,Yes,2,1,10,18,No,
+EMP-2065,Neha Iyer,Male,30,Marketing,Growth Analyst,2017-03-06,104935,No,2,1,9,23,No,
+EMP-2027,Rahul Das,Male,47,Engineering,Software Engineer,2022-09-21,105257,Yes,3,1,4,25,Yes,Manager/Culture
+EMP-1587,Aditya Singh,Female,45,R&D,Research Scientist,2024-02-18,105985,No,3,2,2,1,No,
+EMP-1077,Neha Rao,Male,37,R&D,ML Engineer,2023-03-13,109466,Yes,3,4,3,25,No,
+EMP-2394,Arjun Kulkarni,Male,29,Marketing,Growth Analyst,2020-08-31,97805,No,4,2,6,29,No,
+EMP-2102,Nandini Iyer,Female,40,Marketing,Marketing Lead,2016-07-28,134531,No,4,2,10,16,Yes,Career Growth
+EMP-1863,Nandini Menon,Female,46,Sales,Account Manager,2024-07-12,86252,No,4,3,2,25,No,
+EMP-1209,Aditya Joshi,Male,26,Marketing,Content Strategist,2021-08-03,105720,No,3,3,5,6,No,
+EMP-1310,Pooja Kulkarni,Male,31,Human Resources,HR Specialist,2021-01-16,90422,Yes,4,4,5,31,No,
+EMP-1608,Arjun kapoor,Female,23,Sales,Business Development Rep,2024-01-19,68714,Yes,2,3,2,39,No,
+EMP-2121,Manish Bhat,Male,56,Engineering,DevOps Engineer,2019-10-20,107351,No,1,2,7,25,Yes,Work-Life Balance
+EMP-1779,Meera Bhat,Male,44,Human Resources,Talent Acquisition,2021-11-10,78235,Yes,,1,4,27,No,
+EMP-2293,Deepak Reddy,Male,32,Human Resources,HR Business Partner,2023-02-07,,Yes,3,3,3,37,No,
+EMP-1578,DEEPAK NAIR,Male,33,Human Resources,Talent Acquisition,2015-11-18,110015,No,4,2,10,29,No,
+EMP-1728,Deepak Singh,Female,22,Sales,Account Manager,"Jun 30, 2025",79843,No,4,1,1,17,Yes,Better Compensation
+EMP-1768,Sneha Das,Female,37,Sales,Account Manager,2026-09-21,58179,Yes,2,3,0,27,No,
+EMP-1714,Meera Sharma,Male,28,R&D,ML Engineer,2019-04-12,113725,No,4,3,7,9,No,
+EMP-1561,Riya Bhat,Female,22,R&D,Research Scientist,2024-12-26,94683,No,2,3,1,13,Yes,Manager/Culture
+EMP-2263,Ishita Desai,Male,24,Engineering,Data Analyst,2023-01-26,109836,No,,2,3,20,Yes,Manager/Culture
+EMP-2245,Sneha Bhat,Female,57,engineering ,DevOps Engineer,2016-08-30,135214,No,4,2,10,9,No,
+EMP-2175,VIKRAM SHARMA,Female,24,Marketing,Content Strategist,2023-03-31,78765,Yes,1,3,3,1,No,
+EMP-1389,Manish Patel,Male,-3,R&D,Product Researcher,2017-10-30,129808,No,3,3,9,38,No,
+EMP-1570,Vikram Desai,Male,54,R&D,ML Engineer,2015-06-22,157515,Y,2,4,11,23,0,
+EMP-1883,Siddharth Rao,Female,56,engineering ,DevOps Engineer,2026-02-14,91879,No,3,3,0,37,Yes,Relocation
+EMP-1605,Rahul Rao,Female,52,engineering ,Software Engineer,2020-01-20,119065,No,3,3,6,26,No,
+EMP-1134,Meera Bhat,Female,22,Sales,Sales Executive,2025-09-23,66903,Yes,2,2,1,8,No,
+EMP-1341,Vikram Rao,Male,44,Sales,Account Manager,"Oct 23, 2023",61227,No,4,3,3,25,No,
+EMP-1639,Aditya Bhat,Female,41,Engineering,DevOps Engineer,2017-01-13,140146,No,3,4,9,22,Yes,Manager/Culture
+EMP-1353,Ananya Das,Male,32,Engineering,QA Engineer,2025-07-06,,Yes,3,3,1,11,Yes,Manager/Culture
+EMP-2150,Aarav Gupta,Male,55,Engineering,Software Engineer,2021-10-19,114453,Yes,2,2,5,36,Yes,Manager/Culture
+EMP-1111,Shreya Iyer,Female,48,Sales,Business Development Rep,2015-01-16,125989,No,2,3,11,31,No,
+EMP-1816,Priya Verma,Male,25,Sales,Account Manager,2022-07-25,95634,No,4,3,4,10,No,
+EMP-1770,Divya Iyer,Female,43,Engineering,QA Engineer,2026-07-17,70894,No,3,3,0,7,No,
+EMP-1693,Rahul Verma,Male,38,Human Resources,Talent Acquisition,2026-01-08,50727,Yes,3,2,0,3,Yes,Work-Life Balance
+EMP-1923,Pooja Bhat,female,23,Human Resources,HR Business Partner,2024-06-03,55201,Yes,2,1,2,19,Yes,Work-Life Balance
+EMP-2304,Shreya Gupta,Female,26,Marketing,Marketing Lead,2021-08-29,91787,No,4,3,5,11,no,
+EMP-2234,Divya Iyer,Male,30,Engineering,QA Engineer,2019-03-04,116392,No,2,3,7,22,Yes,Better Compensation
+EMP-2077,Deepak Singh,Female,35,Engineering,Data Analyst,2023-06-01,96026,No,3,3,3,5,No,
+EMP-1427,Rahul Verma,Female,47,Sales,Sales Executive,2021-03-08,"₹79,056",No,3,3,5,40,No,
+EMP-1247,Aarav Kulkarni,Female,54,Sales,Business Development Rep,2015-01-19,115003,Y,2,1,11,17,No,
+EMP-1885,Aarav Bhat,Male,58,R&D,ML Engineer,2023-06-03,97003,No,3,3,3,8,No,
+EMP-1281,Manish kapoor,Male,54,Engineering,DevOps Engineer,2015-09-17,138368,no,4,3,11,20,No,
+EMP-1966,Vikram Kulkarni,female,43,Human Resources,Talent Acquisition,2019-05-17,80694,No,3,2,7,16,No,
+EMP-2019,Rahul Sharma,Female,54,Engineering,Data Analyst,2019-06-22,132824,No,2,3,7,35,No,
+EMP-1082,Pooja Menon,Female,51,R&D,Product Researcher,2021-12-23,103778,No,2,1,4,24,No,
+EMP-1018,Siddharth Kulkarni,Male,48,Engineering,Software Engineer,2015-02-01,149435,Yes,1,4,11,3,No,
+EMP-2171,Vikram Bhat,Female,25,Sales,Business Development Rep,2022-11-14,64890,Yes,3,4,3,20,No,
+EMP-1431,Karthik Singh,Male,43,Sales,Business Development Rep,2020-04-08,84673,No,3,3,6,32,No,
+EMP-1954,Priya Iyer,Male,39,Engineering,Software Engineer,2017-01-21,144657,No,4,4,9,4,No,
+EMP-2063,Ishita Patel,Male,40,R&D,ML Engineer,2017-10-24,131196,No,3,2,9,40,No,
+EMP-2424,Sneha kapoor,Female,55,Sales,Account Manager,25/01/2017,101161,Y,2,4,9,9,Yes,Work-Life Balance
+EMP-1664,Nandini Desai,Male,38,Engineering,Software Engineer,2021-12-02,"₹97,458",No,3,2,4,41,No,
+EMP-2094,Arjun Sharma,Male,49,Engineering,DevOps Engineer,2015-12-16,125209,Yes,3,3,10,1,Yes,Better Compensation
+EMP-2364,Siddharth Nair,Female,35,R&D,ML Engineer,2019-12-11,111622,N,2,3,6,40,Yes,Better Compensation
+EMP-1433,Nikhil Kulkarni,Male,33,Sales,Business Development Rep,2026-03-20,43413,Yes,4,2,0,35,No,
+EMP-1036,Vikram Sharma,F,38,Engineering,DevOps Engineer,2015-10-03,150226,No,2,3,11,40,Yes,Manager/Culture
+EMP-1526,Ishita Rao,Male,40,HR,HR Specialist,2021-08-04,73496,No,3,3,5,39,No,
+EMP-1751,Vikram kapoor,Male,35,R&D,Research Scientist,2025-05-16,98442,No,4,2,1,12,No,
+EMP-1948,Priya kapoor,Male,46,Engineering,Data Analyst,2025-12-08,98239,No,2,3,0,10,No,
+EMP-1573,VIKRAM KULKARNI,Male,22,Engineering,DevOps Engineer,2024-12-02,104541,No,2,3,1,19,No,
+EMP-1756,Varun Verma,Male,38,Marketing,Content Strategist,14/07/2026,67192,Yes,2,4,0,22,1,Career Growth
+EMP-1081 ,Sneha Joshi,Female,51,Engineering,DevOps Engineer,2023-12-10,102924,Yes,3,2,2,38,No,
+EMP-2464,Riya kapoor,Female,39,engineering ,Data Analyst,2019-10-14,130197,Yes,4,2,7,9,No,
+EMP-1502,Deepak Verma,Male,25,R&D,ML Engineer,2021-12-10,114095,Yes,4,2,4,23,Yes,Work-Life Balance
+EMP-2192,Pooja Kulkarni,Male,23,Sales,Business Development Rep,2024-08-11,67403,No,4,4,2,1,Yes,Relocation
+EMP-2307,Aditya Menon,Male,35,Marketing,Growth Analyst,2016-04-05,120858,No,3,3,10,31,No,
+EMP-1377,Aarav Rao,M,42,Engineering,Software Engineer,2021-10-15,119466,Yes,1,1,5,10,No,
+EMP-2439,Nikhil Nair,Male,29,Engineering,Data Analyst,2019-03-25,119892,Yes,3,3,7,41,No,
+EMP-1378,Vikram Reddy,Non-Binary,41,Sales,Sales Executive,2015-06-26,108695,No,3,1,11,13,No,
+EMP-2474,Arjun Reddy,Male,23,Sales,Sales Executive,2024-03-12,64228,Yes,3,3,2,8,Yes,Work-Life Balance
+EMP-1042,Kavya Das,Female,31,Engineering,Data Analyst,2016-09-26,153382,No,3,3,10,37,No,
+EMP-1602,Sneha Patel,Male,58,Marketing,Growth Analyst,2020-06-16,"₹84,985",No,3,4,6,38,No,
+EMP-2300,Nandini Patel,Male,42,Engineering,QA Engineer,2020-11-14,121013,No,4,1,5,12,Yes,Relocation
+EMP-1518 ,Aditya Sharma,Female,47,R&D,Research Scientist,2015-10-04,166036,Yes,3,3,11,10,No,
+EMP-1607,Rohan Menon,Female,58,Marketing,Growth Analyst,2022-04-05,84253,Yes,2,2,4,19,No,
+EMP-1795,Manish Nair,Male,58,R&D,Product Researcher,2022-06-25,99014,Yes,2,1,4,26,No,
+EMP-2152,Ishita Nair,M,42,Engineering,DevOps Engineer,2022-03-04,93814,No,3,2,4,23,No,
+EMP-1869,Nandini Menon,Female,31,Engineering,QA Engineer,2016-07-16,131970,No,,1,10,41,No,
+EMP-1019,Nandini Reddy,Male,41,Sales,Account Manager,2015-07-26,119415,Yes,,4,11,39,No,
+EMP-1835,Priya Gupta,Female,44,R&D,ML Engineer,2021-02-18,128097,No,4,2,5,39,No,
+EMP-1097,Rohan Sharma,Male,27,Human Resources,Talent Acquisition,2020-10-08,99387,No,3,1,6,28,Yes,Work-Life Balance
+EMP-2166,Kavya Menon,Male,44,R&D,Product Researcher,2025-08-06,100189,No,3,4,1,27,No,
+EMP-1138,Kavya Rao,Male,57,Sales,Account Manager,"Jun 27, 2019",104067,No,3,1,7,8,0,
+EMP-1702,DEEPAK KAPOOR,Female,26,Sales,Account Manager,2021-10-18,83996,Yes,1,1,5,11,No,
+EMP-2349,Shreya Gupta,Female,26,Engineering,DevOps Engineer,2022-08-06,98816,No,2,2,4,17,Yes,Work-Life Balance
+EMP-1213,Sneha Sharma,Male,54,HR,Talent Acquisition,2019-01-06,97243,No,3,3,7,32,No,
+EMP-1593,Siddharth Gupta,Female,31,Sales,Account Manager,2020-06-01,87909,Yes,4,1,6,18,Yes,Work-Life Balance
+EMP-1590,Vikram Verma,Male,31,Engineering,DevOps Engineer,"May 12, 2016",142008,Yes,2,3,10,33,No,
+EMP-1062,  shreya iyer ,Female,52,Sales,Sales Executive,2022-05-22,68877,No,1,3,4,35,No,
+EMP-1856,Neha Menon,Male,55,Marketing,Content Strategist,2015-09-05,127987,No,3,3,11,37,No,
+EMP-1555,Shreya Nair,Female,47,Engineering,QA Engineer,2014-12-08,160229,No,2,3,11,25,No,
+EMP-1495,Riya kapoor,Female,25,Engineering,Software Engineer,2021-12-05,96861,Yes,2,4,4,9,No,
+EMP-1617,Nandini Nair,Female,25,Marketing,Content Strategist,"Dec 14, 2025",55899,No,3,3,0,17,No,
+EMP-1842,Nandini Kulkarni,Male,56,R&D,Research Scientist,2019-04-28,136485,No,3,3,7,33,No,
+EMP-1052,Varun Nair,Female,26,Sales,Business Development Rep,2020-12-05,77934,Yes,2,3,5,36,Yes,Career Growth
+EMP-1781,Aarav Gupta,Male,35,Engineering,Software Engineer,2022-09-23,96258,N,3,2,4,26,no,
+EMP-1218,Vikram Das,Male,24,Marketing,Growth Analyst,13/11/2025,"₹61,707",Yes,3,3,0,24,No,
+EMP-1269,Riya Verma,Male,52,Engineering,Data Analyst,15/08/2023,82773,Yes,3,3,3,32,No,
+EMP-2387,Divya Reddy,female,33,Sales,Account Manager,2022-11-29,71834,Y,1,3,3,12,No,
+EMP-1689,Siddharth Iyer,Male,36,Marketing ,Content Strategist,2025-06-16,60647,Yes,3,2,1,4,No,
+EMP-1727,VARUN RAO,Male,35,Engineering,QA Engineer,2019-01-09,134661,Yes,4,1,7,42,No,
+EMP-1629,Aditya Gupta,Female,52,Engineering,DevOps Engineer,2022-10-01,113975,No,3,3,4,39,No,
+EMP-2432,Shreya kapoor,Female,30,Engineering,Data Analyst,2019-07-23,134096,Yes,1,3,7,26,No,
+EMP-1079,Ishita Singh,Female,48,Sales,Account Manager,2018-01-03,92569,Yes,,3,8,11,No,
+EMP-2265,Kavya Singh,Female,45,Engineering,Software Engineer,2016-02-19,150579,Yes,4,3,10,6,No,
+EMP-1805,Divya Bhat,Male,43,Engineering,Data Analyst,"Apr 10, 2025",84798,No,4,3,1,13,No,
+EMP-2262,Manish Das,Female,24,Human Resources,HR Specialist,2023-07-17,80940,Yes,2,2,3,24,No,
+EMP-1987,Aditya Das,Male,49,R&D,Product Researcher,2020-07-07,111789,Yes,3,1,6,22,No,
+EMP-1302,Meera Bhat,Female,36,R&D,Research Scientist,2023-10-25,120559,No,4,1,3,23,No,
+EMP-1595,Arjun Verma,Female,53,Engineering,DevOps Engineer,"Dec 06, 2023",78659,no,3,2,2,10,Yes,Relocation
+EMP-1144,Kavya Verma,Male,47,Engineering,Data Analyst,2016-11-17,,No,4,3,9,25,No,
+EMP-2225,Shreya Rao,female,54,Engineering,Software Engineer,2017-11-15,139014,Yes,3,2,8,36,No,
+EMP-1024,Aditya Singh,Male,51,Engineering,Data Analyst,2016-01-07,133964,No,3,3,10,18,No,
+EMP-1387,Sneha Singh,female,26,Sales,Account Manager,2024-06-12,61837,No,3,3,2,41,No,
+EMP-1028,Varun Singh,Male,56,Sales,Account Manager,2015-07-05,118806,No,3,2,11,31,No,
+EMP-1649,Nandini Nair,Female,26,Sales,Sales Executive,2020-12-04,104052,Yes,2,3,5,31,No,
+EMP-2345,Nikhil kapoor,female,34,Engineering,DevOps Engineer,2021-04-12,100446,Y,3,3,5,26,No,
+EMP-1579,MEERA PATEL,Non-Binary,35,HR,HR Business Partner,2015-01-12,116681,No,4,4,11,28,Yes,Manager/Culture
+EMP-1683,SIDDHARTH RAO,Female,57,Sales,Business Development Rep,2014-12-30,133778,No,4,3,11,35,No,
+EMP-1977,Aditya Reddy,Male,26,Sales,Business Development Rep,2023-11-14,78049,Yes,4,4,2,34,No,
+EMP-1423,Siddharth Nair,Female,33,Sales,Sales Executive,2026-04-15,62123,No,2,3,0,22,No,
+EMP-1136,Meera Bhat,Male,54,R&D,Research Scientist,03/03/2024,86558,No,3,3,2,6,No,
+EMP-1139,Rohan Iyer,Female,45,Engineering,Software Engineer,2019-12-24,117774,N,3,4,6,12,No,
+EMP-1719,Priya Joshi,Female,39,R&D,Product Researcher,2016-03-21,128815,Yes,2,3,10,22,Yes,Manager/Culture
+EMP-1032,Manish Kulkarni,Female,30,R&D,Product Researcher,2022-03-22,118911,No,1,2,4,27,Yes,Better Compensation
+EMP-1748,  deepak kapoor ,Male,32,Marketing,Growth Analyst,2023-09-12,84799,No,3,3,3,29,No,
+EMP-2236,Divya Desai,Male,40,Sales,Account Manager,2017-11-28,120867,No,2,3,8,6,No,
+EMP-1713,Nandini Joshi,Female,35,Engineering,Software Engineer,2017-02-23,146306,yes,3,3,9,42,No,
+EMP-1317,Vikram Sharma,Female,29,Engineering,QA Engineer,2024-09-15,100684,No,2,1,2,2,No,
+EMP-1833,Ishita Reddy,female,26,Sales,Business Development Rep,2021-05-26,86441,Yes,3,4,5,11,No,
+EMP-1721,Sneha Reddy,female,51,Marketing,Growth Analyst,2024-10-23,87827,No,3,4,2,24,No,
+EMP-2131,Priya Iyer,Female,56,engineering ,QA Engineer,2025-12-07,86536,No,3,,0,19,Yes,Career Growth
+EMP-1430,Pooja Sharma,Female,38,Engineering,QA Engineer,2026-02-24,76936,Yes,2,2,0,29,No,
+EMP-2459,Meera Nair,Female,23,Engineering,QA Engineer,2024-08-24,87821,Yes,1,3,2,24,No,
+EMP-1444,Divya Das,Female,38,Engineering,Software Engineer,02/08/2023,96023,No,3,3,3,30,No,
+EMP-2346,Aditya Desai,Male,41,Marketing,Content Strategist,2019-11-24,102339,Yes,2,2,6,32,No,
+EMP-2291 ,Pooja Rao,Female,40,Engineering,Software Engineer,"May 19, 2016",129909,No,4,2,10,42,No,
+EMP-1236,Divya Desai,Female,42,Human Resources,HR Specialist,26/12/2017,108472,No,2,3,8,40,No,
+EMP-1934,Rahul Verma,Female,44,Sales,Business Development Rep,"Jun 21, 2015",118925,N,2,2,11,26,No,
+EMP-2288,Varun kapoor,Male,23,Sales,Business Development Rep,2025-12-30,53037,No,3,3,0,10,No,
+EMP-1946,Priya Sharma,Male,41,Marketing,Content Strategist,2015-12-02,121296,Yes,4,1,10,26,No,
+EMP-1963,Riya Rao,Male,42,R&D,Research Scientist,2021-01-11,133273,No,1,3,5,13,No,
+EMP-2473 ,Divya Verma,Male,48,Engineering,QA Engineer,2025-10-02,89489,N,2,1,1,23,No,
+EMP-2256,Vikram Bhat,Male,37,Engineering,QA Engineer,2015-05-09,134434,Yes,3,2,11,36,No,
+EMP-1398,Ishita Das,Male,54,Sales,Account Manager,2019-10-26,109026,No,4,2,7,20,No,
+EMP-1800,Nandini Reddy,Female,52,R&D,ML Engineer,2017-10-03,127935,Yes,1,2,9,18,Yes,Work-Life Balance
+EMP-1314,Riya Reddy,Male,,Engineering,DevOps Engineer,24/07/2025,79655,No,3,3,1,42,No,
+EMP-1338,Karthik Kulkarni,Male,32,Sales,Business Development Rep,2023-09-19,65804,Yes,4,4,3,24,No,
+EMP-2253,Riya Das,Male,39,Engineering,Data Analyst,2023-12-01,107759,Yes,2,3,2,16,No,
+EMP-1970,Meera Patel,Female,57,Marketing,Content Strategist,2015-08-11,116942,No,2,3,11,25,No,
+EMP-2419,Arjun Verma,Female,56,R&D,ML Engineer,2016-11-02,161500,Yes,3,4,10,33,No,
+EMP-1043,Priya Nair,Male,27,R&D,Product Researcher,"Jan 24, 2020",108688,No,4,3,6,21,No,
+EMP-1856,Neha Menon,Male,55,Marketing,Content Strategist,2015-09-05,127987,No,3,3,11,37,No,
+EMP-1201,Shreya Iyer,Female,29,R&D,Research Scientist,2018-09-05,"₹143,321",No,2,2,8,21,Yes,Work-Life Balance
+EMP-1822,Kavya kapoor,Male,43,Engineering,Software Engineer,2016-06-24,126575,No,3,3,10,16,0,
+EMP-1379,Nikhil Nair,Female,48,Engineering,DevOps Engineer,2022-06-19,108850,Yes,,3,4,15,Yes,Work-Life Balance
+EMP-1827,Deepak Gupta,Male,44,Engineering,QA Engineer,"Oct 07, 2025",72079,no,3,2,1,24,No,
+EMP-1674,Ishita Joshi,Male,36,Engineering,QA Engineer,2015-04-01,131388,No,2,2,11,10,Yes,Better Compensation
+EMP-1546,Arjun Verma,Female,35,Sales,Business Development Rep,2018-08-08,113918,Yes,2,3,8,2,No,
+EMP-1439,Siddharth Singh,Female,34,Human Resources,HR Business Partner,2022-10-02,"₹72,775",No,3,2,4,25,No,
+EMP-1731,  meera reddy ,Female,37,Engineering,Data Analyst,2019-12-18,108866,No,3,3,6,14,No,
+EMP-1986,Shreya Das,Male,29,Engineering,Software Engineer,"Oct 21, 2020",119369,No,2,3,6,28,No,
+EMP-2326,Vikram Nair,Male,56,Engineering,QA Engineer,2016-10-15,147439,No,2,1,10,42,No,
+EMP-1098,Neha Kulkarni,Female,56,Marketing,Content Strategist,2021-03-02,105263,No,3,2,5,18,Yes,Career Growth
+EMP-1975,Karthik Nair,female,37,Sales,Sales Executive,2023-02-17,84136,Y,2,2,3,36,No,
+EMP-2283,Riya Joshi,Female,27,Sales,Sales Executive,2021-03-07,93939,No,3,1,5,5,No,
+EMP-1483,Ananya Nair,Female,46,Human Resources,Talent Acquisition,"Sep 25, 2020",94841,Yes,2,2,6,2,Yes,Work-Life Balance
+EMP-2075,Ananya Patel,Female,37,R&D,Research Scientist,2023-01-22,103704,Yes,3,3,3,33,No,
+EMP-1808,Vikram Reddy,Non-Binary,49,R&D,ML Engineer,2015-05-06,140305,No,3,3,11,7,No,
+EMP-2052,Deepak Desai,Male,49,Sales,Sales Executive,2021-04-01,102519,Y,2,3,5,22,No,
+EMP-2360,Manish Sharma,Female,43,Engineering,DevOps Engineer,2026-05-21,85420,Yes,3,4,0,34,Yes,Relocation
+EMP-2158,Rahul Joshi,Female,29,Human Resources,Talent Acquisition,2018-12-10,92993,No,2,3,7,33,No,
+EMP-2229,Manish Reddy,Male,25,Engineering,DevOps Engineer,2025-04-12,"₹74,086",No,2,3,1,37,No,
+EMP-1594,Neha Reddy,Male,25,Sales,Account Manager,2022-07-10,66184,Yes,3,3,4,32,No,
+EMP-1944,Ananya Das,Female,34,Sales,Business Development Rep,2020-10-02,109686,Yes,3,3,6,5,Yes,Work-Life Balance
+EMP-2156,Riya Desai,Male,37,Sales,Sales Executive,"Nov 01, 2022",75357,Yes,2,3,4,16,No,
+EMP-1611,Karthik Gupta,Male,30,Engineering,Data Analyst,2019-06-07,131145,Yes,2,2,7,29,No,
+EMP-1336,Nikhil Kulkarni,Female,31,Sales,Business Development Rep,2019-08-24,101352,No,1,4,7,31,No,
+EMP-2050,Nandini kapoor,Female,40,Sales,Account Manager,2025-05-19,81950,No,3,2,1,19,Yes,Career Growth
+EMP-2134,Varun Nair,Male,43,Sales,Account Manager,2019-07-30,86079,No,3,3,7,3,No,
+EMP-1715,Nandini Gupta,Male,53,Engineering,Data Analyst,2024-11-30,92192,No,1,1,1,32,No,
+EMP-1308,Siddharth Verma,Male,27,Engineering,DevOps Engineer,2020-06-24,127969,No,2,1,6,37,No,
+EMP-2377,Neha Kulkarni,Female,26,R&D,Product Researcher,2022-07-06,114466,No,1,3,4,31,No,
+EMP-1165,Rahul Singh,Male,22,Human Resources,Talent Acquisition,2025-07-21,47834,Yes,4,3,1,40,No,
+EMP-1103,Sneha Patel,Female,52,R&D,ML Engineer,27/12/2023,94295,Yes,2,4,2,27,No,
+EMP-1034,Manish Desai,M,53,Engineering,Data Analyst,2024-04-17,104467,No,3,4,2,42,Yes,Relocation
+EMP-2270,Shreya Iyer,Male,26,Engineering,DevOps Engineer,"Aug 14, 2021",119929,No,2,4,5,1,No,
+EMP-1180,Shreya Iyer,M,53,R&D,Research Scientist,05/04/2016,155898,No,3,3,10,29,No,
+EMP-2406,DIVYA REDDY,Male,46,Marketing,Content Strategist,2016-09-30,113692,No,3,3,10,11,No,
+EMP-2232,Vikram Sharma,Male,48,Engineering,QA Engineer,2026-08-25,84760,Yes,2,2,0,14,Yes,Manager/Culture
+EMP-1251,Deepak Patel,Female,54,Engineering,DevOps Engineer,2017-03-21,124522,No,1,2,9,28,No,
+EMP-1370,Varun Menon,Female,40,Engineering,DevOps Engineer,2019-05-06,127362,No,3,4,7,11,Yes,Manager/Culture
+EMP-2350,Kavya Singh,Female,55,R&D,Research Scientist,2021-04-23,108166,No,4,2,5,14,No,
+EMP-1009,Rohan Desai,Female,42,Engineering,DevOps Engineer,2016-06-03,125754,Yes,3,3,10,7,1,Work-Life Balance
+EMP-1331,Nikhil Iyer,Female,49,R&D,Research Scientist,"Mar 04, 2026",89300,No,3,3,0,7,No,
+EMP-1358,Aarav Sharma,Male,57,Engineering,Software Engineer,2021-02-01,103788,N,3,3,5,19,No,
+EMP-1166,Deepak Nair,Male,37,Sales,Account Manager,2026-01-20,46230,Yes,3,4,0,19,No,
+EMP-1304,  sneha verma ,Female,57,R&D,ML Engineer,2018-05-31,144765,No,2,1,8,25,No,
+EMP-2168,Ishita Singh,Male,26,Engineering,DevOps Engineer,2026-06-16,89210,Yes,3,2,0,17,No,
+EMP-1198,Pooja Gupta,Male,26,Engineering,DevOps Engineer,2021-08-03,98542,Yes,2,3,5,32,yes,Work-Life Balance
+EMP-1202,Ishita Nair,Male,45,Sales,Sales Executive,"May 29, 2021",76240,Yes,4,3,5,27,No,
+EMP-1567,  rohan patel ,Female,27,R&D,Product Researcher,2023-06-11,118795,No,2,3,3,38,No,
+EMP-1250,Vikram Nair,Male,26,Engineering,Software Engineer,2022-04-21,114942,Yes,3,3,4,1,no,
+EMP-2125,Riya Das,Male,30,R&D,ML Engineer,2021-07-31,124339,Yes,3,3,5,32,No,
+EMP-1305,RAHUL VERMA,Male,28,engineering ,QA Engineer,2022-08-11,92280,Yes,1,4,4,13,no,
+EMP-1401,Ishita Reddy,Female,36,Sales,Sales Executive,2025-09-14,67000,No,2,2,1,12,No,
+EMP-1100,Ishita Kulkarni,Male,42,Engineering,Data Analyst,2024-09-06,100913,No,3,4,2,26,No,
+EMP-2301,Nandini Nair,Male,39,Human Resources,Talent Acquisition,"Oct 31, 2022",60888,Yes,2,1,4,27,Yes,Work-Life Balance
+EMP-1120,Aditya Patel,Male,23,engineering ,DevOps Engineer,2024-11-01,96962,No,3,3,2,30,No,
+EMP-2013 ,Karthik Das,Female,22,Engineering,Data Analyst,2025-11-01,73198,Yes,2,4,1,13,No,
+EMP-1621,Sneha Nair,Male,23,R&D,Product Researcher,2024-07-20,98616,No,3,1,2,18,No,
+EMP-1684 ,Manish Menon,Male,44,Human Resources,HR Business Partner,2016-12-18,89033,N,1,,9,28,No,
+EMP-1438,Manish Joshi,Female,58,Sales,Sales Executive,2025-04-19,69579,Yes,,3,1,18,Yes,Work-Life Balance
+EMP-1669,Meera Singh,Female,25,Human Resources,HR Specialist,2022-07-22,89276,No,3,3,4,4,No,
+EMP-1484,Varun Patel,Male,56,Human Resources,HR Specialist,12/01/2018,101477,No,3,1,8,26,No,
+EMP-2227,Siddharth Desai,female,33,Human Resources,HR Specialist,2025-04-05,63387,No,4,4,1,5,No,
+EMP-1446,Aarav Reddy,Male,57,Engineering,Software Engineer,2019-10-02,114546,Yes,3,2,7,3,No,
+EMP-1791,Shreya Rao,Male,45,Human Resources,HR Specialist,06/06/2023,84742,No,4,4,3,1,No,
+EMP-1983,AARAV SINGH,Female,25,Marketing,Content Strategist,2022-08-16,98096,Yes,1,2,4,14,Yes,Better Compensation
+EMP-2157,Nikhil Desai,Male,39,Engineering,QA Engineer,"Dec 02, 2024",84829,Yes,2,2,1,5,Yes,Work-Life Balance
+EMP-1619,Aditya Sharma,Male,54,R&D,Research Scientist,2021-07-28,129872,No,3,4,5,26,No,
+EMP-1813,Sneha Bhat,Male,50,Sales,Account Manager,2014-12-14,105130,No,2,4,11,6,No,
+EMP-2172,Manish Reddy,Male,32,Engineering,DevOps Engineer,2018-07-01,126710,No,3,4,8,38,No,
+EMP-2210,Divya Kulkarni,F,47,R&D,Product Researcher,2019-04-26,139717,No,2,3,7,4,No,
+EMP-1803,Aarav Sharma,Male,35,R&D,ML Engineer,15/03/2017,135823,Yes,2,3,9,14,No,
+EMP-2071 ,  sneha desai ,Male,46,Marketing,Marketing Lead,14/02/2020,"₹80,308",No,1,3,6,15,No,
+EMP-1116,Ananya Singh,Male,34,Sales,Account Manager,2026-01-25,56611,No,3,2,0,1,No,
+EMP-1571,Varun Sharma,Male,43,Sales,Sales Executive,2023-08-25,90302,No,3,4,3,40,No,
+EMP-1241,Ishita Desai,Female,50,R&D,Product Researcher,2024-10-20,104240,no,2,3,2,13,No,
+EMP-1828,Arjun Gupta,Female,47,Sales,Account Manager,2017-07-31,125170,Yes,3,3,9,8,No,
+EMP-2135,Rohan Patel,Female,47,Marketing,Growth Analyst,2017-09-19,113594,No,2,2,9,14,No,
+EMP-1976,Siddharth Bhat,Male,54,Marketing,Marketing Lead,2020-04-29,103123,No,4,3,6,19,No,
+EMP-1323,Karthik Das,female,25,Engineering,Software Engineer,2022-09-25,112874,Yes,2,1,4,30,Yes,Work-Life Balance
+EMP-1355,Riya Nair,Female,,R&D,ML Engineer,2019-07-31,130020,Yes,3,1,7,34,No,
+EMP-1068,Deepak Nair,Male,25,Engineering,QA Engineer,2022-01-12,109015,Yes,4,4,4,34,No,
+EMP-2389,Priya Rao,Male,41,Engineering,Data Analyst,2026-01-08,77182,No,2,2,0,23,No,
+EMP-2267,Karthik kapoor,Male,33,Marketing,Growth Analyst,2015-03-01,114434,No,2,3,11,18,Yes,Work-Life Balance
+EMP-1490,Aarav Iyer,Male,58,Sales,Account Manager,2025-05-29,76342,Yes,4,3,1,41,No,
+EMP-1293,Shreya Menon,Male,33,Engineering,DevOps Engineer,2022-09-06,88895,No,3,1,4,24,No,
+EMP-2241,Rahul Desai,Male,27,Sales,Sales Executive,2023-04-28,92297,No,2,4,3,4,No,
+EMP-1276,Rahul Rao,Male,29,R&D,Product Researcher,2019-09-18,133310,No,4,3,7,39,Yes,Career Growth
+EMP-1953,Karthik Kulkarni,Female,32,Human Resources,Talent Acquisition,2025-01-23,59075,no,4,3,1,41,No,
+EMP-1258,Riya kapoor,Male,34,Sales,Business Development Rep,18/03/2019,83472,No,3,1,7,1,No,
+EMP-1245 ,Nandini Rao,Male,43,R&D,Product Researcher,"Nov 28, 2022",111889,Yes,4,2,3,9,No,
+EMP-1453,Vikram Patel,M,33,Marketing,Marketing Lead,12/05/2023,94832,Yes,3,3,3,8,Yes,Better Compensation
+EMP-2278,Priya Patel,Male,35,Sales,Sales Executive,"Aug 09, 2020",101114,Yes,3,1,6,25,No,
+EMP-1072,Rohan Nair,Male,31,Engineering,DevOps Engineer,2016-12-12,147167,No,1,3,9,27,Yes,Work-Life Balance
+EMP-1777,Aarav Desai,Female,53,Sales,Sales Executive,2019-02-08,89864,No,1,1,7,20,Yes,Work-Life Balance
+EMP-1300,Ananya Singh,Male,44,Engineering,QA Engineer,2025-10-10,83169,No,2,2,1,28,Yes,Career Growth
+EMP-1194,Karthik Menon,female,30,Engineering,DevOps Engineer,2024-05-10,96343,No,3,3,2,40,No,
+EMP-2260,  nandini patel ,Female,50,Engineering,QA Engineer,2022-05-02,97763,Yes,,2,4,8,Yes,Work-Life Balance
+EMP-2294,Ananya Desai,Female,25,Sales,Business Development Rep,2022-07-18,89404,Yes,2,4,4,35,No,
+EMP-1057,Pooja Sharma,Male,44,Engineering,QA Engineer,2015-11-25,121535,No,3,4,10,24,No,
+EMP-1836,Arjun Patel,Female,26,R&D,ML Engineer,03/08/2021,107466,No,4,3,5,26,No,
+EMP-2264,Riya Reddy,Male,46,R&D,Product Researcher,2025-04-29,103470,Yes,2,3,1,10,No,
+EMP-1155,Kavya Nair,M,26,Marketing,Marketing Lead,2021-09-14,88639,No,2,3,5,16,No,
+EMP-1324,Pooja Joshi,Female,37,R&D,Product Researcher,2015-09-26,165914,Yes,1,2,11,25,Yes,Better Compensation
+EMP-1197,Ananya Bhat,Female,57,R&D,Product Researcher,"Aug 24, 2023",105139,No,3,3,3,38,No,
+EMP-1839,Sneha Joshi,M,56,Engineering,QA Engineer,2024-06-03,94743,Yes,4,1,2,18,Yes,Relocation
+EMP-1709,Divya Joshi,Male,24,Sales,Sales Executive,2023-06-25,64687,No,4,4,3,18,No,
+EMP-1380,Nandini Singh,Female,24,R&D,Product Researcher,2023-02-26,112129,Yes,3,3,3,20,No,
+EMP-1896,Varun Iyer,Male,55,Sales,Business Development Rep,2024-05-27,80784,Yes,4,3,2,37,No,
+EMP-1900,Ananya Menon,Female,29,Engineering,Data Analyst,2018-03-21,120805,No,4,3,8,30,No,
+EMP-1342,Karthik Menon,Male,36,Sales,Business Development Rep,2026-06-27,48020,Yes,3,2,0,21,Yes,Career Growth
+EMP-2466,Varun Gupta,female,28,Human Resources,Talent Acquisition,13/05/2022,72158,No,2,4,4,25,No,
+EMP-2018,  divya das ,Male,35,Marketing,Marketing Lead,2020-06-15,"₹79,873",Yes,3,4,6,3,No,
+EMP-1472,Shreya Patel,female,47,Marketing,Marketing Lead,"May 15, 2026",53748,No,3,4,0,26,0,
+EMP-2194,Aditya Singh,Male,52,R&D,Research Scientist,2021-03-09,127033,Yes,4,3,5,17,No,
+EMP-2292,Pooja Kulkarni,Male,28,Sales,Business Development Rep,2025-08-28,54074,Yes,2,3,1,41,Yes,Career Growth
+EMP-2159,Priya kapoor,Male,26,Marketing,Marketing Lead,2021-01-15,88875,Yes,4,4,5,36,Yes,Work-Life Balance
+EMP-1984,Aarav Kulkarni,Female,25,Sales,Account Manager,2022-01-02,91384,No,4,4,4,26,No,
+EMP-2076,Nikhil Reddy,Female,34,Engineering,QA Engineer,"Jan 14, 2023",90858,Yes,2,3,3,30,No,
+EMP-1654,Nandini Desai,Non-Binary,26,Sales,Sales Executive,2022-06-30,74483,No,3,2,4,9,yes,Work-Life Balance
+EMP-1095,Varun Nair,Female,42,Human Resources,Talent Acquisition,2015-05-21,116322,Yes,4,1,11,38,Yes,Better Compensation
+EMP-1454,Arjun Desai,Male,44,Sales,Business Development Rep,2024-09-01,59660,No,3,3,2,35,no,
+EMP-1402,Priya Bhat,F,24,Marketing,Marketing Lead,2023-10-28,94209,No,2,4,3,37,No,
+EMP-1105,Riya Nair,Female,52,Sales,Sales Executive,13/04/2025,50775,No,4,4,1,40,Yes,Manager/Culture
+EMP-1467,Karthik Desai,Female,30,R&D,ML Engineer,24/10/2024,112772,Yes,3,3,2,24,No,
+EMP-1704,Varun Desai,Non-Binary,43,Marketing,Content Strategist,"Jun 23, 2021",84143,No,2,3,5,33,No,
+EMP-1044,Ishita Verma,Female,25,Marketing,Growth Analyst,2022-09-15,93333,Yes,3,3,4,39,No,
+EMP-2149,Aarav Reddy,Male,49,Human Resources,Talent Acquisition,2015-02-03,107393,No,1,2,11,22,Yes,Work-Life Balance
+EMP-1434,Karthik Desai,Male,38,Engineering,Data Analyst,2025-02-22,75458,No,4,1,1,29,Yes,Better Compensation
+EMP-1566,Arjun Desai,Female,42,Engineering,QA Engineer,2025-10-15,72607,no,3,4,1,1,No,
+EMP-1973,Nikhil Joshi,Female,24,Engineering,Software Engineer,31/01/2023,87031,no,3,3,3,19,No,
+EMP-2090,Ishita Bhat,Male,48,Engineering,Software Engineer,19/05/2026,89488,Yes,3,2,0,18,No,
+EMP-2043,  sneha kapoor ,Male,52,Engineering,Software Engineer,2015-01-31,134347,No,3,2,11,26,No,
+EMP-1264,Kavya Joshi,M,22,Sales,Sales Executive,"Jul 12, 2025",54830,No,4,2,1,11,yes,Work-Life Balance
+EMP-1129,Divya Patel,Female,23,Sales,Business Development Rep,2024-04-15,"₹73,331",No,2,3,2,42,No,
+EMP-1186,Aditya Patel,Female,42,Engineering,Software Engineer,2026-04-20,69936,Yes,4,2,0,5,No,
+EMP-1646,Aditya Sharma,Female,46,Sales,Account Manager,2022-08-04,89753,No,2,4,4,27,Yes,Better Compensation
+EMP-1645,Karthik Das,Female,56,Sales,Account Manager,2016-06-07,114142,Yes,2,2,10,25,Yes,Work-Life Balance
+EMP-1584,Aarav Verma,Female,32,Engineering,Software Engineer,2019-11-01,110690,No,3,3,7,14,No,
+EMP-1476,Rahul Verma,Male,42,Sales,Account Manager,2015-04-02,115556,Yes,3,4,,27,Yes,Relocation
+EMP-1320 ,Neha Gupta,Female,47,Engineering,Data Analyst,2020-07-30,103760,Yes,3,2,6,21,Yes,Work-Life Balance
+EMP-1185,Riya Sharma,female,28,Sales,Business Development Rep,2023-06-10,61730,Yes,1,4,3,14,No,
+EMP-1142,Pooja Menon,Female,34,Sales,Sales Executive,2023-06-20,72788,No,4,2,3,7,Yes,Better Compensation
+EMP-1515,Karthik Kulkarni,Male,42,Sales,Sales Executive,2020-09-08,81187,No,2,4,6,11,No,
+EMP-1952,  neha nair ,Male,58,Sales,Business Development Rep,29/03/2024,55138,Yes,3,2,2,37,Yes,Manager/Culture
+EMP-1755,Siddharth Iyer,Male,23,R&D,Research Scientist,2024-09-30,109916,No,3,2,2,25,No,
+EMP-2100,Divya Bhat,Male,22,Marketing,Content Strategist,"Nov 11, 2025",74018,No,1,3,0,18,Yes,Work-Life Balance
+EMP-1403,Riya kapoor,Female,26,Marketing,Content Strategist,2021-08-30,103478,No,2,3,5,9,No,
+EMP-1536,Karthik Sharma,Non-Binary,53,Engineering,Software Engineer,2025-12-12,75947,Yes,2,4,0,30,No,
+EMP-1442,Priya Joshi,Male,30,Sales,Account Manager,2016-11-25,"₹125,939",No,3,3,9,27,No,
+EMP-1750,Divya Rao,Male,58,Marketing,Marketing Lead,2023-03-31,90501,No,4,1,3,14,No,
+EMP-1659,  rahul sharma ,Female,31,Marketing,Marketing Lead,2023-03-14,92635,No,3,2,3,35,no,
+EMP-2385,Aarav Iyer,Male,53,Engineering,Software Engineer,2019-11-24,117632,No,3,1,6,19,No,
+EMP-1988,Riya Reddy,Female,26,Sales,Account Manager,19/04/2022,77992,No,1,3,4,11,No,
+EMP-1536,Karthik Sharma,Non-Binary,53,Engineering,Software Engineer,2025-12-12,75947,Yes,2,4,0,30,No,
+EMP-2085,Ananya Menon,Male,28,Engineering,Software Engineer,2024-07-13,103387,No,3,2,2,16,No,
+EMP-1930,Vikram Kulkarni,Male,25,Marketing,Growth Analyst,19/01/2022,99330,Yes,3,2,4,4,Yes,Work-Life Balance
+EMP-1633,Priya Sharma,Female,29,Engineering,QA Engineer,2022-06-26,"₹90,835",No,2,2,4,28,No,
+EMP-2237,Manish Menon,Male,53,Sales,Account Manager,2016-07-26,122842,No,3,3,10,37,No,
+EMP-1677,Nandini Nair,Male,23,Marketing,Content Strategist,2025-05-31,72754,No,3,2,1,11,No,
+EMP-1691 ,NEHA RAO,Male,44,R&D,Product Researcher,2015-01-31,154513,No,3,3,11,26,No,
+EMP-1765,Ananya Bhat,Male,37,R&D,Product Researcher,2025-04-03,93219,No,3,1,1,33,No,
+EMP-2212,  aditya kapoor ,Female,48,Sales,Sales Executive,"Apr 17, 2021",92545,No,4,2,5,25,Yes,Better Compensation
+EMP-2137,Manish Singh,Female,48,Engineering,Data Analyst,2022-03-11,103815,Yes,4,3,4,15,Yes,Work-Life Balance
+EMP-1935,Meera kapoor,Female,53,Marketing,Content Strategist,"Jan 17, 2025",61071,Yes,3,3,1,5,Yes,Career Growth
+EMP-2403,Riya Kulkarni,Male,34,R&D,ML Engineer,2024-06-17,84284,Yes,4,2,,41,Yes,Better Compensation
+EMP-2202,Meera Rao,Female,36,Human Resources,HR Specialist,2015-09-15,113892,No,3,4,11,10,No,
+EMP-1794,Divya Desai,female,45,Human Resources,Talent Acquisition,04/09/2026,47540,Yes,3,4,0,37,No,
+EMP-1426,Vikram Kulkarni,Female,45,Human Resources,HR Business Partner,2020-04-25,84992,No,3,3,6,29,No,
+EMP-1436,Sneha Kulkarni,Male,23,Sales,Sales Executive,2024-06-12,85885,No,3,3,2,11,No,
+EMP-2210,Divya Kulkarni,F,47,R&D,Product Researcher,2019-04-26,139717,No,2,3,7,4,No,
+EMP-2465,Siddharth Singh,Female,33,R&D,Research Scientist,2024-09-30,94890,No,2,4,2,34,No,
+EMP-2257,  shreya gupta ,Male,57,Marketing,Content Strategist,2020-05-13,110275,Yes,3,4,6,24,Yes,Work-Life Balance
+EMP-2462,Rohan Gupta,M,31,Sales,Sales Executive,2024-07-14,80945,No,4,3,2,18,1,Work-Life Balance
+EMP-2444,Kavya Patel,Non-Binary,22,Marketing,Growth Analyst,2025-08-25,62422,No,3,2,1,10,No,
+EMP-2367,Aarav Nair,Male,55,Marketing,Marketing Lead,2017-01-22,107170,No,3,3,9,41,No,
+EMP-1221,Manish Joshi,Female,32,Engineering,DevOps Engineer,"Sep 17, 2024",88149,No,2,3,2,28,No,
+EMP-1656,Ananya Reddy,Female,32,Marketing,Growth Analyst,2015-06-11,133607,Yes,3,4,11,33,No,
+EMP-1936,Riya Gupta,Male,56,Engineering,DevOps Engineer,2026-02-14,76887,No,4,3,0,33,No,
+EMP-1021,Nikhil Kulkarni,Female,52,R&D,ML Engineer,2026-09-15,99502,No,2,3,0,31,No,
+EMP-1299,Vikram Singh,Female,,Engineering,Software Engineer,2021-12-16,89389,No,2,2,4,33,No,
+EMP-2214,Riya Desai,Female,52,R&D,Product Researcher,2018-08-22,124711,Yes,3,3,8,42,No,
+EMP-1203,Rohan Bhat,Male,57,Sales,Business Development Rep,2024-07-22,"₹79,019",Yes,3,4,2,20,No,
+EMP-2471,Neha Joshi,Male,37,R&D,Research Scientist,"Aug 10, 2024",94710,No,3,2,2,29,No,
+EMP-2187,Varun Desai,Male,23,Engineering,DevOps Engineer,2024-02-18,101597,No,3,3,2,7,No,
+EMP-1541,Vikram Rao,M,25,Marketing,Growth Analyst,2023-10-20,89538,No,2,2,3,6,No,
+EMP-1760,  neha singh ,Male,58,Engineering,Software Engineer,30/03/2020,112487,No,3,1,6,9,No,
+EMP-1241,Ishita Desai,Female,50,R&D,Product Researcher,2024-10-20,104240,no,2,3,2,13,No,
+EMP-2001,VARUN SHARMA,Female,47,R&D,ML Engineer,2023-07-26,117973,Yes,4,1,3,35,No,
+EMP-1866,Shreya Verma,Male,22,Marketing,Marketing Lead,2025-06-29,54235,N,3,2,1,35,No,
+EMP-2038,Rahul Kulkarni,Male,44,R&D,ML Engineer,2018-03-21,142378,No,2,3,8,17,No,
+EMP-1388,Riya Patel,Male,38,Marketing,Marketing Lead,2016-07-01,130888,Yes,4,2,10,18,Yes,Better Compensation
+EMP-1217,Meera Reddy,Male,55,Engineering,Software Engineer,2025-05-25,97055,No,3,4,1,14,Yes,Work-Life Balance
+EMP-1501,Sneha Das,Male,33,Sales,Sales Executive,2021-05-12,82752,Yes,4,4,5,2,No,
+EMP-1759,Riya Sharma,Male,26,Sales,Account Manager,2021-07-25,"₹72,678",Yes,2,2,5,33,No,
+EMP-1067,Rohan Iyer,Male,55,Engineering,Data Analyst,2026-06-02,93795,No,4,2,0,23,Yes,Work-Life Balance
+EMP-2282,Nandini Singh,Female,22,R&D,ML Engineer,2025-05-23,101561,No,4,2,1,1,No,
+EMP-2443,  meera sharma ,Female,47,Marketing,Growth Analyst,2023-12-02,67130,Yes,3,2,2,30,Yes,Manager/Culture
+EMP-1860,Manish Bhat,M,55,R&D,Research Scientist,2024-08-30,93266,No,3,1,2,6,No,
+EMP-2095,RAHUL SHARMA,Female,43,Sales,Business Development Rep,2022-08-26,95956,No,4,3,4,9,No,
+EMP-2453,Aditya Patel,Male,50,R&D,ML Engineer,2023-04-22,106802,No,4,4,3,34,No,
+EMP-2436,Nikhil Singh,Female,40,Sales,Account Manager,2022-09-15,95393,No,1,3,4,19,No,
+EMP-2333,Divya Patel,Male,36,Marketing,Content Strategist,2023-03-27,90518,No,3,1,3,20,No,
+EMP-1550,Sneha Gupta,Female,40,Marketing,Content Strategist,"Jun 20, 2023",90635,Yes,3,2,3,5,no,
+EMP-2105,Karthik kapoor,Non-Binary,47,Sales,Business Development Rep,2021-10-03,88175,No,3,4,5,20,No,
+EMP-1492,Meera Reddy,Male,37,Engineering,QA Engineer,2015-11-13,,No,2,3,10,22,No,
+EMP-2415 ,Meera Rao,Female,51,Sales,Sales Executive,2016-10-18,"₹109,575",No,3,4,10,33,No,
+EMP-1468,Ishita Gupta,Male,52,Engineering,QA Engineer,2018-08-11,116638,Yes,3,2,8,2,No,
+EMP-2127,Nikhil Rao,Male,43,Sales,Account Manager,2015-06-09,129235,Yes,1,2,11,39,Yes,Work-Life Balance
+EMP-1997,Ishita Desai,M,56,Sales,Business Development Rep,2018-07-16,110658,No,3,3,8,34,No,
+EMP-1360,Ananya Rao,Female,36,Human Resources,HR Business Partner,2021-11-08,76031,No,4,3,4,24,No,
+EMP-1115,Kavya Nair,Female,25,R&D,Product Researcher,2025-11-13,102118,No,3,3,0,10,No,
+EMP-1107,Arjun Bhat,Female,43,R&D,Research Scientist,2022-04-26,114861,No,4,4,4,7,No,
+EMP-2336,  priya kapoor ,Female,40,Sales,Sales Executive,2019-05-02,107463,Yes,1,3,7,41,No,
+EMP-1825,ADITYA BHAT,female,22,R&D,Product Researcher,2025-04-07,108596,No,2,1,1,10,Yes,Relocation
+EMP-1450,Ananya Singh,Male,47,Engineering,Data Analyst,2025-07-27,,Yes,2,4,1,5,Yes,Work-Life Balance
+EMP-1315,  neha nair ,Male,42,Sales,Business Development Rep,"Jan 22, 2023",72126,No,3,1,3,37,No,
+EMP-1170,Pooja Iyer,Female,35,R&D,Product Researcher,2016-12-16,128245,No,3,4,9,19,No,
+EMP-1500,Deepak Kulkarni,Male,26,Engineering,DevOps Engineer,2022-08-07,108152,No,2,2,4,27,No,
+EMP-2188,KARTHIK JOSHI,Male,43,Engineering,DevOps Engineer,2016-02-05,136799,No,1,2,10,33,No,
+EMP-2079,Arjun Iyer,Female,26,Sales,Business Development Rep,2020-12-19,84533,No,3,4,5,38,No,
+EMP-2064,ANANYA JOSHI,Male,30,Engineering,DevOps Engineer,2023-03-12,111795,Yes,4,1,3,16,Yes,Better Compensation
+EMP-1861,Deepak Patel,Male,44,Sales,Sales Executive,2019-10-09,91848,Yes,1,3,7,30,No,
+EMP-2375,Priya Joshi,M,46,R&D,Product Researcher,2020-08-04,108265,No,3,2,6,9,No,
+EMP-1205,Karthik Verma,Female,42,Marketing,Growth Analyst,2021-11-17,91758,Yes,3,4,4,1,Yes,Work-Life Balance
+EMP-1411,Riya Verma,Female,47,Marketing,Marketing Lead,2018-05-06,115247,Yes,4,4,8,19,No,
+EMP-2341,Aditya Rao,Male,43,Sales,Account Manager,2020-08-23,107836,No,2,3,6,41,No,
+EMP-2061,Aditya Nair,Male,38,Marketing ,Marketing Lead,2022-08-17,101430,No,2,3,4,24,No,
+EMP-1553,Rohan Singh,Male,55,Engineering,QA Engineer,2017-01-28,115686,No,3,3,9,7,No,
+EMP-2199,Shreya Rao,Male,45,Engineering,Data Analyst,2018-07-04,110235,Y,2,3,8,2,Yes,Manager/Culture
+EMP-1637,Aditya Reddy,Male,34,engineering ,Data Analyst,2023-02-25,84484,Yes,2,2,3,6,No,
+EMP-1652,  riya nair ,Male,46,engineering ,DevOps Engineer,2018-04-13,121130,Yes,4,3,,3,No,
+EMP-1883,Siddharth Rao,Female,56,engineering ,DevOps Engineer,2026-02-14,91879,No,3,3,0,37,Yes,Relocation
+EMP-2167,Neha Menon,Male,58,R&D,Research Scientist,2022-11-27,107142,Yes,1,3,3,6,No,
+EMP-1964,Aarav Menon,Male,55,Marketing,Content Strategist,2018-09-12,"₹99,234",No,4,4,8,31,No,
+EMP-1643,Vikram Desai,Female,27,R&D,Product Researcher,2020-02-01,136453,no,1,4,6,21,No,
+EMP-1912 ,Pooja Verma,Male,32,Marketing,Growth Analyst,2018-09-07,"₹109,030",No,3,3,8,23,No,
+EMP-2054,Shreya Singh,Female,57,Marketing,Growth Analyst,"May 31, 2026",52006,Yes,3,3,0,19,Yes,Work-Life Balance
+EMP-1720,Aarav Nair,Female,57,Sales,Sales Executive,2025-11-19,49072,No,3,3,0,19,No,
+EMP-2004,Siddharth Kulkarni,Female,49,Sales,Account Manager,2022-08-27,78984,No,3,2,4,30,No,
+EMP-1538,Siddharth Sharma,Male,46,Engineering,Data Analyst,2021-05-07,97826,No,3,1,5,14,No,
+EMP-2230,Sneha Desai,Male,45,Sales,Account Manager,2025-02-16,69662,No,2,2,1,3,No,
+EMP-1435,Divya Singh,Non-Binary,24,R&D,ML Engineer,20/05/2023,115926,No,4,3,3,10,No,
+EMP-2020,Manish kapoor,Male,56,Engineering,DevOps Engineer,21/09/2017,138135,Yes,1,,9,19,No,
+EMP-1309,Shreya Nair,Female,57,Engineering,Software Engineer,2024-01-15,81782,Yes,4,3,2,23,No,
+EMP-1008,Priya Verma,Non-Binary,51,Engineering,DevOps Engineer,"Jul 14, 2022",91994,No,1,3,4,33,No,
+EMP-2208,Priya Rao,Male,23,Marketing,Marketing Lead,2024-03-08,63866,Yes,1,2,2,17,Yes,Career Growth
+EMP-1549,Rahul Singh,M,44,Engineering,Software Engineer,2025-01-08,94739,No,3,3,1,16,No,
+EMP-2117,Vikram Reddy,Male,34,Marketing,Content Strategist,2015-04-25,108696,No,4,3,11,27,No,
+EMP-1840,Aarav Gupta,Male,26,Marketing ,Content Strategist,2021-12-12,89285,No,3,3,4,33,No,
+EMP-2410,Nandini Iyer,Male,35,Sales,Business Development Rep,2021-05-18,78250,No,1,3,5,22,No,
+EMP-1978,SIDDHARTH IYER,Male,52,R&D,Product Researcher,2019-07-23,120773,No,1,4,7,24,No,
+EMP-1919,DIVYA DAS,Female,56,Engineering,Data Analyst,2019-12-15,106981,No,3,3,6,16,No,
+EMP-1631,  divya nair ,Female,44,Sales,Sales Executive,2018-01-14,89696,No,2,4,8,36,No,
+EMP-1160,Manish Sharma,Male,50,R&D,ML Engineer,2023-07-23,99723,No,4,1,3,4,No,
+EMP-1063,  divya nair ,Female,40,Sales,Business Development Rep,27/08/2019,112172,Yes,4,2,7,30,No,
+EMP-1288,Ishita Nair,Female,55,Human Resources,HR Specialist,2024-02-12,52336,No,,2,2,8,No,
+EMP-1823,Vikram Reddy,Female,43,Marketing,Content Strategist,2024-02-15,85007,Yes,3,3,2,33,No,
+EMP-1181,Kavya Reddy,Female,55,Human Resources,Talent Acquisition,07/02/2025,49296,Y,3,3,1,5,No,
+EMP-1868,Ananya Reddy,Female,39,R&D,ML Engineer,2025-05-02,107062,No,2,3,1,34,No,
+EMP-1894,Vikram Kulkarni,Female,41,Engineering,QA Engineer,2015-10-11,151570,No,2,,11,36,No,
+EMP-1277,Nandini Kulkarni,Male,46,Sales,Sales Executive,2017-02-02,117937,No,2,2,9,9,No,
+EMP-1319,Neha Bhat,Male,39,Human Resources,HR Specialist,2017-05-28,100989,No,3,4,9,28,No,
+EMP-1326,Rahul Desai,Male,53,Sales,Sales Executive,"Jun 29, 2016",112390,Yes,4,3,10,16,Yes,Better Compensation
+EMP-2339,Aarav Desai,Female,58,Sales,Business Development Rep,2016-10-22,98564,No,2,3,10,42,No,
+EMP-1993,Aditya Sharma,Female,40,R&D,ML Engineer,2025-07-02,96232,No,3,4,1,20,No,
+EMP-1735,Aarav Patel,Male,32,Engineering,Data Analyst,08/11/2017,142617,No,4,4,8,11,No,
+EMP-2114,Aarav Iyer,female,25,Sales,Sales Executive,2021-12-16,75264,No,2,3,4,18,No,
+EMP-2361,Priya Joshi,female,58,Engineering,Software Engineer,2016-01-15,151754,No,3,2,10,39,No,
+EMP-2357,Ananya Bhat,Male,46,Engineering,QA Engineer,2018-06-14,119247,No,3,3,8,23,No,
+EMP-2070 ,Nikhil Rao,Male,40,Human Resources,Talent Acquisition,2015-05-17,,No,3,4,11,25,No,
+EMP-1635,Divya Menon,Male,25,Engineering,Data Analyst,"Jul 31, 2022",92455,No,3,2,4,41,Yes,Relocation
+EMP-2386,RIYA NAIR,Female,44,Engineering,Data Analyst,2020-06-25,128430,No,3,2,6,41,1,Manager/Culture
+EMP-1843,Aarav Das,Female,55,Marketing,Content Strategist,15/12/2018,100801,No,4,3,7,28,No,
+EMP-1135,Nikhil Nair,Male,55,Human Resources,HR Business Partner,25/10/2016,111576,No,2,3,10,31,No,
+EMP-1026,Rahul Nair,Male,47,Marketing,Marketing Lead,2018-03-12,102293,No,3,3,8,29,No,
+EMP-1231,Manish Desai,Female,57,Human Resources,HR Specialist,2019-02-14,108475,Yes,1,1,7,37,Yes,Better Compensation
+EMP-2170,Rohan Nair,Female,48,Sales,Account Manager,04/07/2019,103917,No,3,2,7,23,No,
+EMP-2144,Nikhil Desai,Male,41,Engineering,Data Analyst,2023-09-12,84312,Yes,3,2,3,31,no,
+EMP-1665,Meera Das,Male,32,Engineering,QA Engineer,2014-11-22,156571,No,2,3,11,1,No,
+EMP-1668,Nikhil Verma,Female,56,Engineering,DevOps Engineer,2026-05-08,72603,No,2,2,0,24,no,
+EMP-1278,Shreya Nair,Male,58,Sales,Sales Executive,2015-04-26,125332,Yes,3,4,11,15,No,
+EMP-1239,Neha kapoor,Female,32,Engineering,Data Analyst,"Aug 29, 2019",138132,No,2,2,7,31,Yes,Work-Life Balance
+EMP-1531,Priya Menon,Male,51,Sales,Business Development Rep,2015-09-13,115404,No,4,3,11,12,Yes,Work-Life Balance
+EMP-1707,Riya Sharma,Female,46,Marketing,Marketing Lead,2020-04-16,81168,No,4,2,6,8,No,
+EMP-1788,Riya Iyer,Female,49,Sales,Business Development Rep,2020-04-22,84310,No,3,3,6,17,Yes,Manager/Culture
+EMP-1362,Nandini Patel,Male,22,Engineering,Software Engineer,2025-09-04,99299,No,3,3,1,9,No,
+EMP-2395,Karthik Patel,Female,33,Sales,Sales Executive,2015-10-26,121098,Y,2,1,11,36,No,
+EMP-1872,Sneha Desai,Female,54,engineering ,DevOps Engineer,2017-12-26,111466,No,4,1,8,37,No,
+EMP-1065,Aditya Das,Female,35,Marketing,Growth Analyst,2025-02-05,75209,Yes,3,1,1,36,No,
+EMP-2222,Meera Bhat,Male,57,Sales,Account Manager,2021-08-26,91163,Y,3,4,5,23,No,
+EMP-1532,Ishita Kulkarni,Female,42,R&D,Product Researcher,2022-07-05,104428,Yes,2,3,4,16,No,
+EMP-1260,Sneha Reddy,Male,35,Engineering,Data Analyst,2014-11-29,146836,No,3,3,11,18,No,
+EMP-1887,Kavya kapoor,Female,43,Human Resources,Talent Acquisition,2015-05-12,109177,No,2,4,11,6,No,
+EMP-1151,Priya Kulkarni,Female,52,Sales,Account Manager,2023-12-15,62004,Yes,3,,2,4,No,
+EMP-2113,AARAV KULKARNI,M,58,Human Resources,HR Specialist,2023-07-06,69424,Yes,2,3,3,13,No,
+EMP-2147,Nikhil Singh,Female,41,Sales,Sales Executive,05/10/2016,127635,Yes,3,3,10,12,No,
+EMP-2290,Deepak Kulkarni,Male,49,Engineering,DevOps Engineer,2022-09-16,99433,No,3,2,4,13,No,
+EMP-1554,Ishita Joshi,Female,41,Human Resources,Talent Acquisition,2015-09-19,115619,No,4,1,11,8,No,
+EMP-1524,Shreya Das,Female,47,Sales,Sales Executive,2019-02-11,,No,3,1,7,21,No,
+EMP-2231,Rahul Das,Male,48,Marketing,Content Strategist,2024-08-22,72463,Yes,2,2,2,17,Yes,Work-Life Balance
+EMP-1879,Karthik Joshi,Female,26,Engineering,Software Engineer,2022-08-10,108300,No,2,3,4,15,No,
+EMP-2441,Aditya Singh,Female,43,Engineering,Software Engineer,2024-11-18,89287,No,4,2,1,34,Yes,Work-Life Balance
+EMP-1064,Ananya Verma,Male,46,Engineering,QA Engineer,2022-01-08,88749,Yes,3,2,4,8,No,
+EMP-2057,Deepak Patel,Male,52,Engineering,DevOps Engineer,2026-06-23,78722,No,3,3,0,39,No,
+EMP-1855,Divya Gupta,Male,28,Engineering,Data Analyst,2023-02-17,97288,No,4,3,3,27,No,
+EMP-1169,SNEHA IYER,Male,58,Marketing,Content Strategist,2025-10-07,"₹63,181",Yes,2,3,1,39,No,
+EMP-2322,Vikram Bhat,Female,44,Marketing,Marketing Lead,2025-07-08,85041,No,4,4,1,27,No,
+EMP-2130,Nandini Iyer,Male,28,Human Resources,HR Specialist,2020-12-11,68217,No,4,3,5,25,No,
+EMP-1708,Siddharth Singh,M,40,Marketing,Growth Analyst,01/12/2023,71086,No,1,1,2,10,0,
+EMP-1792,Vikram Patel,Female,31,Marketing,Marketing Lead,2016-08-16,118676,No,3,2,10,26,No,
+EMP-1395,Rohan Patel,Female,54,Marketing,Marketing Lead,2018-12-26,97010,No,3,3,7,18,No,
+EMP-2045,Kavya kapoor,Female,22,Marketing,Content Strategist,2025-07-30,52148,Yes,4,3,1,33,Yes,Career Growth
+EMP-2093,Karthik Joshi,M,56,Sales,Sales Executive,2026-03-25,64910,No,3,2,0,2,Yes,Manager/Culture
+EMP-1747,Ishita Nair,Male,31,R&D,Research Scientist,2017-07-08,156013,No,4,3,9,39,No,
+EMP-2460 ,Karthik kapoor,Female,44,R&D,ML Engineer,22/07/2023,89716,No,4,4,3,26,No,
+EMP-1968,Pooja Patel,Female,44,Sales,Sales Executive,2025-08-27,62243,No,1,3,1,12,No,
+EMP-1070,Nandini Kulkarni,Female,22,Engineering,Data Analyst,01/03/2025,84902,No,2,2,1,19,No,
+EMP-1160,Manish Sharma,Male,50,R&D,ML Engineer,2023-07-23,99723,No,4,1,3,4,No,
+EMP-1990,Ananya kapoor,Female,56,Sales,Sales Executive,2020-11-20,71907,No,3,2,5,39,no,
+EMP-2266,Priya Rao,Male,44,R&D,Product Researcher,31/12/2023,111137,No,2,4,2,17,Yes,Manager/Culture
+EMP-2402,Neha Das,Male,38,R&D,ML Engineer,2015-07-03,164670,No,4,3,11,6,No,
+EMP-2151,Shreya Gupta,Male,22,Engineering,Data Analyst,2024-12-08,100512,Yes,3,3,1,37,Yes,Relocation
+EMP-2405,  ishita gupta ,Female,33,Sales,Sales Executive,2020-04-25,99913,No,2,2,6,41,Yes,Better Compensation
+EMP-2223,Karthik Menon,Female,56,R&D,Product Researcher,2021-01-19,110361,No,2,3,5,3,No,
+EMP-2044,Meera Singh,M,54,Marketing,Marketing Lead,2025-10-10,78006,No,3,4,1,28,No,
+EMP-1206,Deepak Reddy,Female,23,Sales,Account Manager,20/03/2024,76416,Yes,2,3,2,8,Yes,Relocation
+EMP-1716,Varun Patel,Male,34,Engineering,Data Analyst,2022-06-15,106783,no,1,2,4,28,Yes,Career Growth
+EMP-1739,Meera Desai,Female,31,Human Resources,HR Business Partner,2026-08-05,59809,No,3,3,0,15,Yes,Manager/Culture
+EMP-2031,Arjun kapoor,Male,34,Marketing,Content Strategist,2020-12-08,101738,No,3,1,5,26,No,
+EMP-1517,Aarav Verma,Female,33,Engineering,Data Analyst,2020-08-07,121291,No,3,3,6,39,No,
+EMP-2040,Meera Desai,Male,39,Marketing,Marketing Lead,2019-07-19,102511,Yes,1,4,7,14,Yes,Manager/Culture
+EMP-1815,Divya Menon,Male,45,Sales,Sales Executive,2017-06-08,119272,No,3,2,9,42,No,
+EMP-2014,Manish Patel,Female,47,R&D,Product Researcher,2021-05-14,106718,No,3,3,5,37,No,
+EMP-1533,Meera Sharma,Male,53,R&D,Product Researcher,2018-12-29,140256,Yes,3,3,7,11,Yes,Work-Life Balance
+EMP-2416,Priya Nair,Female,42,engineering ,QA Engineer,01/09/2022,117895,No,3,3,4,10,No,
+EMP-1680,Neha Patel,Female,38,Engineering,Data Analyst,2020-08-28,112516,Yes,3,2,6,42,Yes,Better Compensation
+EMP-1069,Siddharth Desai,Male,37,Marketing,Content Strategist,09/03/2024,84045,No,3,1,2,16,Yes,Career Growth
+EMP-2310,Riya Sharma,Male,41,Engineering,Data Analyst,2017-06-10,139116,Yes,4,3,9,26,No,
+EMP-1537,Vikram Menon,Female,34,Human Resources,HR Business Partner,2026-06-04,66275,No,2,1,0,12,No,
+EMP-1101,Kavya Joshi,Female,40,Engineering,Software Engineer,17/04/2017,117622,Yes,2,4,9,40,No,
+EMP-1372,Ishita kapoor,Female,37,Engineering,QA Engineer,2018-11-21,107129,No,4,3,7,33,No,
+EMP-1348,Siddharth Das,Male,40,R&D,Research Scientist,18/08/2022,96673,Yes,2,2,4,33,No,
+EMP-1612,Vikram Rao,female,27,R&D,ML Engineer,2022-10-01,107341,No,2,4,4,4,No,
+EMP-2240,Pooja kapoor,Female,43,Sales,Account Manager,2022-11-27,"₹79,131",No,3,3,3,17,Yes,Relocation
+EMP-2302,Divya Bhat,Male,34,Sales,Business Development Rep,2021-09-23,103736,Yes,3,1,5,25,Yes,Career Growth
+EMP-2311,Karthik Desai,Male,33,Sales,Sales Executive,2025-04-17,71351,No,3,1,1,40,No,
+EMP-1734,Priya Menon,Male,35,Engineering,DevOps Engineer,2020-06-04,107636,No,4,2,6,25,Yes,Better Compensation
+EMP-1740,Varun Singh,Male,29,Engineering,DevOps Engineer,2018-10-28,112768,No,3,3,8,32,No,
+EMP-1920,Vikram Menon,Male,41,R&D,ML Engineer,2016-07-18,130966,Yes,1,1,10,5,No,
+EMP-1506,Aarav Menon,Female,24,Sales,Sales Executive,2024-03-28,55177,N,4,4,2,4,No,
+EMP-1625,Rahul Kulkarni,Male,33,Engineering,Data Analyst,2026-05-04,76606,No,4,3,0,37,No,
+EMP-1480,Divya Gupta,Female,31,Marketing,Marketing Lead,"Jun 16, 2025",58929,No,2,3,1,35,No,
+EMP-1029,  nikhil kapoor ,Male,26,Sales,Account Manager,2021-04-13,92032,No,4,2,5,21,No,
+EMP-2448,Vikram Iyer,Non-Binary,48,Sales,Business Development Rep,2022-03-30,65869,Yes,2,3,4,8,Yes,Work-Life Balance
+EMP-1699,Kavya Desai,Male,46,R&D,ML Engineer,2025-04-27,84210,No,4,3,1,37,Yes,Better Compensation
+EMP-2191,SNEHA GUPTA,Male,24,R&D,Research Scientist,2024-06-28,113337,No,4,2,2,28,Yes,Relocation
+EMP-1758,Nikhil Das,Male,37,Engineering,Data Analyst,"Sep 16, 2021",109895,Yes,3,3,5,41,Yes,Relocation
+EMP-1931,Vikram Patel,Female,48,Engineering,Software Engineer,2020-06-08,124192,Yes,3,4,6,15,No,
+EMP-1367,  ishita rao ,Male,38,Engineering,Software Engineer,"Mar 05, 2026",95784,No,3,4,0,35,No,
+EMP-1796,Priya Sharma,Male,50,Engineering,DevOps Engineer,"Sep 16, 2026",68438,Yes,3,4,0,7,No,
+EMP-1742,Rohan Desai,Non-Binary,34,Engineering,Data Analyst,2020-12-09,"₹119,480",No,4,2,5,37,No,
+EMP-2116,Varun Reddy,Male,33,Human Resources,Talent Acquisition,2021-11-21,89184,Yes,3,2,4,35,No,
+EMP-1771,Deepak Reddy,Male,30,Engineering,DevOps Engineer,"Aug 11, 2026",71784,Yes,2,4,0,30,No,
+EMP-2219,Divya Verma,Male,23,R&D,Research Scientist,2024-09-11,110686,No,2,4,2,29,Yes,Career Growth
+EMP-2251,Kavya Kulkarni,Female,41,Sales,Business Development Rep,02/12/2020,100167,Yes,2,3,5,35,Yes,Work-Life Balance
+EMP-2119,Priya Singh,Male,50,Sales,Business Development Rep,12/11/2019,85146,No,4,3,6,15,No,
+EMP-2373,Deepak Iyer,Female,46,Marketing,Content Strategist,2015-05-02,"₹138,397",No,3,4,11,22,No,
+EMP-2136,Aditya Iyer,Female,37,Engineering,DevOps Engineer,18/02/2016,150231,No,2,3,10,4,No,
+EMP-1857,Kavya Verma,Male,41,Sales,Business Development Rep,2015-10-14,116350,No,1,2,11,25,Yes,Better Compensation
+EMP-1335,Riya Kulkarni,Male,53,Sales,Account Manager,2015-09-11,131341,Yes,2,1,11,25,Yes,Work-Life Balance
+EMP-1262,Rohan Reddy,Female,35,Sales,Account Manager,2015-11-14,128271,No,3,4,10,26,Yes,Career Growth
+EMP-1014,Sneha Gupta,Female,42,Sales,Account Manager,2018-03-06,98120,N,2,3,8,40,No,
+EMP-1559,Priya Kulkarni,Male,36,Sales,Business Development Rep,2020-02-04,98960,No,3,2,6,17,No,
+EMP-1926,Varun Verma,Male,29,Human Resources,HR Business Partner,2019-07-06,106281,Yes,3,2,7,28,No,
+EMP-1396,Divya Sharma,M,42,Sales,Account Manager,2016-11-23,122499,No,2,4,9,23,No,
+EMP-1235,Vikram Desai,Male,51,Human Resources,HR Business Partner,2021-10-18,66151,No,3,1,5,22,No,
+EMP-2217,Karthik Desai,Female,45,Sales,Account Manager,"Nov 28, 2014",119450,No,3,1,11,4,No,
+EMP-1580,Kavya Das,Male,31,Engineering,DevOps Engineer,"Apr 07, 2026",66855,No,3,3,0,36,Yes,Manager/Culture
+EMP-1249,Sneha Menon,Female,23,R&D,Product Researcher,2024-06-28,99621,No,4,4,2,34,No,
+EMP-1965,Sneha Patel,Male,25,Marketing,Content Strategist,2022-08-02,96040,No,3,3,4,30,No,
+EMP-1610,Vikram Reddy,Female,44,Sales,Business Development Rep,2021-01-08,101390,No,3,3,5,6,No,
+EMP-2319,Rahul Nair,Female,39,Engineering,Software Engineer,2019-09-22,106527,No,1,2,7,4,Yes,Work-Life Balance
+EMP-2222,Meera Bhat,Male,57,Sales,Account Manager,2021-08-26,91163,Y,3,4,5,23,No,
+EMP-1001,  manish reddy ,Male,56,engineering ,DevOps Engineer,2025-07-13,73239,No,3,3,1,27,No,
+EMP-2428,  riya reddy ,Male,38,Sales,Business Development Rep,2015-09-12,133390,Yes,2,2,11,30,No,
+EMP-1673,Pooja Sharma,Male,29,Engineering,QA Engineer,2024-09-17,84565,No,4,4,2,25,Yes,Relocation
+EMP-1784,Priya Desai,Female,37,Engineering,Data Analyst,2019-09-21,104635,Yes,1,3,7,42,No,
+EMP-1981,Priya Verma,female,56,R&D,Product Researcher,2019-11-22,129623,Yes,2,3,6,37,No,
+EMP-1979,Manish Sharma,Male,57,Human Resources,Talent Acquisition,2016-08-11,113773,no,1,1,10,31,No,
+EMP-2111,Kavya Sharma,Female,32,Engineering,QA Engineer,2021-01-06,102336,No,4,3,5,31,No,
+EMP-2423,Nikhil Sharma,Female,54,Engineering,DevOps Engineer,17/11/2025,94322,No,3,3,0,34,No,
+EMP-2411,Ananya Joshi,Male,49,Marketing,Growth Analyst,30/12/2019,110387,No,2,4,6,20,No,
+EMP-1914,Rohan Nair,Female,23,R&D,Research Scientist,2024-03-27,98019,Yes,3,3,2,16,Yes,Work-Life Balance
+EMP-1259,Siddharth Bhat,Male,34,Sales,Account Manager,11/12/2018,87610,Yes,3,2,7,39,No,
+EMP-2277,Aarav Rao,Male,24,Engineering,DevOps Engineer,2025-12-21,,Yes,3,1,0,5,0,
+EMP-2250,Siddharth Nair,Male,22,Engineering,Data Analyst,2025-12-17,93988,Yes,1,2,0,38,Yes,Work-Life Balance
+EMP-1415,Nandini Verma,Male,33,Marketing,Marketing Lead,2019-09-03,90670,No,3,4,7,25,No,
+EMP-2047,Meera Das,Male,37,Engineering,Software Engineer,2022-10-03,,Yes,2,1,4,41,No,
+EMP-2359,Deepak Gupta,Male,47,Sales,Account Manager,2015-08-25,134734,No,2,3,11,22,Yes,Manager/Culture
+EMP-1671,Nikhil kapoor,Male,25,R&D,ML Engineer,2022-09-09,128553,Yes,3,4,4,10,Yes,Work-Life Balance
+EMP-1318,Priya Reddy,Non-Binary,56,Engineering,QA Engineer,2022-12-27,84009,No,3,2,3,24,Yes,Work-Life Balance
+EMP-1126,Kavya Patel,Male,26,Marketing,Marketing Lead,2021-04-10,87996,N,3,2,5,19,No,
+EMP-2330,Priya Reddy,Female,43,Engineering,Data Analyst,2018-11-03,"₹121,793",No,1,2,8,11,No,
+EMP-2446,Rohan Rao,Female,41,Engineering,DevOps Engineer,2015-12-02,123762,Yes,3,4,10,40,No,
+EMP-1628,Varun Joshi,Male,23,Human Resources,HR Business Partner,2024-04-23,75165,No,3,3,2,23,0,
+EMP-2316,Siddharth Singh,female,23,Engineering,QA Engineer,2026-03-11,70526,Yes,3,2,0,16,No,
+EMP-1177,Ishita Iyer,Male,57,R&D,ML Engineer,2020-01-05,121970,No,4,2,6,22,No,
+EMP-2298,Priya Sharma,Female,31,Marketing,Content Strategist,"Mar 18, 2022",87567,Yes,3,2,4,31,Yes,Work-Life Balance
+EMP-2429,Manish Rao,Female,23,Marketing,Growth Analyst,2023-12-17,88659,No,3,4,2,21,No,
+EMP-1164,Ananya Verma,Female,48,Human Resources,Talent Acquisition,2016-06-16,"₹105,316",Yes,2,3,10,40,No,
+EMP-1061,Nandini Rao,Female,47,Marketing,Marketing Lead,2022-09-23,96991,No,3,2,4,35,No,
+EMP-1801,Deepak Desai,Female,46,Sales,Business Development Rep,2020-04-10,,Yes,3,3,6,25,No,
+EMP-2393,Aditya Bhat,Female,54,Sales,Business Development Rep,2015-12-15,100188,No,4,3,10,38,Yes,Better Compensation
+EMP-2143,Kavya Reddy,Male,56,Engineering,DevOps Engineer,2020-08-08,124304,No,3,3,6,31,No,
+EMP-1793,Vikram Sharma,Female,55,Engineering,QA Engineer,2022-01-28,101927,No,3,,4,2,No,
+EMP-1124,Sneha Gupta,Male,35,R&D,Research Scientist,2019-09-12,126200,No,3,2,7,19,No,
+EMP-2285,Ishita Das,Female,49,Sales,Sales Executive,2019-06-10,102782,Yes,4,1,7,28,No,
+EMP-1971,Nandini Bhat,Female,52,Sales,Sales Executive,"Sep 24, 2019",81975,No,3,2,7,15,No,
+EMP-2015,  riya das ,Female,27,Engineering,Data Analyst,2024-09-24,95313,No,2,1,2,37,No,
+EMP-1741,  shreya desai ,Female,24,Marketing,Marketing Lead,"Dec 30, 2022",71669,No,2,4,3,2,No,
+EMP-1921,Varun Sharma,Male,58,R&D,Research Scientist,2020-03-15,138986,No,2,1,6,7,No,
+EMP-1332,Divya kapoor,Male,30,Sales,Business Development Rep,2017-05-04,120527,No,4,3,9,36,Yes,Relocation
+EMP-2193,Neha Nair,Female,26,R&D,Product Researcher,2021-01-20,109332,No,4,1,5,10,no,
+EMP-1909 ,Arjun Patel,Female,42,Sales,Sales Executive,2020-03-26,87382,No,3,1,6,18,No,
+EMP-2382,Karthik Menon,Female,58,Engineering,DevOps Engineer,2018-05-02,123147,Yes,2,2,8,33,1,Better Compensation
+EMP-2287,Deepak Joshi,Female,37,Sales,Business Development Rep,2024-11-26,72109,Yes,4,4,1,5,No,
+EMP-2433,Manish kapoor,Male,46,Sales,Business Development Rep,2019-03-02,95990,No,3,1,7,41,No,
+EMP-1618,Sneha Sharma,Male,46,R&D,Product Researcher,2016-12-08,135106,No,3,1,9,35,no,
+EMP-1854,  meera joshi ,Male,40,Marketing,Content Strategist,2018-11-20,112177,Yes,2,2,7,23,Yes,Relocation
+EMP-1496,Pooja Kulkarni,Female,31,R&D,Research Scientist,2016-01-29,149092,No,3,4,10,22,Yes,Better Compensation
+EMP-1542,Rohan Kulkarni,Male,36,Sales,Sales Executive,"May 02, 2022",83058,No,2,3,4,8,0,
+EMP-1321,Shreya Patel,Female,42,Engineering,Software Engineer,"Oct 11, 2019",132106,Yes,3,3,7,38,No,
+EMP-2163,Deepak Rao,Male,53,R&D,Product Researcher,2017-07-09,,No,3,3,9,39,No,
+EMP-1564,Rahul Rao,Male,36,R&D,Research Scientist,2023-01-16,99392,No,4,3,3,32,1,Work-Life Balance
+EMP-1132,Varun Bhat,M,38,Sales,Business Development Rep,2024-04-28,73070,Yes,3,1,2,24,No,
+EMP-1852,Priya Sharma,Male,58,R&D,Research Scientist,2023-05-29,113202,No,1,3,3,39,No,
+EMP-1895,Vikram Sharma,Female,30,Sales,Sales Executive,2020-01-26,105270,No,1,2,6,15,No,
+EMP-1648,Shreya Sharma,Male,54,Sales,Account Manager,06/09/2021,86040,No,3,3,5,30,No,
+EMP-1307,Deepak Verma,Male,55,Human Resources,Talent Acquisition,2024-05-12,77239,Yes,3,3,2,16,Yes,Work-Life Balance
+EMP-2320,Karthik Rao,Non-Binary,49,Sales,Account Manager,2018-05-17,107763,No,1,2,8,12,Yes,Relocation
+EMP-2381,Ananya Bhat,Male,41,Marketing,Growth Analyst,2025-02-26,75301,No,4,4,1,7,No,
+EMP-1191,Vikram Reddy,Female,53,Engineering,Software Engineer,2024-12-03,90094,N,4,3,1,9,No,
+EMP-1730,Aarav Patel,Male,39,Engineering,Data Analyst,2018-12-01,114287,No,1,3,7,22,No,
+EMP-1174,Nikhil Iyer,Male,29,Engineering,Software Engineer,2018-09-20,113023,Yes,3,3,8,2,no,
+EMP-1576,Arjun Nair,Male,47,Engineering,Data Analyst,2026-01-01,87843,No,2,1,0,41,0,
+EMP-2455,Deepak Singh,Male,41,Human Resources,HR Business Partner,2019-04-01,101032,No,4,3,7,27,No,
+EMP-1519,Kavya Sharma,Female,38,Sales,Sales Executive,2017-12-05,98417,Yes,3,2,8,26,No,
+EMP-1371,Rohan Kulkarni,M,29,Sales,Business Development Rep,2024-03-07,78397,No,3,4,2,21,No,
+EMP-1552,Meera Kulkarni,M,33,Human Resources,HR Specialist,2021-01-22,91754,No,4,1,5,11,No,
+EMP-1140,Meera Sharma,Male,47,Sales,Sales Executive,2014-11-09,109409,No,3,3,11,38,No,
+EMP-1797,Rohan Singh,Male,55,Engineering,Data Analyst,03/03/2025,92527,No,2,4,1,14,No,
+EMP-2343,NEHA PATEL,Male,57,Engineering,QA Engineer,2016-09-24,131546,No,3,3,10,1,No,
+EMP-2186,Varun Kulkarni,Male,-3,engineering ,DevOps Engineer,2020-09-09,120442,No,3,3,6,32,No,
+EMP-1927,Ishita Iyer,Female,27,Engineering,Software Engineer,2023-06-15,90650,No,3,3,3,29,No,
+EMP-2303,Arjun Patel,Female,46,Marketing,Marketing Lead,2015-07-10,116743,No,2,3,11,31,Yes,Career Growth
+EMP-1451,Varun Nair,Female,38,R&D,ML Engineer,2025-03-30,101506,No,3,4,1,25,Yes,Relocation
+EMP-1123,Manish Kulkarni,Female,30,Human Resources,HR Business Partner,2024-02-18,70127,No,3,3,2,38,No,
+EMP-1786,Rohan kapoor,Male,25,Sales,Business Development Rep,2022-09-29,75493,No,4,3,4,31,no,
+EMP-1992,Vikram Singh,Male,26,R&D,ML Engineer,2022-03-11,113649,No,2,2,4,21,No,
+EMP-2196,Ishita Kulkarni,Male,38,Sales,Business Development Rep,2019-05-24,109570,Yes,4,2,7,23,No,
+EMP-2337,Aarav Bhat,Female,55,Engineering,Data Analyst,2026-05-26,76710,No,3,2,0,21,No,
+EMP-1658,Vikram Sharma,Non-Binary,31,Marketing,Content Strategist,2026-07-18,46129,Y,1,3,0,16,No,
+EMP-1071,Varun Joshi,Male,48,Engineering,Data Analyst,2020-01-16,131722,No,4,2,6,32,No,
+EMP-1002,Ishita Rao,Female,46,Engineering,QA Engineer,2017-05-02,120058,Yes,2,2,9,6,No,
+EMP-1685,Sneha Nair,Female,41,Marketing,Marketing Lead,2022-06-23,70267,No,2,2,4,13,No,
+EMP-1590,Vikram Verma,Male,31,Engineering,DevOps Engineer,"May 12, 2016",142008,Yes,2,3,10,33,No,
+EMP-1915,Priya Iyer,Female,25,Human Resources,Talent Acquisition,"Feb 15, 2026",40390,No,,3,0,14,No,
+EMP-1916,  shreya nair ,Female,41,R&D,Research Scientist,"Nov 14, 2018",129717,Yes,4,3,7,42,No,
+EMP-1877,Deepak Joshi,Male,43,Human Resources,HR Business Partner,2019-06-11,102873,Yes,3,2,7,25,Yes,Better Compensation
+EMP-2042,Shreya Menon,Male,51,Sales,Business Development Rep,"Jul 26, 2018",88423,No,2,2,8,21,No,
+EMP-1908,Arjun Iyer,Female,43,Sales,Sales Executive,2017-08-15,116896,No,2,2,9,3,No,
+EMP-1114,Aarav Joshi,Female,54,R&D,Research Scientist,"Jun 02, 2026",102879,No,3,2,0,9,No,
+EMP-1122,Aarav Nair,Male,33,R&D,Research Scientist,2024-09-09,105092,No,3,4,2,16,No,
+EMP-2358,Karthik Patel,Male,44,Sales,Account Manager,2015-04-27,108557,N,4,3,11,25,No,
+EMP-1410,Sneha Singh,Male,36,Engineering,QA Engineer,2015-09-19,147007,No,3,3,11,13,No,
+EMP-1094,Aarav Joshi,F,43,Engineering,DevOps Engineer,2015-05-31,142108,No,4,4,11,10,No,
+EMP-1273,ANANYA SHARMA,female,24,Engineering,Software Engineer,"Jun 19, 2023",113513,No,3,2,3,22,No,
+EMP-2078,Manish Das,Male,58,Engineering,DevOps Engineer,2019-11-01,125171,No,3,3,7,15,No,
+EMP-1456,Manish Das,Female,24,Marketing ,Content Strategist,2023-04-25,77227,No,2,3,3,33,No,
+EMP-1632,Priya Sharma,Female,47,Engineering,QA Engineer,2026-05-02,72362,No,3,2,0,29,No,
+EMP-1938 ,Ishita Gupta,Female,33,engineering ,Software Engineer,"Oct 28, 2020",107823,Yes,2,2,6,42,No,
+EMP-1049,Nikhil Sharma,Male,38,R&D,ML Engineer,2021-07-02,107293,No,3,2,5,3,No,
+EMP-1717,Pooja Nair,Female,27,Sales,Sales Executive,2024-01-31,59141,Yes,3,4,2,3,No,
+EMP-1297,Aarav Reddy,Female,57,Engineering,DevOps Engineer,2022-07-21,113917,Yes,2,3,4,24,Yes,Work-Life Balance
+EMP-1630,Neha kapoor,Female,35,Sales,Business Development Rep,"Sep 10, 2018",106199,No,3,2,8,21,Yes,Manager/Culture
+EMP-2007,  vikram patel ,Male,35,Sales,Account Manager,2015-08-11,129093,No,3,3,11,12,0,
+EMP-1624,Deepak Reddy,Female,48,R&D,Product Researcher,2022-01-12,101326,N,,2,4,36,Yes,Work-Life Balance
+EMP-1222,Karthik Gupta,Male,23,Engineering,QA Engineer,2024-06-27,107026,Yes,3,4,2,26,No,
+EMP-2067,Rahul Rao,Female,43,R&D,Product Researcher,2015-10-18,137746,No,2,3,11,21,No,
+EMP-2148,Sneha Kulkarni,Male,35,Engineering,Software Engineer,2023-11-18,99957,Yes,3,2,2,10,No,
+EMP-2207,Arjun Bhat,Female,40,Engineering,Data Analyst,2020-05-05,116433,Yes,3,3,6,34,yes,Work-Life Balance
+EMP-1409,Manish Desai,Male,43,Engineering,DevOps Engineer,2015-03-16,143114,No,3,2,11,16,No,
+EMP-1428,Karthik Gupta,Male,50,Sales,Business Development Rep,2022-09-12,75473,No,2,3,4,35,No,
+EMP-2041,Rahul kapoor,Male,47,Marketing ,Growth Analyst,25/08/2023,75382,No,3,3,3,8,No,
+EMP-1179,Neha Das,Female,30,Marketing,Marketing Lead,2018-10-07,113543,Yes,2,1,8,28,No,
+EMP-1560,Arjun Gupta,Male,34,Marketing,Marketing Lead,"Aug 16, 2023",91824,Yes,3,3,3,32,No,
+EMP-1711,Rahul Patel,Female,34,Marketing,Content Strategist,2016-12-31,105613,No,3,4,9,36,no,
+EMP-1516,Karthik Kulkarni,Female,25,R&D,Research Scientist,2022-10-09,120925,Yes,1,4,4,28,Yes,Manager/Culture
+EMP-1306,Kavya Gupta,Male,44,Human Resources,HR Business Partner,08/04/2021,98502,Yes,4,2,5,38,No,
+EMP-2081,Rahul Bhat,Female,38,Sales,Sales Executive,2026-04-02,59373,No,3,,0,4,No,
+EMP-1368,Ananya Rao,Male,42,Marketing,Marketing Lead,2017-04-30,121922,No,3,1,9,13,no,
+EMP-1145,Arjun Nair,Female,52,Marketing,Marketing Lead,2021-06-22,90389,No,3,2,5,39,No,
+EMP-1653,Aarav Nair,Male,22,Engineering,DevOps Engineer,2025-09-17,73768,No,2,1,1,14,No,
+EMP-1568,Rahul Verma,M,36,Sales,Business Development Rep,2016-01-19,"₹129,804",No,1,1,10,38,No,
+EMP-1489,Rahul Joshi,Female,39,R&D,Product Researcher,15/06/2025,112348,No,3,1,1,37,No,
+EMP-1463,Aarav Bhat,M,49,R&D,ML Engineer,2022-05-08,119025,No,2,2,4,15,No,
+EMP-2056,Neha Joshi,Male,37,Sales,Business Development Rep,"Dec 02, 2023",58114,No,3,3,2,19,No,
+EMP-1128 ,Neha Patel,Male,27,Engineering,Data Analyst,2020-09-27,113918,No,3,3,6,26,No,
+EMP-1736,SIDDHARTH GUPTA,Female,34,R&D,ML Engineer,2021-04-11,118261,no,3,2,5,28,No,
+EMP-1156,Nikhil Menon,Female,42,Sales,Account Manager,2019-12-14,97197,No,3,2,6,36,No,
+EMP-2233,Aditya Nair,Male,52,Sales,Business Development Rep,2026-09-13,47031,Yes,3,3,0,16,No,
+EMP-1871,Ishita Patel,Female,44,Sales,Business Development Rep,2016-08-17,121883,No,2,1,10,23,No,
+EMP-2058,Aditya Patel,Female,58,R&D,ML Engineer,2021-05-17,,No,2,3,5,1,No,
+EMP-2440,Ananya Singh,Female,38,engineering ,Software Engineer,2025-06-05,101808,No,3,,1,6,No,
+EMP-2238,Aarav Reddy,Male,25,Sales,Account Manager,2022-05-21,72056,yes,3,3,4,3,No,
+EMP-2461,Siddharth Nair,Male,53,Marketing,Growth Analyst,2024-08-10,75970,Yes,2,1,2,26,Yes,Better Compensation
+EMP-1087,Deepak Iyer,Male,,R&D,ML Engineer,2019-12-06,131974,No,,3,6,28,No,
+EMP-1214,Riya Kulkarni,Male,36,R&D,Research Scientist,2017-09-16,140415,Yes,4,3,9,14,No,
+EMP-2384,Kavya Nair,Male,32,Sales,Account Manager,2021-10-23,76669,No,3,3,5,41,No,
+EMP-1035,Priya Bhat,Female,27,R&D,Product Researcher,2026-10-07,88962,No,3,2,0,36,Yes,Work-Life Balance
+EMP-1982,Manish Bhat,Non-Binary,26,HR,HR Specialist,2021-07-14,71545,N,4,4,5,31,No,
+EMP-1046,Aditya Nair,Female,40,R&D,ML Engineer,"May 28, 2023",120237,No,2,3,3,37,No,
+EMP-1413,Deepak Joshi,Female,54,R&D,Product Researcher,2017-07-10,137177,No,3,1,9,40,No,
+EMP-1706,Karthik Sharma,Female,26,Sales,Account Manager,"Dec 30, 2023",65393,No,3,4,2,34,No,
+EMP-1158,Divya Nair,Female,43,Sales,Account Manager,2025-07-08,49249,No,3,1,1,34,Yes,Work-Life Balance
+EMP-2308,Divya Rao,Male,56,Sales,Account Manager,2019-12-16,92930,No,2,3,6,18,No,
+EMP-2139,Nikhil Rao,Male,30,Sales,Business Development Rep,02/03/2021,94634,No,2,3,5,15,No,
+EMP-1376,Nandini Reddy,Female,52,R&D,Product Researcher,"Aug 02, 2025","₹103,631",No,1,1,1,38,Yes,Work-Life Balance
+EMP-1462,Arjun Kulkarni,Male,42,Engineering,DevOps Engineer,2017-07-21,120569,No,3,2,9,26,No,
+EMP-1678,Aarav kapoor,Male,26,Marketing,Growth Analyst,2021-07-19,99772,No,3,2,5,9,No,
+EMP-1829,Aarav Das,Male,55,Sales,Account Manager,2026-08-09,57248,No,,3,0,19,No,
+EMP-1282,Varun Reddy,Male,33,Engineering,DevOps Engineer,2025-10-12,85015,No,1,2,1,3,Yes,Better Compensation
+EMP-1090,  pooja patel ,Male,25,Human Resources,Talent Acquisition,2022-02-19,87759,No,1,3,4,40,Yes,Better Compensation
+EMP-1802,Deepak Das,Male,30,Marketing,Growth Analyst,"Jul 01, 2022",68870,No,3,2,4,16,No,
+EMP-2088,Varun Kulkarni,Male,36,R&D,ML Engineer,2023-01-22,100592,No,3,2,3,25,No,
+EMP-2329 ,Riya Singh,Male,37,Sales,Business Development Rep,2022-06-11,68338,No,4,,4,16,Yes,Relocation
+EMP-1528,Deepak Desai,Male,24,Engineering,QA Engineer,2023-01-06,"₹97,710",Yes,2,3,3,8,No,
+EMP-1246,Aarav kapoor,Male,44,Sales,Business Development Rep,2025-03-10,61147,No,2,1,1,18,No,
+EMP-2273,Ishita Iyer,Female,57,Human Resources,HR Specialist,2019-12-10,87037,no,4,1,6,4,No,
+EMP-1047,Ananya Reddy,Female,31,Marketing,Marketing Lead,17/03/2023,64247,No,3,2,3,25,No,
+EMP-1799,ARJUN MENON,Male,42,Engineering,QA Engineer,"Sep 09, 2020",99289,No,3,2,6,1,No,
+EMP-1773,Sneha Menon,Female,22,Engineering,QA Engineer,"Sep 29, 2025",102075,No,3,3,1,34,No,
+EMP-1520,Priya Menon,Female,56,Sales,Business Development Rep,2015-06-29,122627,No,2,3,11,40,No,
+EMP-1407,Pooja Gupta,Male,45,Engineering,DevOps Engineer,2020-04-01,105893,N,2,3,6,18,No,
+EMP-2080,Priya Patel,Female,32,Sales,Account Manager,2021-05-21,81160,Y,2,1,5,15,Yes,Work-Life Balance
+EMP-1397,Siddharth Joshi,Male,36,Human Resources,HR Specialist,23/08/2026,66812,Yes,4,1,0,14,Yes,Work-Life Balance
+EMP-1818,Kavya Sharma,Female,51,Marketing,Marketing Lead,23/04/2016,123540,Yes,1,2,10,15,No,
+EMP-2128,Rahul Desai,Male,35,Marketing,Growth Analyst,2017-05-06,124163,No,1,3,9,10,No,
+EMP-2177,Neha Sharma,Female,29,Marketing,Marketing Lead,2018-05-16,102312,Yes,2,2,8,5,No,
+EMP-1477,Ishita Das,Male,34,Engineering,QA Engineer,2015-02-19,152104,No,4,3,11,40,No,
+EMP-1037,Vikram Rao,Female,55,Engineering,DevOps Engineer,07/09/2015,140591,No,4,3,11,30,No,
+EMP-1690,Deepak Rao,Female,29,R&D,Product Researcher,2026-05-31,104660,No,3,3,0,37,No,
+EMP-1604,Nikhil Singh,Male,35,Human Resources,HR Business Partner,2014-11-15,106055,No,3,2,11,20,No,
+EMP-1616,Sneha Iyer,Male,43,Sales,Business Development Rep,2022-02-16,74662,No,3,3,4,29,No,
+EMP-1086,Siddharth Sharma,Female,44,Marketing,Growth Analyst,2020-07-17,100159,no,2,3,6,37,No,
+EMP-1514,Pooja kapoor,Male,50,Marketing,Growth Analyst,2019-11-25,87991,No,3,1,6,32,No,
+EMP-1676,Ananya Menon,Male,51,engineering ,DevOps Engineer,2022-06-06,112235,No,3,3,4,10,Yes,Better Compensation
+EMP-2141,Shreya Gupta,Male,50,Sales,Account Manager,2020-04-16,96224,No,2,4,6,1,No,
+EMP-1448,Shreya Singh,Male,38,Marketing,Content Strategist,2016-03-10,111766,No,2,4,10,41,No,
+EMP-2181,Shreya Desai,Female,48,Human Resources,HR Business Partner,23/07/2021,69699,No,1,4,5,33,No,
+EMP-1268,Neha kapoor,Female,37,Engineering,DevOps Engineer,16/06/2023,114034,Yes,4,2,3,11,No,
+EMP-2132,Meera Verma,Female,51,Engineering,QA Engineer,2022-07-22,88788,No,1,3,4,16,No,
+EMP-1739,Meera Desai,Female,31,Human Resources,HR Business Partner,2026-08-05,59809,No,3,3,0,15,Yes,Manager/Culture
+EMP-1864,Rohan Reddy,F,39,Sales,Business Development Rep,2019-09-24,82510,Yes,1,2,7,17,No,
+EMP-1757,Pooja Joshi,Male,27,Sales,Account Manager,2023-08-18,67001,Yes,3,3,3,34,No,
+EMP-1266,Pooja Patel,Female,36,Sales,Business Development Rep,2023-10-23,"₹67,630",No,3,3,3,40,Yes,Work-Life Balance
+EMP-2034,Riya Sharma,Female,53,Marketing,Marketing Lead,2017-10-28,"₹127,613",No,2,4,9,3,No,
+EMP-1328,Priya Sharma,Non-Binary,32,R&D,Research Scientist,2015-05-17,156488,No,2,3,11,24,No,
+EMP-2029,Priya Iyer,Female,35,Sales,Sales Executive,2019-06-09,84451,No,2,1,7,11,Yes,Manager/Culture
+EMP-1099,Riya Nair,Female,46,Sales,Sales Executive,2017-05-25,116013,No,1,3,9,37,0,
+EMP-2036,Divya Joshi,Male,58,Sales,Sales Executive,"Dec 20, 2020",77286,No,3,2,5,29,No,
+EMP-2281,Pooja Das,Non-Binary,55,R&D,Product Researcher,2015-09-06,149836,Yes,4,2,11,8,Yes,Work-Life Balance
+EMP-1875,Kavya kapoor,Male,39,R&D,Product Researcher,2022-09-15,,No,3,2,4,21,Yes,Work-Life Balance
+EMP-1775,Rahul Desai,Male,,Marketing,Marketing Lead,2020-04-07,82866,No,4,4,6,7,No,
+EMP-1041,Nandini Nair,Male,49,Sales,Business Development Rep,2022-09-05,86284,Yes,4,3,4,24,Yes,Relocation
+EMP-1182,Divya Gupta,Female,58,Engineering,DevOps Engineer,2017-10-08,134620,N,3,2,9,6,Yes,Better Compensation
+EMP-1091,Meera Nair,Female,25,Engineering,Data Analyst,2022-08-24,98736,N,2,3,4,17,No,
+EMP-1838,Neha Bhat,Male,52,Engineering,DevOps Engineer,2018-11-14,135880,No,3,4,7,12,No,
+EMP-2247,Meera Joshi,Male,53,Engineering,Data Analyst,2016-12-06,147247,No,3,3,9,32,No,
+EMP-2479,Deepak Bhat,Male,31,R&D,ML Engineer,2016-08-24,154291,Y,3,4,10,27,No,
+EMP-1010,Riya Gupta,Male,28,R&D,Research Scientist,2019-07-19,"₹124,842",No,4,3,7,17,0,
+EMP-1826,Ananya Gupta,Male,32,Sales,Sales Executive,2018-07-26,92032,No,3,3,8,41,No,
+EMP-2008,Riya Desai,female,50,Engineering,Data Analyst,2022-03-18,100956,N,3,3,4,41,No,
+EMP-1874,Neha Verma,Female,25,Sales,Business Development Rep,2025-05-08,78896,No,4,3,1,8,Yes,Career Growth
+EMP-1229,Shreya kapoor,Male,33,Engineering,Software Engineer,24/06/2017,122468,No,1,2,9,1,Yes,Work-Life Balance
+EMP-1327,Ishita Gupta,Male,52,R&D,Product Researcher,2020-11-19,112777,N,3,4,,31,No,
+EMP-1143,Pooja Verma,Female,58,Engineering,DevOps Engineer,2018-10-18,135802,No,3,3,8,8,No,
+EMP-2351,Siddharth kapoor,Female,23,R&D,Research Scientist,2024-08-30,94717,Yes,2,1,2,26,Yes,Better Compensation
+EMP-1161,Arjun Singh,Non-Binary,46,R&D,Product Researcher,2022-08-07,108152,No,3,1,4,42,No,
+EMP-1819,Ananya Patel,Female,42,R&D,Research Scientist,19/10/2015,160886,Yes,2,4,11,27,No,
+EMP-1605,Rahul Rao,Female,52,engineering ,Software Engineer,2020-01-20,119065,No,3,3,6,26,No,
+EMP-1416,Manish Patel,F,25,Human Resources,HR Specialist,2025-08-07,44324,Yes,3,1,1,37,No,
+EMP-1322,MANISH SHARMA,Male,39,Engineering,QA Engineer,2018-05-27,113084,N,3,3,8,42,No,
+EMP-1701,Nikhil kapoor,Male,43,R&D,Research Scientist,2023-01-13,109467,No,2,3,3,40,No,
+EMP-2101,Aarav Joshi,Male,40,Engineering,Software Engineer,2024-05-28,104731,No,3,3,2,31,No,
+EMP-1998,Nikhil Nair,Male,49,R&D,Product Researcher,2026-02-19,75301,No,4,3,0,18,No,
+EMP-1340,Varun Singh,Non-Binary,48,Engineering,QA Engineer,2026-08-22,87601,No,3,4,0,16,No,
+EMP-2216,MEERA REDDY,Male,53,Engineering,DevOps Engineer,2024-08-03,109984,No,2,4,2,10,No,
+EMP-1585,Siddharth Joshi,Female,26,Sales,Account Manager,15/02/2024,85430,N,4,2,2,20,No,
+EMP-1325,Aditya Kulkarni,Male,41,Human Resources,HR Business Partner,10/03/2024,56222,Yes,4,2,2,2,No,
+EMP-1027,Rohan Joshi,Female,31,Sales,Business Development Rep,2016-06-17,129621,No,2,3,,25,No,
+EMP-1033,Rohan Iyer,Male,47,Human Resources,HR Business Partner,2020-10-26,79099,No,3,3,6,38,No,
+EMP-2173,Ishita Kulkarni,Female,56,Engineering,Software Engineer,"Jan 07, 2015",146171,No,3,1,11,22,No,
+EMP-2363,Pooja Menon,Male,35,Sales,Sales Executive,2025-09-29,73525,No,3,4,1,18,Yes,Work-Life Balance
+EMP-2480,Pooja Bhat,Male,48,Engineering,Data Analyst,2017-01-03,138204,Yes,3,3,9,32,No,
+EMP-1447,Arjun Kulkarni,M,24,Marketing,Content Strategist,2023-02-25,65599,Yes,1,2,3,31,No,
+EMP-2083,Sneha Nair,Male,32,Engineering,Software Engineer,2024-12-03,89216,No,2,2,1,6,Yes,Manager/Culture
+EMP-2372,Karthik Gupta,Female,50,Sales,Account Manager,2015-01-30,131118,Yes,3,2,11,29,No,
+EMP-1443,Manish Gupta,Male,38,Sales,Account Manager,2020-09-02,105599,Yes,3,3,6,33,No,
+EMP-1804,Divya Joshi,Male,53,R&D,Product Researcher,2021-08-20,,No,3,2,5,38,No,
+EMP-1027,Rohan Joshi,Female,31,Sales,Business Development Rep,2016-06-17,129621,No,2,3,,25,No,
+EMP-1627,Sneha kapoor,Female,23,Sales,Account Manager,2024-12-03,72763,No,2,3,1,35,No,
+EMP-2235,Rahul Singh,Male,23,R&D,Product Researcher,2023-11-15,100160,No,3,3,2,29,No,
+EMP-1959,Rohan Nair,M,58,Human Resources,HR Specialist,2026-09-08,61731,Yes,2,2,0,10,Yes,Work-Life Balance
+EMP-1457,Manish Nair,Male,43,Engineering,QA Engineer,2019-02-15,113495,No,1,3,7,22,No,
+EMP-1696,Neha Kulkarni,Female,39,Marketing,Marketing Lead,2021-09-12,102426,Yes,1,4,5,40,No,
+EMP-1898,NANDINI BHAT,Female,56,Human Resources,HR Specialist,2017-04-27,119836,Yes,2,3,9,26,No,
+EMP-1675,Divya Patel,Male,39,Human Resources,Talent Acquisition,2024-02-24,76819,No,2,3,2,36,No,
+EMP-2049,Pooja Iyer,Male,39,Marketing,Growth Analyst,2025-02-16,75246,No,3,3,1,34,No,
+EMP-1127,Priya Menon,Female,40,Engineering,QA Engineer,2018-03-20,129427,No,2,3,8,7,No,
+EMP-2271,Pooja kapoor,Male,57,R&D,Research Scientist,2024-12-02,84780,No,2,3,1,35,No,
+EMP-1076,Divya kapoor,Male,50,Sales,Business Development Rep,2026-09-17,49099,No,3,4,0,1,No,
+EMP-1774,Aditya Das,Female,54,Engineering,Data Analyst,2024-03-17,82663,No,3,1,2,42,no,
+EMP-1475,  vikram iyer ,Male,50,Engineering,Software Engineer,2020-11-15,109179,No,3,1,5,42,No,
+EMP-1904,Ishita Joshi,Male,50,Marketing,Marketing Lead,2017-12-12,"₹111,170",No,3,4,8,31,No,
+EMP-1460,Rohan Rao,Female,49,engineering ,Software Engineer,2020-12-18,112124,No,2,3,5,37,no,
+EMP-1459,Arjun kapoor,Male,46,Marketing ,Content Strategist,25/06/2023,92303,No,3,4,3,33,No,
+EMP-1523,Meera Iyer,Female,36,Marketing,Marketing Lead,2017-09-12,106275,Yes,3,4,9,12,No,
+EMP-1622,Ananya Das,Female,47,Engineering,Software Engineer,2017-09-08,132679,No,1,2,9,20,No,
+EMP-1623 ,Nandini Bhat,Male,29,R&D,Product Researcher,2021-11-30,104234,No,3,2,4,5,No,
+EMP-2309,Siddharth Sharma,Female,50,Engineering,DevOps Engineer,2015-11-13,152116,No,2,3,10,36,No,
+EMP-2398 ,Karthik Verma,Male,27,Engineering,DevOps Engineer,2025-12-03,99007,No,4,3,,34,No,
+EMP-1841,Manish Verma,Male,49,R&D,Research Scientist,2023-07-07,95612,No,1,1,,35,No,
+EMP-1903,Vikram Iyer,Female,36,Engineering,Software Engineer,"Dec 15, 2021",94570,No,2,,4,8,No,
+EMP-2140,Riya Iyer,Female,31,Engineering,Data Analyst,2023-12-27,79158,Yes,4,3,2,20,No,
+EMP-1603,Ananya Iyer,Male,58,Engineering,DevOps Engineer,2017-04-11,145247,No,3,3,9,14,No,
+EMP-2109,Nikhil Rao,Female,31,R&D,Research Scientist,05/01/2019,138641,No,2,4,7,39,No,
+EMP-1478,Rohan Singh,Male,58,Engineering,QA Engineer,2023-03-17,85036,No,3,3,3,26,No,
+EMP-1361,Riya Verma,Female,47,R&D,ML Engineer,2017-07-07,154836,Yes,2,2,9,10,Yes,Career Growth
+EMP-1088,VIKRAM SINGH,Male,42,Sales,Account Manager,"Dec 09, 2023",63362,Yes,3,3,2,11,No,
+EMP-2091,Varun Desai,Female,28,Engineering,DevOps Engineer,2021-09-09,121607,Yes,3,3,5,1,No,
+EMP-1130,Neha Iyer,Male,33,R&D,Product Researcher,2018-03-12,121793,Yes,1,1,8,38,No,
+EMP-2243,Rahul Gupta,Female,26,R&D,ML Engineer,"Jul 14, 2021",104541,No,2,2,5,8,No,
+EMP-1390,Meera Menon,Female,33,Sales,Account Manager,2018-03-08,98717,Yes,3,2,8,29,Yes,Career Growth
+EMP-1722,Nandini Patel,Female,48,Marketing,Content Strategist,27/08/2020,90783,Yes,3,3,6,1,No,
+EMP-1563,Shreya Menon,Female,54,Sales,Account Manager,2015-04-21,131391,No,3,3,11,39,Yes,Career Growth
+EMP-2432,Shreya kapoor,Female,30,Engineering,Data Analyst,2019-07-23,134096,Yes,1,3,7,26,No,
+EMP-2199,Shreya Rao,Male,45,Engineering,Data Analyst,2018-07-04,110235,Y,2,3,8,2,Yes,Manager/Culture
+EMP-1394,Siddharth Das,Male,51,Engineering,QA Engineer,2015-11-09,122516,Yes,3,3,10,32,No,
+EMP-1445,Aarav Rao,Male,32,Engineering,QA Engineer,2023-03-31,106933,Yes,3,1,3,3,No,
+EMP-2180,Rohan Sharma,Female,35,Marketing,Marketing Lead,2026-07-13,66220,No,2,3,0,25,No,
+EMP-2280,Manish Sharma,Male,46,Sales,Sales Executive,2020-05-19,77422,Yes,3,4,6,24,No,
+EMP-1513,Karthik Patel,Male,23,Engineering,Software Engineer,2025-12-23,71249,Yes,3,4,0,21,yes,Work-Life Balance
+EMP-2400,Sneha Nair,Female,27,Sales,Business Development Rep,"Jul 06, 2024",79480,no,1,3,2,18,No,
+EMP-2039,Kavya Joshi,Male,39,R&D,Product Researcher,25/05/2020,122954,No,1,3,6,23,No,
+EMP-2108,Nandini Kulkarni,Male,36,Engineering,QA Engineer,2019-01-19,113417,No,4,4,7,31,No,
+EMP-1785,Varun Iyer,Male,35,Engineering,Data Analyst,2019-12-05,,No,3,1,6,22,No,
+EMP-1650,Vikram Bhat,Male,38,Engineering,Data Analyst,2023-09-20,105837,No,2,2,3,18,Yes,Better Compensation
+EMP-2204 ,Riya Gupta,Male,31,Human Resources,Talent Acquisition,2023-11-18,62858,No,3,2,2,17,no,
+EMP-2087,Pooja Singh,Male,40,Marketing ,Marketing Lead,2022-11-10,86772,No,1,3,3,39,No,
+EMP-1187,Varun Rao,Male,22,Human Resources,HR Business Partner,2024-11-08,69146,No,3,4,1,32,No,
+EMP-1292,Manish Iyer,M,34,HR,Talent Acquisition,17/09/2023,79426,No,2,3,3,15,0,
+EMP-2198,Aarav Kulkarni,Male,50,R&D,Product Researcher,2018-09-15,129400,No,,2,8,37,No,
+EMP-1679,Sneha Nair,Female,44,Marketing,Growth Analyst,2017-08-21,122901,No,4,2,9,29,No,
+EMP-1729,Shreya Iyer,Non-Binary,33,Marketing,Marketing Lead,"Apr 13, 2024",87158,No,4,3,2,17,No,
+EMP-1845,Aarav Kulkarni,Male,50,Engineering,DevOps Engineer,2021-04-02,114851,Yes,2,3,5,33,No,
+EMP-1620,Aarav Desai,Male,30,Engineering,QA Engineer,2024-08-16,84669,Yes,4,4,2,27,Yes,Better Compensation
+EMP-2331,Sneha Rao,Male,44,Engineering,QA Engineer,2016-11-14,133013,Yes,1,3,9,19,Yes,Better Compensation
+EMP-2072,Sneha Sharma,Female,51,Sales,Account Manager,2026-09-19,73418,Yes,3,1,0,7,Yes,Work-Life Balance
+EMP-1369,Arjun Das,Male,51,Engineering,Software Engineer,2025-07-29,72817,No,3,2,1,24,No,
+EMP-1040,Aditya Desai,Female,40,R&D,Product Researcher,2016-05-30,153903,No,1,2,10,14,No,
+EMP-1782,Arjun Verma,Male,31,R&D,ML Engineer,2022-05-03,109564,No,2,3,4,9,No,
+EMP-1347,Priya Joshi,Male,42,Engineering,Data Analyst,"Jun 25, 2015",127556,No,4,2,11,3,No,
+EMP-1078,Divya Singh,Female,47,Sales,Business Development Rep,2018-08-03,88763,No,3,3,8,29,No,
+EMP-2328,Karthik Singh,Female,40,Marketing,Marketing Lead,2016-11-01,"₹122,142",No,3,4,10,16,no,
+EMP-1551,Varun Joshi,Male,24,Marketing,Marketing Lead,2023-03-02,91674,No,1,1,3,5,Yes,Better Compensation
+EMP-1698,Arjun Verma,Female,23,Marketing,Marketing Lead,2024-03-02,74160,No,1,3,2,42,No,
+EMP-1039,  shreya rao ,Male,44,Engineering,Data Analyst,2020-09-28,101009,Yes,3,2,6,30,No,
+EMP-2437,Siddharth Reddy,Male,41,Sales,Business Development Rep,2020-08-23,89482,Y,4,2,6,34,Yes,Career Growth
+EMP-1884,Neha Verma,M,56,Sales,Business Development Rep,2025-11-30,75833,No,3,1,0,11,No,
+EMP-2478,Nandini Desai,Male,51,Sales,Sales Executive,2026-02-13,51831,Yes,1,3,0,15,No,
+EMP-1910,Aarav Sharma,Female,25,Engineering,DevOps Engineer,2021-11-26,117189,No,1,2,4,14,No,
+EMP-1955,Deepak Desai,Female,53,Sales,Business Development Rep,2015-10-26,120884,no,,2,11,22,Yes,Relocation
+EMP-1346,Ishita Sharma,Female,33,Sales,Sales Executive,"Oct 16, 2019",112970,No,3,3,7,38,No,
+EMP-1257,  rohan das ,Male,41,R&D,Product Researcher,"Dec 28, 2022",106613,Yes,2,4,3,26,No,
+EMP-1290,Aditya kapoor,Male,34,engineering ,QA Engineer,2020-04-01,101071,Yes,2,3,6,18,Yes,Work-Life Balance
+EMP-2325,Kavya Verma,Male,36,Engineering,DevOps Engineer,2021-11-15,94701,Yes,3,2,4,38,No,
+EMP-1890,Varun Gupta,Non-Binary,29,Sales,Account Manager,2021-06-07,73872,No,3,3,5,24,No,
+EMP-2451,  riya das ,Female,54,Sales,Sales Executive,2022-02-14,79690,Yes,1,2,,17,Yes,Work-Life Balance
+EMP-2399,Rohan Desai,Male,50,R&D,Research Scientist,19/05/2018,131633,No,4,3,8,10,No,
+EMP-2376,Rohan Patel,Male,33,Human Resources,HR Specialist,2026-06-29,65131,No,3,2,0,36,No,
+EMP-1592,Rahul Rao,Female,39,R&D,Product Researcher,"May 02, 2023",118112,No,3,4,3,26,0,
+EMP-2209,Nikhil Bhat,Female,39,R&D,ML Engineer,2026-03-20,98805,No,1,2,0,31,Yes,Better Compensation
+EMP-1458,Karthik Menon,Male,34,Marketing,Marketing Lead,2015-06-06,130190,No,3,2,11,30,No,
+EMP-1575,Vikram Desai,Male,24,R&D,ML Engineer,"Jul 13, 2023",105973,No,4,3,3,36,No,
+EMP-1099,Riya Nair,Female,46,Sales,Sales Executive,2017-05-25,116013,No,1,3,9,37,0,
+EMP-2228,RAHUL VERMA,Female,57,Marketing,Content Strategist,2015-05-24,117782,No,4,2,11,16,No,
+EMP-1545,Shreya Reddy,Male,48,Human Resources,HR Specialist,"Jun 10, 2019",108286,No,2,2,7,12,No,
+EMP-1640,Sneha Reddy,Female,40,Engineering,QA Engineer,2015-02-14,145999,No,4,4,11,40,No,
+EMP-1534,Vikram Sharma,Female,47,R&D,Product Researcher,2018-07-30,119914,Yes,3,3,8,30,No,
+EMP-1812,Ananya Reddy,Male,54,Sales,Business Development Rep,2022-08-07,66504,no,3,2,4,12,Yes,Work-Life Balance
+EMP-2022,Pooja Iyer,Female,33,Human Resources,Talent Acquisition,2015-04-19,98545,No,3,3,11,40,No,
+EMP-1038,Vikram Nair,Female,44,Marketing,Content Strategist,"Oct 09, 2015",126976,No,3,2,11,31,No,
+EMP-2153,Ishita Sharma,Male,56,Human Resources,HR Business Partner,2026-08-30,55981,No,2,3,0,26,No,
+EMP-1173,Ishita Reddy,Female,24,Engineering,Software Engineer,2023-04-26,102333,Yes,2,1,3,3,No,
+EMP-1817,Kavya Nair,Female,43,Engineering,Data Analyst,2025-05-26,86375,No,2,3,1,17,No,
+EMP-1821,Vikram Iyer,Female,28,Human Resources,HR Specialist,04/02/2023,57021,No,2,4,3,19,No,
+EMP-1234,Ananya Nair,Male,45,Engineering,QA Engineer,2018-02-21,116507,Yes,3,4,8,8,No,
+EMP-1725,Rohan Reddy,Female,46,Sales,Account Manager,2022-06-11,91092,No,2,2,4,24,1,Relocation
+EMP-2096,Riya Singh,Female,52,R&D,ML Engineer,2023-02-19,94510,Yes,2,3,3,35,No,
+EMP-2066,Rahul kapoor,Female,45,Marketing,Marketing Lead,11/11/2022,63594,No,3,3,3,38,No,
+EMP-2002,Ananya Nair,Male,25,Engineering,QA Engineer,"Jun 27, 2023",84730,Yes,3,2,3,13,Yes,Career Growth
+EMP-1712,Ananya Joshi,Male,38,Marketing,Marketing Lead,2022-12-29,74925,No,3,2,3,9,No,
+EMP-1951,Manish Sharma,Male,37,R&D,ML Engineer,2021-05-12,103845,Yes,3,3,5,28,Yes,Work-Life Balance
+EMP-2182,Manish Joshi,Female,43,Engineering,Data Analyst,2018-12-26,115839,No,3,4,7,2,No,
+EMP-1051,Siddharth Reddy,Female,49,Engineering,DevOps Engineer,2026-05-05,"₹94,504",Yes,4,4,0,5,No,
+EMP-2259,Ananya Desai,Male,48,Engineering,DevOps Engineer,2021-05-07,122919,No,3,,5,21,No,
+EMP-2404,Karthik Verma,Male,23,Engineering,DevOps Engineer,2024-08-13,77629,No,3,2,2,8,Yes,Relocation
+EMP-2224,Nikhil Rao,Male,34,Engineering,QA Engineer,2021-02-04,97834,No,3,3,5,8,No,
+EMP-1020,Aditya Iyer,Female,56,Marketing,Content Strategist,2015-01-05,122588,No,1,4,11,16,No,
+EMP-1830,Ananya Gupta,Female,36,Engineering,DevOps Engineer,2015-04-03,153740,Yes,,2,11,21,Yes,Manager/Culture
+EMP-1199,Meera Menon,Male,55,Marketing,Content Strategist,28/08/2017,115586,Yes,2,3,9,19,No,
+EMP-1527,NEHA DESAI,Male,50,Sales,Account Manager,2024-08-23,76143,No,4,4,2,18,No,
+EMP-1491,Meera Desai,Male,30,Engineering,Software Engineer,"Feb 03, 2020",,Yes,4,3,6,9,No,
+EMP-1312,Vikram kapoor,Male,48,Engineering,Software Engineer,2023-12-13,83386,Yes,3,2,2,35,No,
+EMP-2030,Rahul kapoor,Male,51,Engineering,DevOps Engineer,2021-04-11,122944,No,3,2,5,36,No,
+EMP-1012,Nandini Joshi,Female,52,Engineering,DevOps Engineer,2023-07-11,"₹95,156",No,2,1,3,18,No,
+EMP-1294,Manish Kulkarni,Male,43,Engineering,DevOps Engineer,2023-02-02,85371,Yes,3,3,3,36,No,
+EMP-2299,Manish Reddy,Female,24,R&D,ML Engineer,2022-12-28,104845,No,4,2,3,35,Yes,Manager/Culture
+EMP-1511,Kavya Desai,Male,49,Sales,Business Development Rep,2024-04-08,77509,N,2,3,2,6,No,
+EMP-1007,Ananya Desai,Male,28,Engineering,QA Engineer,2025-06-27,100900,Yes,2,3,1,5,No,
+EMP-1237,Divya Kulkarni,Female,32,Engineering,QA Engineer,"Mar 31, 2022",95237,No,4,2,4,33,No,
+EMP-1005,Manish Kulkarni,Female,55,Human Resources,HR Business Partner,05/09/2026,58153,Yes,2,3,0,6,Yes,Work-Life Balance
+EMP-1183,Sneha Rao,Male,24,Sales,Sales Executive,2023-08-16,86562,No,2,3,3,41,No,
+EMP-2106,Sneha Sharma,Female,53,R&D,Product Researcher,2015-12-17,141881,No,3,4,10,9,No,
+EMP-2009,Shreya Das,female,44,R&D,Research Scientist,"Mar 25, 2020",125670,Yes,3,2,6,15,No,
+EMP-1425,Vikram kapoor,Male,33,Human Resources,Talent Acquisition,2024-04-27,77294,No,2,3,2,35,No,
+EMP-1053,Siddharth Das,Female,32,R&D,Product Researcher,2021-02-15,113671,No,2,3,5,24,No,
+EMP-1092,Rohan Singh,Male,45,Engineering,Software Engineer,2016-09-05,154346,Yes,4,1,10,3,No,
+EMP-2118,Aditya Iyer,Male,37,R&D,ML Engineer,2021-07-15,103933,Yes,2,3,5,8,no,
+EMP-1939,Vikram Sharma,Male,29,Sales,Account Manager,2018-03-07,107024,Y,2,1,8,24,Yes,Work-Life Balance
+EMP-1117,Aditya Nair,M,40,Sales,Business Development Rep,2015-09-06,106507,Yes,2,3,11,22,No,
+EMP-1350,Neha Joshi,Female,48,R&D,Product Researcher,2022-06-09,102730,Yes,3,4,4,37,No,
+EMP-1215,Manish Verma,Male,51,Engineering,DevOps Engineer,2014-12-19,139649,No,2,2,11,20,No,
+EMP-2062,RIYA MENON,Male,33,Marketing,Growth Analyst,2019-04-01,97922,Yes,3,3,7,4,No,
+EMP-1003,Meera Verma,Male,36,R&D,Research Scientist,2026-05-24,77337,Yes,4,4,0,21,Yes,Work-Life Balance
+EMP-2017,Meera Joshi,Male,54,Marketing,Growth Analyst,2024-10-02,66872,Yes,3,4,2,22,No,
+EMP-1280,Rahul Desai,M,44,Human Resources,HR Specialist,2025-02-11,71930,No,3,3,1,3,Yes,Relocation
+EMP-2226 ,Nikhil Reddy,Female,55,Marketing,Content Strategist,27/12/2016,117107,No,4,3,9,35,No,
+EMP-1414,Arjun Rao,Female,30,Human Resources,HR Specialist,2022-01-31,,No,3,4,4,27,No,
+EMP-1583,Riya kapoor,Female,49,engineering ,DevOps Engineer,2023-04-02,94242,No,4,2,3,24,No,
+EMP-1720,Aarav Nair,Female,57,Sales,Sales Executive,2025-11-19,49072,No,3,3,0,19,No,
+EMP-2431,Priya Rao,Female,22,Sales,Business Development Rep,2024-11-11,59396,No,3,,1,15,Yes,Career Growth
+EMP-2355,Aarav Nair,Female,58,Sales,Business Development Rep,2019-10-06,104505,Yes,2,2,7,33,No,
+EMP-1530,Manish Sharma,female,22,Marketing,Growth Analyst,2025-02-24,81855,No,3,3,1,26,No,
+EMP-1509,Varun Bhat,Female,51,Engineering,QA Engineer,2021-01-10,109766,Yes,3,2,5,33,No,
+EMP-1647,Ananya Nair,female,53,Human Resources,HR Specialist,2019-04-03,85302,No,3,1,7,41,No,
+EMP-1154,Siddharth Reddy,female,30,Engineering,Software Engineer,2019-07-28,129967,No,3,3,7,17,Yes,Work-Life Balance
+EMP-1666,Neha kapoor,Female,51,Marketing,Growth Analyst,2025-12-09,46985,Yes,4,1,0,33,Yes,Work-Life Balance
+EMP-1417,Deepak Verma,Female,56,Marketing,Marketing Lead,2022-06-06,79823,No,2,1,4,13,No,
+EMP-1753,Deepak Nair,Male,50,Engineering,Data Analyst,2015-09-01,"₹145,414",No,4,4,11,2,No,
+EMP-1967,Kavya Desai,Male,37,Marketing,Marketing Lead,2019-10-20,106473,No,3,4,7,15,No,
+EMP-1811,Vikram Das,Male,27,R&D,ML Engineer,04/10/2026,96662,No,1,3,0,17,No,
+EMP-1738,Neha Iyer,Male,38,Sales,Sales Executive,2022-06-01,98573,No,3,2,4,10,0,
+EMP-1906,Arjun Joshi,Male,23,Engineering,Data Analyst,04/01/2024,99725,Yes,3,3,2,22,No,
+EMP-1880,Shreya Nair,Female,49,Marketing,Growth Analyst,2020-10-21,101459,Yes,4,3,6,31,No,
+EMP-2138,Aditya Menon,Male,54,Sales,Business Development Rep,2019-04-15,106836,No,4,2,7,38,No,
+EMP-1597,Manish Patel,M,29,Engineering,QA Engineer,2024-02-10,88535,No,1,3,2,37,No,
+EMP-2016,Vikram kapoor,Male,33,Human Resources,HR Business Partner,2025-12-04,41902,No,3,4,0,5,No,
+EMP-1870,Siddharth Joshi,Male,47,Human Resources,Talent Acquisition,2021-05-19,92817,No,2,3,5,26,Yes,Relocation
+EMP-1437,Manish Verma,Male,30,Sales,Account Manager,2017-08-30,123532,Yes,3,3,9,14,No,
+EMP-1121,Siddharth Das,Female,28,Engineering,Data Analyst,2019-04-08,117339,Yes,4,2,7,30,No,
+EMP-2195,Siddharth Iyer,Female,25,R&D,Product Researcher,2025-09-10,99122,N,3,2,1,15,No,
+EMP-1406,Ananya Iyer,Male,29,Sales,Business Development Rep,2018-01-01,115722,Yes,2,3,8,30,Yes,Relocation
+EMP-1074,Varun Singh,Female,56,Sales,Sales Executive,"Oct 25, 2021",79949,No,3,2,5,5,No,
+EMP-1807,Riya Sharma,Female,49,Sales,Account Manager,2017-06-01,109305,No,4,4,9,15,Yes,Better Compensation
+EMP-2145,Shreya Verma,Female,54,Marketing ,Marketing Lead,2016-08-17,107514,No,2,4,10,16,No,
+EMP-1508,Shreya Iyer,Male,29,Engineering,QA Engineer,2018-10-25,113112,No,4,3,8,5,No,
+EMP-2103,Aditya Rao,Female,52,Engineering,QA Engineer,2024-05-24,"₹87,147",Y,1,2,2,7,No,
+EMP-2467,Karthik Kulkarni,Male,43,Sales,Business Development Rep,2023-07-19,88780,No,4,2,3,40,Yes,Manager/Culture
+EMP-1108,Nikhil Das,Male,54,Sales,Business Development Rep,2026-08-05,56154,N,2,3,0,24,No,
+EMP-1660,Ishita Rao,Male,37,Human Resources,HR Specialist,2018-09-21,106207,N,2,2,8,37,No,
+EMP-2272,Ananya Das,Female,56,Human Resources,Talent Acquisition,19/09/2022,"₹65,535",Yes,3,3,4,33,No,
+EMP-1364,Aarav Kulkarni,Female,41,Sales,Account Manager,2018-01-30,100276,Yes,2,3,8,18,Yes,Work-Life Balance
+EMP-1271,Rahul Patel,Male,38,R&D,Product Researcher,2016-04-22,154975,No,4,4,,7,No,
+EMP-2362,Meera Sharma,Female,52,Sales,Business Development Rep,2018-08-17,101207,no,3,4,8,26,No,
+EMP-2321,Sneha Singh,Male,28,Sales,Account Manager,2026-09-24,64647,No,3,3,0,26,No,
+EMP-1726,Aditya Iyer,Female,44,Marketing,Marketing Lead,2021-10-20,86544,No,1,2,5,41,No,
+EMP-1913,Varun Das,Male,35,Sales,Sales Executive,2019-06-22,109993,No,3,3,7,24,Yes,Manager/Culture
+EMP-1681 ,Kavya Reddy,Female,24,Sales,Sales Executive,2023-10-29,71242,Yes,4,3,3,37,No,
+EMP-1216,Aarav Joshi,Male,49,R&D,Research Scientist,2022-08-25,113204,No,2,4,4,32,No,
+EMP-1408,Arjun Reddy,Female,58,Sales,Business Development Rep,2016-04-22,105064,No,3,4,10,37,Yes,Work-Life Balance
+EMP-2315,Aditya Singh,Male,58,Marketing,Growth Analyst,"Feb 06, 2024",85995,Yes,3,2,2,35,Yes,Work-Life Balance
+EMP-1695,Neha Iyer,Female,34,Marketing ,Marketing Lead,2017-06-24,101604,No,2,4,9,7,No,
+EMP-2012,Aditya Desai,Female,49,Engineering,Data Analyst,"Oct 11, 2021",109080,No,4,3,5,21,No,
+EMP-1386,Varun Gupta,Male,30,Engineering,QA Engineer,2021-12-11,101871,No,2,1,4,24,No,
+EMP-1762,Neha Desai,M,44,Engineering,DevOps Engineer,18/12/2018,120392,Yes,3,3,7,24,Yes,Work-Life Balance
+EMP-1084,Kavya Nair,Male,37,Engineering,Software Engineer,2021-09-19,101193,No,2,4,5,38,No,
+EMP-2368,Vikram Bhat,Male,31,Sales,Account Manager,2019-10-06,101550,No,2,,7,16,No,
+EMP-2420,Riya Iyer,Male,39,Sales,Account Manager,2026-04-10,"₹71,230",Yes,3,4,0,23,No,
+EMP-1048,Aditya Sharma,Male,55,Sales,Account Manager,2025-10-08,78457,Yes,4,3,1,35,Yes,Work-Life Balance
+EMP-1761,Rohan Reddy,Male,28,Engineering,Data Analyst,"Apr 24, 2019",112150,No,2,3,7,17,No,
+EMP-1682,Aarav Kulkarni,Male,24,Marketing ,Growth Analyst,2026-06-05,59675,Yes,,2,0,18,Yes,Work-Life Balance
+EMP-1899,Deepak Reddy,Male,28,Sales,Account Manager,2018-11-26,89962,No,3,1,7,36,Yes,Career Growth
+EMP-1892,Rohan Kulkarni,Female,50,Marketing,Content Strategist,2021-03-08,86942,No,4,3,5,25,No,
+EMP-1980,Divya Joshi,Male,35,R&D,Product Researcher,06/08/2015,161517,No,1,3,11,19,No,
+EMP-1244,Kavya Verma,Female,50,Engineering,DevOps Engineer,2017-06-08,126469,Yes,4,3,9,39,No,
+EMP-1369,Arjun Das,Male,51,Engineering,Software Engineer,2025-07-29,72817,No,3,2,1,24,No,
+EMP-2425,ISHITA VERMA,Male,39,Engineering,DevOps Engineer,2025-01-12,71527,Yes,2,3,1,26,No,
+EMP-2155,Sneha Kulkarni,Female,23,engineering ,QA Engineer,2024-06-30,103272,No,2,3,2,34,No,
+EMP-1572,Neha Patel,Female,45,Engineering,Software Engineer,2021-01-19,97366,Yes,3,4,5,40,Yes,Work-Life Balance
+EMP-1907,Meera Desai,Female,38,Engineering,QA Engineer,2019-08-15,119583,No,2,1,7,4,Yes,Work-Life Balance
+EMP-1922,Aarav Joshi,Non-Binary,55,Sales,Business Development Rep,2022-12-26,"₹74,491",No,4,3,3,6,No,
+EMP-1192,  kavya desai ,Male,28,R&D,Product Researcher,2018-12-18,129615,Yes,2,2,7,31,No,
+EMP-1275,Deepak Reddy,Male,55,Marketing,Growth Analyst,2024-02-21,76749,No,4,4,2,30,No,
+EMP-1486,Divya Das,Female,39,Engineering,Software Engineer,2021-12-06,88095,No,3,2,4,17,No,
+EMP-1030,Ananya kapoor,M,42,Marketing,Content Strategist,2020-08-20,106004,No,3,2,6,6,No,
+EMP-2250,Siddharth Nair,Male,22,Engineering,Data Analyst,2025-12-17,93988,Yes,1,2,0,38,Yes,Work-Life Balance
+EMP-1540,Ananya Menon,Female,22,engineering ,QA Engineer,2026-08-30,89801,No,3,3,0,41,No,
+EMP-2069,Riya Das,Male,24,Sales,Sales Executive,"Jul 04, 2023",75161,Yes,3,4,3,23,No,
+EMP-2011,Sneha Rao,Male,55,Sales,Account Manager,2025-07-29,71809,N,4,3,1,5,Yes,Manager/Culture
+EMP-1846,  neha menon ,Female,23,R&D,ML Engineer,2024-01-11,99029,No,2,1,2,17,No,
+EMP-1432,Rohan Iyer,Male,22,R&D,ML Engineer,2025-09-26,108696,N,2,3,1,40,Yes,Work-Life Balance
+EMP-2099,Priya kapoor,Female,51,Sales,Business Development Rep,07/01/2018,"₹97,796",No,4,1,8,7,No,
+EMP-2252,Sneha Patel,Male,46,Human Resources,HR Specialist,23/09/2017,118241,No,,4,9,35,No,
+EMP-1636,Sneha Das,Female,54,Sales,Account Manager,2019-09-30,84922,No,3,2,7,39,Yes,Relocation
+EMP-1225,Sneha Rao,Female,22,Sales,Business Development Rep,2025-06-28,54680,No,1,3,1,8,no,
